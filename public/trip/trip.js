@@ -162,6 +162,45 @@ function disclosure(title, body) {
   return details;
 }
 
+function pipeRows(content) {
+  const lines = content.split('\n').map((line) => line.trim()).filter((line) => line.startsWith('|'));
+  if (lines.length < 3) return [];
+  const headers = cells(lines[0]);
+  return lines.slice(2).map((line) => Object.fromEntries(headers.map((header, index) => [header, cells(line)[index] || ''])));
+}
+
+function placeName(value) {
+  const match = value.match(/^(.+?)\s*\((.+)\)\s*$/);
+  return match ? { title: match[1], alias: match[2] } : { title: value, alias: '' };
+}
+
+function sightsList(content) {
+  const rows = pipeRows(content);
+  if (!rows.length) return markdown(content);
+  const list = element('div', null, 'sights-list');
+  for (const row of rows) {
+    const item = element('article', null, 'sight-item');
+    const { title, alias } = placeName(row['Điểm đến'] || '');
+    const head = element('div', null, 'sight-head');
+    head.append(element('h4', title));
+    if (alias) head.append(element('p', alias, 'sight-alias'));
+    const meta = element('div', null, 'sight-meta');
+    for (const [label, key, kind] of [['Thành phố', 'Thành phố', 'city'], ['Thời điểm', 'Thời điểm', 'when'], ['Mức', 'Mức', 'level']]) {
+      const value = row[key];
+      if (!value) continue;
+      const chip = element('span', value, 'sight-chip');
+      chip.dataset.kind = kind;
+      if (kind === 'level') chip.dataset.level = /giữ/i.test(value) ? 'keep' : 'go';
+      chip.title = label;
+      meta.append(chip);
+    }
+    item.append(head, meta);
+    if (row['Vì sao nên đi']) item.append(element('p', row['Vì sao nên đi'], 'sight-why'));
+    list.append(item);
+  }
+  return list;
+}
+
 const activityIcons = [
   [/^(?:VJ\d+|nhập cảnh|lấy hành lý.*sân bay)/iu, '✈️', 'air'],
   [/^(?:xe buýt|xe khách)/iu, '🚌', 'bus'],
@@ -263,9 +302,11 @@ function schedule(plan) {
     });
     route.append(button);
   }
+  const sights = element('details', null, 'sights-panel');
+  sights.append(element('summary', 'Những điểm đáng ghé'), sightsList(plan.sights));
   workspace.append(strip, panel, route,
     disclosure('4 trải nghiệm không nên bỏ lỡ', plan.highlights),
-    disclosure('Những điểm đáng ghé', plan.sights));
+    sights);
 }
 
 function searchable(value) {

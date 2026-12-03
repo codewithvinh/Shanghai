@@ -195,6 +195,23 @@ table { border-collapse: collapse; width: 100% }
 th,td { padding: 9px 11px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; min-width: 88px }
 th { background: var(--blue-soft) }
 tr:last-child td { border-bottom: 0 }
+.sights-list { display: grid; gap: 0; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--white) }
+.sight-item { display: grid; gap: 8px; padding: 14px 15px; border-bottom: 1px solid var(--line) }
+.sight-item:last-child { border-bottom: 0 }
+.sight-head { display: grid; gap: 2px; min-width: 0 }
+.sight-head h4 { margin: 0; font-size: var(--text-card); font-weight: var(--weight-semibold); line-height: var(--leading-title); letter-spacing: var(--tracking-title) }
+.sight-alias { margin: 0; color: var(--muted); font-size: var(--text-detail); line-height: var(--leading-compact) }
+.sight-meta { display: flex; flex-wrap: wrap; gap: 6px }
+.sight-chip { display: inline-flex; align-items: center; min-height: 24px; padding: 2px 9px; border-radius: 999px; background: var(--blue-soft); color: var(--blue); font-size: var(--text-label); font-weight: var(--weight-semibold); line-height: 1.2 }
+.sight-chip[data-kind="when"] { background: #eef3f0; color: #2f5b45 }
+.sight-chip[data-kind="level"][data-level="keep"] { background: #e8f2ea; color: #245440 }
+.sight-chip[data-kind="level"][data-level="go"] { background: #fff0df; color: #8a4b12 }
+.sight-why { margin: 0; color: var(--muted); font-size: var(--text-detail); line-height: var(--leading-copy) }
+@media (min-width: 720px) {
+  .sight-item { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.4fr); column-gap: 18px; align-items: start }
+  .sight-meta { grid-column: 1 }
+  .sight-why { grid-column: 2; grid-row: 1 / span 2; align-self: center }
+}
 code { font-family: inherit; background: var(--blue-soft); padding: 0 .25em; overflow-wrap: anywhere }
 blockquote { margin-inline: 0; border-left: 3px solid var(--orange); padding-left: 12px }
 .search { display: grid; gap: var(--space-1); margin-block: 15px 12px; max-width: 490px; font-size: var(--text-detail); font-weight: var(--weight-semibold) }

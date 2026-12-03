@@ -403,16 +403,33 @@ Mua ở Dự Viên ngày 13/01.
 
 ## Checklist trước chuyến đi
 
-- [ ] Vé bay 9G674 ngày 07/01 và 9G675 ngày 14/01 (Sun PhuQuoc), ~12.200k cho 2 người trên Trip
-- [ ] Visa L và hộ chiếu bản gốc
-- [ ] Alipay đã gắn thẻ, WeChat, Amap và 12306
-- [ ] 2 eSIM, sạc dự phòng có chứng nhận CCC
-- [ ] Tàu ngày 08/01 từ Hồng Kiều đến Hàng Châu Đông, khung 07:15–08:00
-- [ ] Xe khách ngày 10/01 lúc 13:45 từ 城站 đến Tây Sách, và chuyến sáng ngày 11/01 từ Tây Sách đến Thượng Hải (chờ xác nhận giờ)
-- [ ] 3 chỗ ở trên Trip.com, trong đó Homeinn Hàng Châu 2 đêm 08–10/01
+### Giấy tờ & đặt chỗ
+
+- [ ] Vé bay 9G674 ngày 07/01 và 9G675 ngày 14/01 (Sun PhuQuoc)
+- [ ] Visa L và hộ chiếu bản gốc (còn hạn)
+- [ ] Kiểm tra nghĩa vụ thuế / MST trước khi ra sân bay (nhóm FB: có người bị chặn xuất cảnh ở Nội Bài)
+- [ ] Tàu 08/01 Hồng Kiều → Hàng Châu Đông, khung 07:15–08:00
+- [ ] Xe khách 10/01 13:45 城站 → Tây Sách; xe sáng 11/01 Tây Sách → Nam Thượng Hải
+- [ ] 3 chỗ ở: Homeinn Hàng Châu, Tây Sách (kèm 2 vé), Sushi Thượng Hải
 - [ ] Vé Disney ngày 12/01
-- [ ] In hoặc lưu offline: visa, vé máy bay, xác nhận đặt phòng
+- [ ] Lưu / in offline: hộ chiếu+visa, vé khứ hồi, booking KS, lịch trình ngắn tiếng Anh/Trung
+
+### Điện thoại & app (trước khi ra sân bay)
+
+- [ ] Alipay gắn thẻ + WeChat + Amap + 12306 (cài từ VN)
+- [ ] Cài / kích hoạt eSIM tại VN, **chưa bật data eSIM** (bật khi đáp TQ)
+- [ ] SIM Việt Nam: bật **roaming / chuyển vùng dữ liệu** để nhận OTP nếu cần
+- [ ] Tắt định vị Facebook, Instagram, Threads, TikTok, Zalo (nhóm FB hay nhắc; Alipay thì **bật vị trí** khi sang TQ để xác thực lại)
+- [ ] Sạc dự phòng có chứng nhận **CCC**
+- [ ] Tiền mặt dự phòng khoảng 500–1000 tệ
+
+### Ngay trước / ngày bay 07/01
+
+- [ ] Khai tờ nhập cảnh online: Alipay tìm **移民局12367** (hoặc **12367**) → **外国人入境卡填报**; cũng được qua https://s.nia.gov.cn/ArrivalCardFillingPC/ — làm trong ~24h trước bay, lưu QR (miễn phí, chỉ kênh chính thức)
+- [ ] Check-in online Sun PhuQuoc; làm thủ tục Nội Bài trước 21:05
+- [ ] Phòng chờ Mastercard Travel Pass (HSBC TravelOne) sau soi chiếu
+- [ ] Tới PVG: bật data eSIM → bật vị trí Alipay và xác thực lại nếu bị treo
 
 ---
 
-Nguồn: `public/hangzhou-trip.html` v2026-12-03. Vé Sun PhuQuoc ~12.200k/2 người theo Trip.com ngày 03/12/2026, chưa xuất vé. Khách sạn Sushi đã chốt; Homeinn/Tây Sách chưa đặt.
+Nguồn: `public/hangzhou-trip.html` v2026-12-03 + tip nhóm FB review Trung Quốc (eSIM, định vị MXH, Alipay 12367). Vé Sun PhuQuoc / Sushi đã chốt; Homeinn/Tây Sách chưa đặt.
