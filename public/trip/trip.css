@@ -246,7 +246,11 @@ progress { display: block; appearance: none; width: 100%; height: 12px; border: 
 progress::-webkit-progress-bar { background: #e4eaff }
 progress::-webkit-progress-value { background: var(--blue); border-radius: 99px }
 progress::-moz-progress-bar { background: var(--blue); border-radius: 99px }
+progress.is-over { color: #b42318 }
+progress.is-over::-webkit-progress-value { background: #b42318 }
+progress.is-over::-moz-progress-bar { background: #b42318 }
 .budget-summary { background: #edf3ff }
+.budget-figures dd.is-over,.ticket-costs.is-over strong { color: #b42318 }
 .budget-breakdown { min-width: 0 }
 .budget-breakdown table { min-width: 40rem }
 .budget-breakdown .table-wrap:has(th:nth-child(7)) table { min-width: 60rem }

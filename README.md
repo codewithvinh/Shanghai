@@ -46,6 +46,7 @@ GitHub Actions dựng và triển khai thư mục `public/` khi có thay đổi 
 | `public/` | Site tĩnh (HTML/CSS/JS/ảnh) — publish cái này |
 | `src/` | Preview server + build helpers |
 | `tools/` | Script chỉnh sửa / sync |
+| `tools/fbaio/` | CLI lấy bài / comment Facebook group qua Social AIO API |
 | `plans/`, `notes/` | Ghi chú kế hoạch |
 | `skill/` | Skill hỗ trợ lên kế hoạch |
 

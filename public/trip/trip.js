@@ -12,8 +12,12 @@ const tabs = {
 };
 const dayLabels = ['07/01', '08/01', '09/01', '10/01', '11/01', '12/01', '13–14/01'];
 const dayThemes = ['Bay đêm', 'Hồ Tây', 'Lụa và trà', 'Tây Sách', 'Bến Thượng Hải', 'Disneyland', 'Dự Viên'];
-const estimate = 19153000;
+const budgetCap = 20000000;
 const money = (amount) => new Intl.NumberFormat('vi-VN').format(amount) + ' ₫';
+const personEstimate = (markdown) => {
+  const match = markdown.match(/Tạm tính mỗi người[\s\S]*?\*\*([\d.]+)đ\*\*/);
+  return match ? Number(match[1].replace(/\./g, '')) : null;
+};
 let data;
 let dayIndex = 0;
 let disposeMap;
@@ -413,8 +417,7 @@ function preparation(plan) {
   const review = disclosure('Điểm cần chốt trước chuyến đi', data.review);
   guide.append(element('h3', 'Cẩm nang chuyến đi'), review,
     disclosure('Ứng dụng nên cài trước khi bay', plan.apps),
-    disclosure('Một số lưu ý thực tế', plan.practical),
-    ...data.tips.map(({ title, body }) => disclosure(title.replace(/^\d+\.\s+/, ''), body)));
+    disclosure('Một số lưu ý thực tế', plan.practical));
   const layout = element('div', null, 'prep-grid');
   layout.append(panel, guide);
   workspace.append(layout);
@@ -423,7 +426,7 @@ function preparation(plan) {
 function budgetCards(table) {
   const cards = element('div', null, 'budget-cards');
   const labels = Array.from(table.tHead.rows[0].cells, (cell) => cell.textContent);
-  const daily = labels.length === 7;
+  const daily = labels[0] === 'Ngày' && labels.includes('Khoản chi');
   const hasDate = labels[0] === 'Ngày';
   const titleColumn = hasDate ? 1 : 0;
   const lastColumn = labels.length - 1;
@@ -448,10 +451,9 @@ function budgetCards(table) {
     const heading = element('p', null, 'budget-card-title');
     heading.append(...Array.from(title.childNodes, (node) => node.cloneNode(true)));
     card.append(heading, element('p', amount, 'budget-card-amount'));
-    if (daily && values[2].textContent) card.append(element('p', values[2].textContent, 'budget-card-note'));
     if (hasDate && !daily) card.append(element('p', values[0].textContent, 'budget-card-note'));
     const specs = element('dl', null, 'budget-card-specs');
-    for (let column = lastColumn - 3; column < lastColumn; column++) {
+    for (let column = titleColumn + 1; column < lastColumn; column++) {
       const value = values[column].textContent;
       if (!value || value === '—') continue;
       const spec = element('div');
@@ -465,19 +467,24 @@ function budgetCards(table) {
 }
 
 function budget(plan) {
-  const cap = 20000000;
+  const estimate = personEstimate(plan.budget) ?? budgetCap;
+  const remaining = budgetCap - estimate;
   const summary = element('div', null, 'panel budget-summary');
+  if (estimate > budgetCap) summary.classList.add('is-over');
   const figures = element('dl', null, 'budget-figures');
-  for (const [label, amount] of [['Tạm tính mỗi người', estimate], ['Trần mỗi người', cap], ['Còn trước khi tính các khoản chờ giá', cap - estimate]]) {
+  for (const [label, amount] of [['Tạm tính mỗi người', estimate], ['Trần mỗi người', budgetCap], ['Còn lại', remaining]]) {
     const figure = element('div');
-    figure.append(element('dt', label), element('dd', money(amount)));
+    const value = element('dd', money(amount));
+    if (label !== 'Trần mỗi người' && estimate > budgetCap) value.classList.add('is-over');
+    figure.append(element('dt', label), value);
     figures.append(figure);
   }
   const meter = element('progress');
-  meter.max = cap;
-  meter.value = estimate;
+  meter.max = budgetCap;
+  meter.value = Math.min(estimate, budgetCap);
   meter.setAttribute('aria-label', 'Chi phí dự kiến so với trần ngân sách');
-  summary.append(figures, meter, element('p', 'Đã tạm tính phòng Sushi. Chưa gồm 3 hộp kem tay lớn.'));
+  if (estimate > budgetCap) meter.classList.add('is-over');
+  summary.append(figures, meter);
   const breakdown = markdown(plan.budget);
   breakdown.classList.add('budget-breakdown');
   breakdown.querySelectorAll('.table-wrap').forEach((wrapper) => {
@@ -486,12 +493,23 @@ function budget(plan) {
   workspace.append(summary, breakdown);
 }
 
+function syncTicket(plan) {
+  const estimate = personEstimate(plan.budget);
+  if (estimate == null) return;
+  const costs = document.querySelector('.ticket-costs');
+  const strong = costs?.querySelector('strong');
+  if (!strong) return;
+  strong.textContent = money(estimate);
+  costs.classList.toggle('is-over', estimate > budgetCap);
+}
+
 function render() {
   if (!data) return;
   const hash = location.hash.slice(1);
   const tab = Object.hasOwn(tabs, hash) ? hash : 'lich-trinh';
   document.body.dataset.tab = tab;
   const { plan } = data;
+  syncTicket(plan);
   for (const link of document.querySelectorAll('.nav a')) {
     if (link.hash === '#' + tab) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');

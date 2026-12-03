@@ -18,10 +18,12 @@ Desktop.ini
 backup/
 visa/
 *.pdf
+tools/fbaio/client-id.txt
+tools/fbaio/.env
+data/fbaio/
 
 # Generated / scratch
 tools/_amap_snip.txt
-tools/vi-out-*.json
 *.tmp
 *.temp
 .cache/

@@ -11,13 +11,13 @@ Tổng hợp từ web (không login) ngày thu thập ~12/11/2026.
 
 | Ngày | Local | Việc chính (Plan 1) | Điểm web nhấn mạnh |
 |------|--------|---------------------|--------------------|
-| T6 08/01 | HAN 21:25 → PVG | VJ6010 | Bay đêm xác nhận còn trên lịch tháng 1/2027 |
-| T7 09/01 | PVG 01:15 | Late Night Bus → Hồng Kiều → HSR Hàng Châu | Metro/Maglev đã ngừng; chỉ bus đêm / taxi |
+| T5 07/01 | HAN 23:05 → PVG | 9G674 Sun PhuQuoc | Bay đêm; Trip ~12,2tr/2 (03/12/2026) |
+| T6 08/01 | PVG 03:00 | Late Night Bus → Hồng Kiều → HSR 07:15–08:00 | Metro/Maglev đã ngừng; chỉ bus đêm / taxi |
 | CN 10/01 | Hàng Châu → Ô Trấn | Hồ Tây + trà Longjing | Đông ít; lạnh ẩm; đừng đi vòng hết hồ |
 | T2 11/01 | Ô Trấn → Thượng Hải | Coach Xizha → Shanghai South | 55 CNY; lên xe tại lot 1 |
 | T3 12/01 | Disney | Full day weekday | Tháng 1 thường vắng hơn; Roaring Rapids đóng |
 | T4 13/01 | Thượng Hải | Bund / Yuyuan / tự do | Đèn lồng Yuyuan **có thể chưa** mở |
-| T5 14/01 | PVG 02:20 → HAN | VJ6011 | Ra sân bay tối 13/01 |
+| T4 14/01 | PVG 04:15 → HAN | 9G675 | Rời KS ~22:00–22:30 tối 13/01 |
 
 **Tết Nguyên đán 2027:** 06/02/2027 (dê). Chunyun thường rộ từ cuối tháng 1.  
 → **08–14/01 nằm trong cửa sổ off-season** (China Highlights khuyến nghị 01–20/01 cho 2027).
@@ -57,19 +57,20 @@ Nguồn: [visaforchina L Tourism](https://www.visaforchina.cn/ALA4_EN/...), [Chi
 
 ---
 
-## 3. Bay HAN–PVG đêm (khớp VJ6010 / VJ6011)
+## 3. Bay HAN–PVG đêm (khớp 9G674 / 9G675)
 
-Lịch tháng 1/2027 trên aggregator vẫn hiện:
-- **VJ6010** HAN **21:25** → PVG **01:15+1** (~2h50, nonstop)
-- Chiều về kiểu **VJ6011** PVG đêm → HAN sáng (đúng pattern bạn đã quote)
+Lịch Plan 1 đang dùng (Trip.com 03/12/2026, ~12.200k/2 người):
+- **9G674** Sun PhuQuoc HAN **23:05** → PVG **03:00+1** (~2h55, nonstop, T2)
+- **9G675** PVG **04:15** → HAN **06:55** (rạng sáng 14/01)
 
-Tips tự túc khi đáp **01:15**:
+Tips tự túc khi đáp **03:00**:
 - Maglev / metro **đã ngừng** → không dùng tuyến ngày.
-- Plan 1: **守航夜宵线** PVG → Hồng Kiều hub Đông.
-- Mang visa + booking hotel/print sẵn; immigration đêm có thể chậm hơn.
-- Deluxe Vietjet: kiểm kg hành lý lúc xuất vé; không tự giả định “đã gồm mọi thứ”.
+- Plan 1: **守航夜宵线** PVG → Hồng Kiều hub Đông (T2 đến 05:33).
+- Mang visa + booking hotel/print sẵn; immigration đêm có thể chậm hơn → chừa đến ~04:30.
+- Tàu Hồng Kiều → Hàng Châu Đông: ưu tiên **07:15–08:00**, không đặt trước 07:15.
+- Kiểm kg hành lý / suất ăn lúc xuất vé trên Trip hoặc hãng; không tự giả định “đã gồm mọi thứ”.
 
-Nguồn: FlightList / Exa library JAN 2027, Monde du Voyage VJ schedules.
+Nguồn: Trip.com showfare HAN–PVG 07–14/01/2027; Exa / Trip status 9G674–9G675.
 
 ---
 
