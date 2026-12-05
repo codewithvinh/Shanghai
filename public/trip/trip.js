@@ -10,7 +10,6 @@ const tabs = {
   'chi-phi': 'Ngân sách dự kiến',
   'chuan-bi': 'Chuẩn bị trước chuyến đi',
 };
-const dayLabels = ['07/01', '08/01', '09/01', '10/01', '11/01', '12/01', '13–14/01'];
 const dayThemes = ['Bay đêm', 'Hồ Tây', 'Lụa và trà', 'Tây Sách', 'Bến Thượng Hải', 'Disneyland', 'Dự Viên'];
 const budgetCap = 20000000;
 const money = (amount) => new Intl.NumberFormat('vi-VN').format(amount) + ' ₫';
@@ -19,7 +18,6 @@ const personEstimate = (markdown) => {
   return match ? Number(match[1].replace(/\./g, '')) : null;
 };
 let data;
-let dayIndex = 0;
 let disposeMap;
 
 function readStorage(key, fallback) {
@@ -221,90 +219,121 @@ function activityIcon(label) {
   return icon;
 }
 
-function schedule(plan) {
-  const strip = element('div', null, 'days');
-  const panel = element('article', null, 'day-plan');
-  const buttons = plan.days.map((_, index) => {
-    const button = element('button');
-    button.append(element('small', dayLabels[index]), element('span', dayThemes[index]));
-    button.addEventListener('click', () => showDay(index));
-    strip.append(button);
-    return button;
-  });
-  function showDay(index) {
-    dayIndex = index;
-    const { title, body } = plan.days[index];
-    buttons.forEach((button, position) => button.setAttribute('aria-pressed', String(position === index)));
-    const lines = body.split('\n');
-    const headerIndex = lines.findIndex((line) => /^\| Thời gian \|/.test(line));
-    const photo = element('img');
-    photo.src = '../' + data.photos.days[index];
-    photo.alt = '';
-    const banner = element('header', null, 'day-banner');
-    const caption = element('div', null, 'day-caption');
-    caption.append(element('p', dayLabels[index]), element('h3', dayThemes[index]));
-    banner.append(photo, caption);
-    panel.replaceChildren(banner);
-    if (headerIndex < 0) {
-      panel.append(markdown(body));
-      return;
-    }
-    const context = disclosure('Tóm tắt trong ngày', lines.slice(0, headerIndex).join('\n'));
-    context.querySelector('.rich').prepend(element('p', title));
-    panel.append(context);
-    const timeline = element('ol', null, 'timeline');
-    let cursor = headerIndex + 2;
-    while (lines[cursor]?.startsWith('|')) {
-      const [time, activity, place, description, price, unit, quantity, note, reference] = cells(lines[cursor++]);
-      const item = element('li');
-      const info = element('details', null, 'event');
-      const lead = /^\*\*([^*]+)\*\*(?:\s*[—–,.:;-]\s*|\s+)(.+)$/.exec(activity);
-      const label = lead ? lead[1].replace(/[.,:;]$/, '') : activity;
-      const summary = element('summary');
-      const heading = element('span', null, 'event-heading');
-      heading.append(inline(element('time'), time), inline(element('span', null, 'event-title'), label));
-      summary.append(activityIcon(label), heading);
-      const detail = element('div', null, 'event-body');
-      if (place) detail.append(inline(element('p', null, 'event-place'), place));
-      const ideas = [lead?.[2], description, note].filter(Boolean).flatMap((line) => splitIdeas(line, true));
-      if (ideas.length > 1) detail.append(bulletList(ideas));
-      else if (ideas.length) detail.append(inline(element('p'), ideas[0]));
-      if (price && price !== '0' && /^[\d.]+$/.test(price)) detail.append(element('p', 'Dự kiến ' + price + ' ₫' + (unit ? ' / ' + unit : '') + (quantity && Number(quantity) > 1 ? ' × ' + quantity : ''), 'event-price'));
-      if (reference) detail.append(inline(element('p', null, 'event-reference'), 'Tham khảo · ' + reference));
-      if (detail.childNodes.length) {
-        info.append(summary, detail);
-        item.append(info);
-      } else {
-        const plain = element('div', null, 'event-plain');
-        plain.append(...summary.childNodes);
-        item.append(plain);
-      }
-      timeline.append(item);
-    }
-    caption.append(element('p', timeline.childElementCount + ' hoạt động', 'day-count'));
-    panel.append(timeline);
-    const extra = lines.slice(cursor).join('\n').trim();
-    if (extra) panel.append(markdown(extra));
+function dailyActivities(plan, index, panel) {
+  const { title, body } = plan.days[index];
+  const lines = body.split('\n');
+  const headerIndex = lines.findIndex((line) => /^\| Thời gian \|/.test(line));
+  if (headerIndex < 0) {
+    panel.append(markdown(body));
+    return;
   }
-  showDay(dayIndex);
-  const route = element('div', null, 'route');
-  for (const [city, photo, index] of [['Hàng Châu', 'sight-westlake', 1], ['Ô Trấn', 'sight-wuzhen', 3], ['Thượng Hải', 'sight-bund', 4]]) {
-    const button = element('button', null, 'route-card');
-    const image = element('img');
-    image.src = '../img/' + photo + '.jpg';
-    image.alt = '';
-    button.append(image, element('span', city));
-    button.addEventListener('click', () => {
-      showDay(index);
-      strip.scrollIntoView({ block: 'start', behavior: 'instant' });
-      buttons[index].scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'instant' });
-      buttons[index].focus({ preventScroll: true });
-    });
-    route.append(button);
+  const context = disclosure('Tóm tắt trong ngày', lines.slice(0, headerIndex).join('\n'));
+  context.querySelector('.rich').prepend(element('p', title));
+  panel.append(context);
+  const timeline = element('ol', null, 'timeline');
+  let cursor = headerIndex + 2;
+  while (lines[cursor]?.startsWith('|')) {
+    const [time, activity, place, description, price, unit, quantity, note, reference] = cells(lines[cursor++]);
+    const item = element('li');
+    const info = element('details', null, 'event');
+    const lead = /^\*\*([^*]+)\*\*(?:\s*[—–,.:;-]\s*|\s+)(.+)$/.exec(activity);
+    const label = lead ? lead[1].replace(/[.,:;]$/, '') : activity;
+    const summary = element('summary');
+    const heading = element('span', null, 'event-heading');
+    heading.append(inline(element('time'), time), inline(element('span', null, 'event-title'), label));
+    summary.append(activityIcon(label), heading);
+    const detail = element('div', null, 'event-body');
+    if (place) detail.append(inline(element('p', null, 'event-place'), place));
+    const ideas = [lead?.[2], description, note].filter(Boolean).flatMap((line) => splitIdeas(line, true));
+    if (ideas.length > 1) detail.append(bulletList(ideas));
+    else if (ideas.length) detail.append(inline(element('p'), ideas[0]));
+    if (price && price !== '0' && /^[\d.]+$/.test(price)) detail.append(element('p', 'Dự kiến ' + price + ' ₫' + (unit ? ' / ' + unit : '') + (quantity && Number(quantity) > 1 ? ' × ' + quantity : ''), 'event-price'));
+    if (reference) detail.append(inline(element('p', null, 'event-reference'), 'Tham khảo · ' + reference));
+    if (detail.childNodes.length) {
+      info.append(summary, detail);
+      item.append(info);
+    } else {
+      const plain = element('div', null, 'event-plain');
+      plain.append(...summary.childNodes);
+      item.append(plain);
+    }
+    timeline.append(item);
+  }
+  panel.append(timeline);
+  const extra = lines.slice(cursor).join('\n').trim();
+  if (extra) panel.append(markdown(extra));
+}
+
+const noiBai = ['HAN', 'Nội Bài · T2'];
+const pudong = ['PVG', 'Phố Đông · T2'];
+const stops = [
+  { title: 'Hà Nội → Thượng Hải', days: [0], flight: ['VJ6010', '21:25', '01:15', '2 giờ 50 phút', noiBai, pudong, 'Đến 08/01'] },
+  { title: 'Hàng Châu', days: [1, 2], pin: 'homeinn_hz', stay: ['Ashy Hotel (Xihu Lakeside Branch)', '172 Jiefang Road, quận Thượng Thành, Hàng Châu', '08/01', '10/01', '14:00', '2 đêm', 1323286] },
+  { title: 'Ô Trấn', days: [3], pin: 'wuzhen_visitor', stay: ['Wuzhen Guest House', 'Quầy lễ tân, Trung tâm đón khách Tây Sách, Đồng Hương', '10/01', '11/01', '15:00', '1 đêm', 1800485, 'Gồm bữa sáng và vé vào Tây Sách cho 2 người.'] },
+  { title: 'Thượng Hải', days: [4, 5, 6], pin: 'sushi_sh', stay: ['Sushi Light Luxury Hotel (Shanghai Bund City God Temple)', 'Số 1 Lishui Road, giao Renmin Road, quận Hoàng Phố', '11/01', '13/01', '14:00', '2 đêm', 2969250] },
+  { title: 'Thượng Hải → Hà Nội', days: [7], flight: ['VJ6011', '02:20', '05:15', '3 giờ 55 phút', pudong, noiBai] },
+];
+
+function bookingCard(stop) {
+  const card = element('article', null, 'booking-card');
+  if (stop.flight) {
+    const [flight, departure, arrival, duration, from, to, nextDay] = stop.flight;
+    card.append(element('p', 'Vietjet Air · ' + flight, 'booking-type'));
+    const journey = element('div', null, 'booking-journey');
+    for (const [clock, airport, note] of [[departure, from], [arrival, to, nextDay]]) {
+      if (airport === to) journey.append(element('span', duration, 'booking-duration'));
+      const endpoint = element('div', null, 'booking-endpoint');
+      const time = element('time', clock);
+      time.dateTime = clock;
+      endpoint.append(time, element('strong', airport[0]), element('span', airport[1]));
+      if (note) endpoint.append(element('small', note));
+      journey.append(endpoint);
+    }
+    const footer = element('div', null, 'booking-footer');
+    footer.append(element('span', 'Giờ địa phương'), externalLink('Làm thủ tục trực tuyến', 'https://www.vietjetair.com/vi/checkin'));
+    card.append(journey, footer);
+  } else {
+    const [name, address, checkIn, checkOut, arrival, nights, price, benefit] = stop.stay;
+    card.append(element('p', 'Khách sạn · ' + nights, 'booking-type'), element('h4', name), element('p', address, 'booking-address'));
+    const dates = element('div', null, 'booking-dates');
+    dates.append(element('span', 'Nhận ' + checkIn + ' · sau ' + arrival), element('span', 'Trả ' + checkOut + ' · trước 12:00'));
+    card.append(dates);
+    if (benefit) card.append(element('p', benefit, 'booking-benefit'));
+    const footer = element('div', null, 'booking-footer');
+    const pin = data.pins.find(({ id }) => id === stop.pin) ?? { name, zh: address };
+    footer.append(element('span', 'Đã trả ' + money(price)), ...amapActions(pin));
+    card.append(footer);
+  }
+  return card;
+}
+
+function schedule(plan) {
+  const itinerary = element('div', null, 'itinerary');
+  const dates = new Intl.DateTimeFormat('vi-VN', { weekday: 'long', year: 'numeric', month: 'numeric', day: 'numeric', timeZone: 'UTC' });
+  for (const stop of stops) {
+    const stage = element('section', null, 'itinerary-stage');
+    stage.append(element('h3', stop.title));
+    for (const [position, index] of stop.days.entries()) {
+      const day = element('div', null, 'itinerary-day');
+      const date = new Date(Date.UTC(2027, 0, 7 + index));
+      const label = element('time', dates.format(date), 'itinerary-date');
+      label.dateTime = date.toISOString().slice(0, 10);
+      day.append(label);
+      if (position === 0) day.append(bookingCard(stop));
+      if (plan.days[index]) {
+        const activities = element('details', null, 'itinerary-activities');
+        const panel = element('div', null, 'itinerary-activity-list');
+        activities.append(element('summary', 'Hoạt động · ' + dayThemes[index]), panel);
+        dailyActivities(plan, index, panel);
+        day.append(activities);
+      }
+      stage.append(day);
+    }
+    itinerary.append(stage);
   }
   const sights = element('details', null, 'sights-panel');
   sights.append(element('summary', 'Những điểm đáng ghé'), sightsList(plan.sights));
-  workspace.append(strip, panel, route,
+  workspace.append(itinerary,
     disclosure('4 trải nghiệm không nên bỏ lỡ', plan.highlights),
     sights);
 }
@@ -403,6 +432,84 @@ function places(plan) {
   workspace.append(disclosure('Lưu trú trong chuyến đi', plan.stay), label, filters, count, cards, empty);
 }
 
+function travelDocuments() {
+  const panel = element('section', null, 'panel travel-documents');
+  const status = element('p');
+  status.setAttribute('role', 'status');
+  const list = element('ul');
+  const picker = element('input');
+  picker.type = 'file';
+  picker.accept = '.pdf,application/pdf';
+  picker.multiple = true;
+  const label = element('label', 'Thêm PDF từ thiết bị');
+  label.append(picker);
+  panel.append(element('h3', 'Hồ sơ xuất trình khi nhập cảnh'),
+    element('p', 'Mở bản gốc vé bay, phiếu khách sạn và giấy tờ visa. Các PDF lưu trên thiết bị này dùng được ngoại tuyến.'),
+    label, status, list);
+
+  const localPreview = ['localhost', '127.0.0.1'].includes(location.hostname);
+  const prefix = new URL('./private-pdfs/', location.href);
+  const key = (name) => new URL(encodeURIComponent(name), prefix).href;
+  const openCache = () => caches.open('giang-nam-private-pdfs:' + prefix.pathname);
+  async function showFiles(cache) {
+    const requests = await cache.keys();
+    list.replaceChildren();
+    for (const request of requests) {
+      const name = decodeURIComponent(new URL(request.url).pathname.slice(prefix.pathname.length));
+      const item = element('li');
+      const link = externalLink(name, request.url);
+      if (!navigator.serviceWorker?.controller) {
+        const pdf = await cache.match(request);
+        const url = URL.createObjectURL(await pdf.blob());
+        link.href = url;
+        window.addEventListener('pagehide', () => URL.revokeObjectURL(url), { once: true });
+      }
+      const remove = element('button', 'Gỡ');
+      remove.type = 'button';
+      remove.setAttribute('aria-label', 'Gỡ ' + name);
+      remove.addEventListener('click', async () => {
+        await cache.delete(request);
+        await showFiles(cache);
+      });
+      item.append(link, remove);
+      list.append(item);
+    }
+    status.textContent = requests.length ? requests.length + ' PDF đã lưu trên thiết bị.' : 'Chưa có PDF trên thiết bị này.';
+  }
+  picker.addEventListener('change', async () => {
+    try {
+      const cache = await openCache();
+      for (const file of picker.files) {
+        if (!file.name.toLowerCase().endsWith('.pdf')) continue;
+        await cache.put(key(file.name), new Response(file, { headers: { 'Content-Type': 'application/pdf' } }));
+      }
+      await navigator.storage?.persist?.().catch(() => {});
+      await showFiles(cache);
+    } catch {
+      status.textContent = 'Không lưu được PDF. Kiểm tra dung lượng rồi thử lại.';
+    } finally {
+      picker.value = '';
+    }
+  });
+  const load = async () => {
+    const cache = await openCache();
+    const imported = key('.preview-imported');
+    if (localPreview && navigator.onLine && !readStorage(imported, false)) {
+      const response = await fetch('./private-pdfs').catch(() => null);
+      if (response?.ok) {
+        for (const name of await response.json()) {
+          const pdf = await fetch(key(name)).catch(() => null);
+          if (pdf?.ok && pdf.headers.get('Content-Type') === 'application/pdf') await cache.put(key(name), pdf);
+        }
+        saveStorage(imported, true);
+      }
+    }
+    await showFiles(cache);
+  };
+  load().catch(() => { status.textContent = 'Trình duyệt chưa cho phép lưu PDF ngoại tuyến.'; });
+  return panel;
+}
+
 function preparation(plan) {
   const key = 'giang-nam:checklist:0';
   const saved = new Set(readStorage(key, []));
@@ -461,7 +568,7 @@ function preparation(plan) {
     disclosure('Một số lưu ý thực tế', plan.practical));
   const layout = element('div', null, 'prep-grid');
   layout.append(panel, guide);
-  workspace.append(layout);
+  workspace.append(travelDocuments(), layout);
 }
 
 function budgetCards(table) {

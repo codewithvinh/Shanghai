@@ -3,13 +3,10 @@ var PINS = window.PINS = {
   homeinn_hz: {
     group: "hotel",
     k: "khách sạn Hàng Châu · 08–10/01 · 2 đêm",
-    vi: "Homeinn Selected Định An Lộ",
-    name: "如家精选酒店(杭州西湖湖滨定安路地铁站店)",
-    zh: "杭州市上城区延安路126号耀江大厦A座",
-    img: "img/sight-westlake.jpg",
-    tel: "0571-86077977",
-    lat: "30.244835", lng: "120.165478",
-    amap: "https://www.amap.com/?p=B0I1PYM4KB,30.244835,120.165478,%E5%A6%82%E5%AE%B6%E7%B2%BE%E9%80%89%E9%85%92%E5%BA%97(%E6%9D%AD%E5%B7%9E%E8%A5%BF%E6%B9%96%E6%B9%96%E6%BB%A8%E5%AE%9A%E5%AE%89%E8%B7%AF%E5%9C%B0%E9%93%81%E7%AB%99%E5%BA%97),%E5%BB%B6%E5%AE%89%E8%B7%AF126"
+    vi: "Ashy Hotel (Xihu Lakeside Branch)",
+    name: "雅诗酒店（西湖湖滨定安路地铁站店）",
+    zh: "杭州市上城区解放路172号",
+    img: "img/sight-westlake.jpg"
   },
   wuzhen_visitor: {
     group: "hotel",

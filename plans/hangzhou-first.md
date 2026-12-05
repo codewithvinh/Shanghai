@@ -8,19 +8,18 @@ Chuyến đi 8 ngày 7 đêm, có cảnh đẹp, đồ ăn ngon, thời gian đ�
 
 **Thời gian:** 07/01/2027 – 14/01/2027 · Hàng Châu · Ô Trấn · Thượng Hải
 
-**Ngân sách:** trần 20 triệu/người. Các khoản đã có dự toán là khoảng **19.973.000₫/người**.
+**Ngân sách:** trần 20 triệu/người. Các khoản đã có dự toán là khoảng **18.997.011₫/người**.
 **Tỷ giá dùng trong kế hoạch:** 1 CNY ≈ 3.873₫
 
-Lưu ý: giá khách sạn, vé Disney và giờ xe khách trong bản này chỉ là giá tham khảo và lịch mẫu. Khi nào chưa đặt, chưa xuất vé thì mọi thứ vẫn có thể thay đổi.
+Giờ bay và lưu trú lấy từ phiếu xác nhận. Giá Disneyland và giờ xe khách còn là dự toán.
 
-**Chuyến đi:** 9G674 Sun PhuQuoc Airways, bay tối 07/01 từ Hà Nội (HAN), hạ cánh sân bay Phố Đông (PVG), nhà ga 2 vào rạng sáng 08/01.
-**Chuyến về:** 9G675 Sun PhuQuoc Airways, cất cánh 04:15 ngày 14/01 từ Phố Đông (PVG), đến Hà Nội (HAN) lúc 06:55.
-**Giá vé dự kiến:** **12.200.000₫ cho 2 người** (Trip.com ngày 03/12/2026, ~6.100k/người khứ hồi), chưa xuất vé. Mức ~11tr bạn thấy gần với VietJet (~11,15tr/2); Sun PhuQuoc trên Trip lúc kiểm tra là ~12,2tr/2.
-**Khung giờ đang dùng:** 23:05 từ Hà Nội, đến Phố Đông lúc 03:00. Nhớ kiểm tra lại khi đặt.
+**Chuyến đi:** Vietjet Air VJ6010, Nội Bài T2 21:25 ngày 07/01 → Phố Đông T2 01:15 ngày 08/01.
+**Chuyến về:** Vietjet Air VJ6011, Phố Đông T2 02:20 → Nội Bài T2 05:15 ngày 14/01.
+**Vé Vietjet khứ hồi:** đã thanh toán 10.776.000₫ cho hai người.
 
 **Lộ trình:** Hà Nội → sân bay Phố Đông (Thượng Hải) → Hàng Châu → Ô Trấn → Thượng Hải → Hà Nội
 **Đêm đầu tiên:** Mình không thuê khách sạn gần sân bay cho đỡ tốn. Hai bạn đi xe buýt đêm 守航夜宵线 đến Hồng Kiều, rồi bắt tàu đi Hàng Châu.
-**Nơi ở dự kiến:** Homeinn Định An 2 đêm (08–10/01) · một đêm trong Tây Sách · Sushi Light Luxury Hotel chi nhánh Miếu Thành Hoàng 2 đêm (11–13/01), đã chốt.
+**Nơi ở đã đặt:** Ashy Hotel (08–10/01) · Wuzhen Guest House (10–11/01) · Sushi Light Luxury Hotel (11–13/01).
 
 > Sổ tay xem trên điện thoại: [Giang Nam PWA](https://codewithvinh.github.io/Shanghai/trip/)
 
@@ -29,7 +28,7 @@ Lưu ý: giá khách sạn, vé Disney và giờ xe khách trong bản này ch�
 ## 4 trải nghiệm không nên bỏ lỡ
 
 1. **Hai ngày ở Hàng Châu.** Sáng 08/01 dạo Hồ Tây sau khi đáp đêm và lên tàu muộn hơn một chút. Ngày 09/01 ngủ bù, đi mua lụa và trà, tối ra phố Vũ Lâm. Mình không xếp Linh Ẩn vào lịch.
-2. **Đêm lên đèn ở Tây Sách.** Ngủ lại một đêm trong trấn để dạo được cả tối lẫn sáng sớm hôm sau. Khi đặt phòng nhớ hỏi xem gói có kèm hai vé vào khu không.
+2. **Đêm lên đèn ở Tây Sách.** Ngủ lại một đêm trong trấn để dạo được cả tối lẫn sáng sớm hôm sau. Gói phòng kèm hai vé vào khu.
 3. **Một ngày ở Disney.** Thứ ba 12/01. Ưu tiên TRON và Zootopia từ sáng, xem ILLUMINATE! theo lịch công viên rồi đi tàu điện ngầm về.
 4. **Phố chợ Dự Viên lúc lên đèn.** Dạo phố chợ thì không mất vé. Tour đêm trong vườn cổ có lịch riêng, nên tối thứ Tư hai bạn dạo khu thương thành.
 
@@ -38,7 +37,7 @@ Lưu ý: giá khách sạn, vé Disney và giờ xe khách trong bản này ch�
 | Điểm đến | Thành phố | Thời điểm | Vì sao nên đi | Mức |
 | --- | --- | --- | --- | --- |
 | Hồ Tây (西湖 / West Lake) | Hàng Châu | Sáng | Bờ đông không mất phí, sáng 08/01 khá vắng, hợp với lúc vừa bay đêm xuống. | Nên giữ |
-| Ô Trấn Tây Sách (乌镇西栅) | Ô Trấn | Chiều đến sáng hôm sau | Ở ngay trong trấn để đi dạo lúc sớm. Nhớ kiểm tra vé có trong gói phòng chưa. | Nên giữ |
+| Ô Trấn Tây Sách (乌镇西栅) | Ô Trấn | Chiều đến sáng hôm sau | Ở ngay trong trấn để đi dạo lúc sớm. Gói phòng đã kèm vé vào khu. | Nên giữ |
 | Disneyland và ILLUMINATE! | Thượng Hải | Cả ngày | Giữ ngày 12/01. Gần ngày đi hãy xem lại lịch show và giờ tàu về. | Nên giữ |
 | Bến Thượng Hải (外滩) | Thượng Hải | Tối | Đi từ khu Dự Viên ra Bến Thượng Hải để ngắm lên đèn. | Nên đi |
 | Phố chợ Dự Viên (豫园商城) | Thượng Hải | Tối | Đèn đẹp, không cần mua vé vào vườn. Nhớ ghim cổng số 5. | Nên giữ |
@@ -49,17 +48,17 @@ Lưu ý: giá khách sạn, vé Disney và giờ xe khách trong bản này ch�
 
 **Hà Nội → sân bay Phố Đông, không thuê khách sạn gần sân bay**
 
-- Bay từ Hà Nội tối 07/01 (23:05), đến Phố Đông rạng sáng 08/01 (03:00).
+- Bay từ Hà Nội tối 07/01 (21:25), đến Phố Đông rạng sáng 08/01 (01:15).
 - Có thẻ **HSBC TravelOne** → dùng phòng chờ qua **Mastercard Travel Pass** ở Nội Bài trước khi bay.
-- Sau khi nhập cảnh (khoảng 04:30), hai bạn đi xe buýt đêm đến Hồng Kiều để đón tàu đi Hàng Châu. Chuyến này đáp muộn hơn VietJet cũ nên **không còn kịp khung tàu 06:20–06:45**.
+- Sau khi nhập cảnh và lấy hành lý, đi xe buýt đêm đến Hồng Kiều. Giữ khung tàu 07:15–08:00 để có thời gian dự phòng.
 
 | Thời gian | Hoạt động |
 | --- | --- |
-| **~21:05–22:45** | **Phòng chờ Mastercard Travel Pass (Nội Bài).** Làm thủ tục và soi chiếu trước, rồi vào lounge bằng HSBC TravelOne. Kiểm tra lounge còn suất / quy tắc guest trên app Travel Pass gần ngày đi. |
-| **23:05** | **9G674 Sun PhuQuoc Airways**, Hà Nội → Phố Đông, nhà ga 2. Làm thủ tục ở Nội Bài trước 21:05. Giá dự kiến 12.200k cho 2 người trên Trip (03/12/2026), chưa xuất vé nên còn có thể đổi. Giờ bay 23:05 – 03:00 nhớ kiểm tra lại khi đặt. |
-| **03:00–04:30** | **Nhập cảnh Phố Đông, nhà ga 2.** Xuống máy bay, qua hải quan, lấy vali. Nếu đây là lần đầu hai bạn đi bằng visa L thì cứ chừa thời gian đến khoảng 04:30. `上海浦东国际机场T2航站楼` |
-| **04:30** | **Xe buýt đêm 守航夜宵线.** Xe đón ở cả nhà ga 1 và 2. Nhà ga 2 chạy từ 23:03 đến 05:33, đủ khách là xe chạy, tối đa 30 phút một chuyến — còn kịp chuyến cuối nếu nhập cảnh xong trước ~05:00. Giá 18–34 tệ/người, đi khoảng 80 phút. Nhớ xuống đúng điểm **虹桥枢纽东交通中心**, đừng ngủ quên nhé. Đêm này không nên gọi Didi từ Phố Đông đến Hồng Kiều: vừa đắt, vừa dễ kẹt, lại dễ say xe. `上海市闵行区虹桥枢纽东交通中心` |
-| **05:50–07:15** | **Chờ tàu ở Hồng Kiều.** Ăn nhẹ ở 7-Eleven hoặc FamilyMart, soát lại hành lý và hộ chiếu, chừa khoảng 45–60 phút. **Không đặt tàu trước 07:15** — chuỗi đáp 03:00 + nhập cảnh + xe đêm dễ trễ. Ưu tiên khung **07:15–08:00**. `上海虹桥站` |
+| **~19:25–20:45** | **Phòng chờ Mastercard Travel Pass (Nội Bài).** Làm thủ tục và soi chiếu trước, rồi vào lounge bằng HSBC TravelOne. Kiểm tra lounge còn suất / quy tắc guest trên app Travel Pass gần ngày đi. |
+| **21:25** | **Vietjet Air VJ6010**, Nội Bài T2 → Phố Đông T2. Đến sân bay trước 19:25 để làm thủ tục. |
+| **01:15–03:00** | **Nhập cảnh Phố Đông, nhà ga 2.** Xuống máy bay, qua hải quan, lấy vali. Nếu đây là lần đầu hai bạn đi bằng visa L thì cứ chừa thời gian đến khoảng 03:00. `上海浦东国际机场T2航站楼` |
+| **Sau nhập cảnh** | **Xe buýt đêm 守航夜宵线.** Xe đón ở cả nhà ga 1 và 2. Nhà ga 2 chạy từ 23:03 đến 05:33, đủ khách là xe chạy, tối đa 30 phút một chuyến — còn kịp chuyến cuối nếu nhập cảnh xong trước ~05:00. Giá 18–34 tệ/người, đi khoảng 80 phút. Nhớ xuống đúng điểm **虹桥枢纽东交通中心**, đừng ngủ quên nhé. Đêm này không nên gọi Didi từ Phố Đông đến Hồng Kiều: vừa đắt, vừa dễ kẹt, lại dễ say xe. `上海市闵行区虹桥枢纽东交通中心` |
+| **Trước giờ tàu** | **Chờ tàu ở Hồng Kiều.** Ăn nhẹ ở 7-Eleven hoặc FamilyMart, soát lại hành lý và hộ chiếu, chừa khoảng 45–60 phút. Chừa thời gian dự phòng cho nhập cảnh và xe đêm. Ưu tiên khung **07:15–08:00**. `上海虹桥站` |
 
 ---
 
@@ -68,17 +67,17 @@ Lưu ý: giá khách sạn, vé Disney và giờ xe khách trong bản này ch�
 **Hàng Châu · Hồ Tây, Thanh Hà Phường**
 
 - Đón tàu đi Hàng Châu Đông trong khung 07:15–08:00. Đến khách sạn gửi vali, 14:00 nhận phòng.
-- Sáng–trưa dạo bờ đông Hồ Tây (bắt đầu muộn hơn vì bay 9G674), chiều ghé Thanh Hà Phường.
+- Sáng–trưa dạo bờ đông Hồ Tây, chiều ghé Thanh Hà Phường.
 - Tối ăn ở IN77 rồi về nghỉ. Vũ Lâm để sang hôm sau.
 
 | Thời gian | Hoạt động |
 | --- | --- |
 | **07:15–08:30** | **Tàu G từ Hồng Kiều đến Hàng Châu Đông.** Hạng 2 khoảng 73 tệ. Chọn chuyến trong khung 07:15–08:00 trên 12306/Trip gần ngày đi; tránh mọi chuyến trước 07:15. `杭州东站` |
-| **08:30** | **Đi Didi về khách sạn gửi vali**, khoảng 20–30 tệ/xe. Tài xế sẽ hỏi 4 số cuối điện thoại gắn với Alipay. 14:00 mới nhận phòng. Homeinn Selected Định An Lộ `杭州市上城区延安路126号耀江大厦A座` · 0571-86077977 |
+| **08:30** | **Đi Didi về khách sạn gửi vali**, khoảng 20–30 tệ/xe. Tài xế sẽ hỏi 4 số cuối điện thoại gắn với Alipay. 14:00 mới nhận phòng. Ashy Hotel (Xihu Lakeside Branch) · `杭州市上城区解放路172号` |
 | **10:00–13:00** | **Bờ đông Hồ Tây và Đoạn Kiều.** Dạo qua Liễu Lãng Văn Oanh và cầu Tân Hoành Hà, đều miễn phí. Trời lạnh 1–8°C nên nhớ mặc ấm. Đoạn Kiều nằm gần quán 外婆家. Hai bạn không cần cố đi hết một vòng hồ, cũng đừng ép Linh Ẩn vào lịch. Chuyến này là để đi chơi, không phải chạy cho đủ điểm. `杭州市西湖区南山路87号柳浪闻莺` · `杭州市西湖区北山路断桥残雪` |
 | **13:00** | **Trưa: cơm Hàng Châu.** Ưu tiên **外婆家** ở 北山路10号 (thịt Đông Pha, tôm hấp miến, cơm và nước). Nếu đông quá thì có thể sang **新周记** ở 十五奎巷3号 hoặc **绿茶** ở IN77. `杭州市西湖区北山路10号外婆家` |
 | **14:00–18:00** | **Nhận phòng, rồi đi Thanh Hà Phường.** Tắm rửa cho tỉnh táo trước. Phố cổ lên đèn từ khoảng 17:00. Có thể thử bánh Định Thắng (定胜糕) nhân đậu đỏ khi còn nóng, bánh hoa quế (桂花糕) và một xiên kẹo hồ lô (糖葫芦) chia nhau. Nếu ghé IN77, có thể mua thêm một bánh mì bơ ở 黄油与面包 / Butterful. **Tạm chưa mua trà ở phố cổ**, để sang 09/01 ghé 佑圣观路 sẽ hợp lý hơn. `杭州市上城区河坊街180号清河坊` |
-| **19:00** | **Tối ăn ở 绿茶 IN77 rồi về ngủ.** Gọi gà nướng trà xanh, thịt Đông Pha, đậu hũ nồi đá, cơm và nước. Đêm qua gần như thức trắng nên tối nay đừng kéo nhau sang Vũ Lâm, về nghỉ sớm là hợp lý nhất. Khách sạn ở 2 đêm 08–10/01, khoảng 643k/đêm, chưa đặt. `杭州市上城区延安路258号湖滨银泰IN77 C区三楼绿茶` |
+| **19:00** | **Tối ăn ở 绿茶 IN77 rồi về ngủ.** Gọi gà nướng trà xanh, thịt Đông Pha, đậu hũ nồi đá, cơm và nước. Đêm qua gần như thức trắng nên tối nay đừng kéo nhau sang Vũ Lâm, về nghỉ sớm là hợp lý nhất. `杭州市上城区延安路258号湖滨银泰IN77 C区三楼绿茶` |
 
 ---
 
@@ -112,7 +111,7 @@ Nếu trời mưa, hoặc hai bạn muốn dành buổi chiều ở trong nhà, 
 | --- | --- |
 | **08:00–12:00** | **Ăn sáng và trả phòng.** Quán 新丰小吃 gần khách sạn có tiểu long bao và sinh tiễn. Trưa ăn nhẹ ở Qiantangli hoặc một tô mì. Lụa và trà đã mua hôm 09/01 rồi. Trả phòng lúc 12:00, sau đó đi Didi hoặc tàu điện ngầm một ga ra bến 城站. |
 | **13:45** | **Xe khách từ 城站 đến Tây Sách.** Bến **杭州城站汽车客运站** (`杭州市上城区环城东路12号杭州城站汽车客运站`). Vé ghi **乌镇西栅**, khoảng 35–45 tệ, đi mất khoảng 90 phút. Chốt chuyến **13:45**, dự phòng 14:45. Nên mua trực tiếp ở quầy bằng hộ chiếu, vì ứng dụng nhiều khi chỉ nhận CMND Trung Quốc. Hai bạn đến trước 45 phút. Đây là lịch mẫu, gần ngày đi hãy mua vé và kiểm tra lại. Nếu hết chuyến, sang bến ở ga Đông, tầng G (`杭州火车东站东广场G层北侧杭州长运公路汽车站`). Nhớ xuống ở trung tâm đón khách, không phải cổng Nam. `浙江省桐乡市乌镇西栅游客服务中心` |
-| **15:00–22:00** | **Nhận phòng và dạo Tây Sách về đêm.** Nhà dân trong trấn khoảng 1.861.000₫/đêm theo báo giá tham khảo, chưa đặt. Hãy xác nhận gói phòng có hai vé vào Tây Sách trước khi mua vé lẻ. Có thể đi thuyền lúc hoàng hôn, khoảng 60 tệ. Đền Nguyệt Lão và cây Phu Thê là điểm tùy chọn, khoảng 20 tệ. Tối ăn lẩu bò tê cay hai ngăn, dự trù 153 tệ cho thực đơn mẫu. Sau đó dạo phố ăn vặt, thử bánh Kiều Lý Kiều. Tên và địa chỉ quán lẩu chờ xác nhận. `浙江省桐乡市乌镇石佛南路18号西栅景区` |
+| **15:00–22:00** | **Nhận phòng và dạo Tây Sách về đêm.** Wuzhen Guest House đã đặt, gồm vé vào Tây Sách cho hai người. Có thể đi thuyền lúc hoàng hôn, khoảng 60 tệ. Đền Nguyệt Lão và cây Phu Thê là điểm tùy chọn, khoảng 20 tệ. Tối ăn lẩu bò tê cay hai ngăn, dự trù 153 tệ cho thực đơn mẫu. Sau đó dạo phố ăn vặt, thử bánh Kiều Lý Kiều. Tên và địa chỉ quán lẩu chờ xác nhận. `浙江省桐乡市乌镇石佛南路18号西栅景区` |
 
 **Nếu lỡ xe:** Đi tàu từ Hàng Châu Đông đến Đồng Hương, rồi gọi xe từ ga Đồng Hương vào Tây Sách. `桐乡站`
 
@@ -157,7 +156,7 @@ Nếu trời mưa, hoặc hai bạn muốn dành buổi chiều ở trong nhà, 
 
 - Sáng trả phòng và gửi vali ở khách sạn rồi mới đi dạo khu Vũ Khang.
 - Chiều ghé Cổng 1 Dự Viên mua quà rồi dạo phố chợ lên đèn, sau đó quay lại lấy vali, rồi đi tàu điện ngầm tuyến 2 ra sân bay Phố Đông.
-- Chuyến bay về dự kiến cất cánh lúc 04:15 ngày 14/01 (9G675).
+- Chuyến Vietjet VJ6011 cất cánh lúc 02:20 ngày 14/01.
 
 | Thời gian | Hoạt động |
 | --- | --- |
@@ -165,17 +164,17 @@ Nếu trời mưa, hoặc hai bạn muốn dành buổi chiều ở trong nhà, 
 | **08:30–13:00** | **Vũ Khang, An Phúc, mì lươn.** Chụp tòa nhà Vũ Khang từ góc chéo, rồi ngồi cà phê ở phố An Phúc. Trưa ăn ở 瀚祥本帮面馆, 淮海中路1861. `上海市徐汇区武康路武康大楼` · `上海市徐汇区淮海中路1861号瀚祥本帮面馆` |
 | **13:00–15:30** | **Tân Thiên Địa hoặc Điền Tử Phường.** Chọn một khu để dạo và chụp ảnh. Nếu muốn ghé Harmay thì ưu tiên Tân Thiên Địa. `上海市黄浦区太仓路181弄新天地` · `上海市黄浦区泰康路210弄田子坊` |
 | **16:00–20:00** | **Mua quà và dạo phố chợ Dự Viên.** Ghé Cổng 1 (豫园商城1号门) trước, đi sâu vào khu quầy và so giá 2–3 chỗ cho kem tay, nam châm, móc khóa và đồ nhỏ. Sau đó mua bánh bướm đóng gói và kẹo sữa Đại Bạch Thố ở khu Dự Viên / Miếu Thành Hoàng. Ghé quầy bánh sớm để có thời gian xếp hàng. Mua xong, dạo quanh Cửu Khúc Kiều và Hồ Tâm Đình lúc lên đèn. Có thể ăn thịt xiên hoặc ghé 南翔馒头店. `上海市黄浦区豫园商城1号门` · `上海市黄浦区豫园商城5号门` |
-| **21:30–04:15** | **Lấy hành lý, ra sân bay Phố Đông.** Lấy vali và rời khách sạn khoảng **22:00–22:30** (bay 04:15 nên không cần ra sớm như chuyến 02:20 cũ). Tàu điện ngầm tuyến 2 mất khoảng một giờ, vé dự kiến 7 tệ. Làm thủ tục trước 02:15. 9G675 dự kiến bay 04:15 ngày 14/01, đến Hà Nội lúc 06:55. `上海浦东国际机场T2航站楼` |
+| **~20:30** | **Lấy hành lý, ra sân bay Phố Đông T2.** Đi metro tuyến 2, dự trù khoảng một giờ. Chuyến VJ6011 bay 02:20 ngày 14/01, đến Nội Bài T2 lúc 05:15. `上海浦东国际机场T2航站楼` |
 
 ---
 
-## 3 chỗ ở (chưa đặt)
+## 3 chỗ ở đã đặt
 
 | Đêm | Chỗ ở | Địa chỉ để sao chép | Ghi chú |
 | --- | --- | --- | --- |
-| 08–10/01 · 2 đêm | Homeinn Selected Định An Lộ | `杭州市上城区延安路126号耀江大厦A座` | ~643k/đêm · giá Trip.com ngày 17/11, chưa mở đặt xa · 0571-86077977 |
-| 10–11/01 · 1 đêm | Gửi vali ở trung tâm đón khách Tây Sách | `浙江省桐乡市乌镇西栅游客服务中心` | Ngủ nhà dân trong trấn ~1.861k · +86-573-88731088 |
-| 11–13/01 · 2 đêm · đã chốt | [Sushi Light Luxury Hotel (Shanghai Bund City God Temple)](https://www.trip.com/hotels/shanghai-hotel-detail-22273655/sushi-light-luxury-hotel-shanghai-bund-chenghuang-temple-branch/) | `上海市黄浦区丽水路1号，近人民路` | Tạm tính 3.237.598đ/2 đêm · +86-21-68800999 |
+| 08–10/01 · 2 đêm | Ashy Hotel (Xihu Lakeside Branch) | `杭州市上城区解放路172号` | 1.323.286₫ đã trả · nhận sau 14:00, trả trước 12:00 |
+| 10–11/01 · 1 đêm | Wuzhen Guest House | `浙江省桐乡市乌镇西栅游客服务中心` | 1.800.485₫ đã trả · nhận sau 15:00, trả trước 12:00 · gồm bữa sáng và vé Tây Sách cho hai người |
+| 11–13/01 · 2 đêm · đã chốt | [Sushi Light Luxury Hotel (Shanghai Bund City God Temple)](https://www.trip.com/hotels/shanghai-hotel-detail-22273655/sushi-light-luxury-hotel-shanghai-bund-chenghuang-temple-branch/) | `上海市黄浦区丽水路1号，近人民路` | 2.969.250₫ đã trả · nhận sau 14:00, trả trước 12:00 · +86-21-68800999 |
 
 ---
 
@@ -283,7 +282,7 @@ Giá lấy từ bảng tham khảo (khoảng 1 CNY ≈ 3.858–3.873₫), chưa 
 | Chặng | Cách đi | Ước tính | Mẹo |
 | --- | --- | --- | --- |
 | Phố Đông (nhà ga 2) → Hồng Kiều | Xe buýt đêm 守航夜宵线 | 68 tệ | Xuống ở 虹桥枢纽东交通中心 |
-| Hồng Kiều → Hàng Châu Đông | Tàu G 07:15–08:00 | 146 tệ | Không đặt trước 07:15 vì đáp 03:00. Đến ga sớm 45–60 phút |
+| Hồng Kiều → Hàng Châu Đông | Tàu G 07:15–08:00 | 146 tệ | Khung dự kiến, đến ga sớm 45–60 phút |
 | Ga → khách sạn ở Hàng Châu | Didi | ~50 tệ | Đọc 4 số cuối điện thoại Alipay |
 | Khách sạn Định An → bến 城站 | Didi / tàu điện ngầm 1 ga | ~20 tệ | 环城东路12号 |
 | 城站 → Tây Sách | Xe khách 13:45 | 70–90 tệ | Vé ghi 乌镇西栅. Dự phòng 14:45 hoặc bến ga Đông |
@@ -291,7 +290,7 @@ Giá lấy từ bảng tham khảo (khoảng 1 CNY ≈ 3.858–3.873₫), chưa 
 | Tàu điện ngầm Thượng Hải, Disney, sân bay Phố Đông | Quét QR Alipay | ~60 tệ | Nhớ đổi thành phố trong Alipay |
 | Dự phòng khi lỡ xe khách | Didi và tàu Đồng Hương | 100 tệ | Lấy từ quỹ phát sinh |
 
-Tổng di chuyển nội địa khoảng 586 tệ cho 2 người, chưa tính vé bay. Vé Sun PhuQuoc **12.200.000₫ cho 2 người** theo Trip.com ngày 03/12/2026. Vì chưa xuất vé nên giá vẫn có thể thay đổi.
+Tổng di chuyển nội địa khoảng 586 tệ cho hai người. Vé Vietjet khứ hồi đã thanh toán 10.776.000₫ cho hai người.
 
 ---
 
@@ -319,72 +318,74 @@ Tổng di chuyển nội địa khoảng 586 tệ cho 2 người, chưa tính v�
 
 ### Chi tiết từng ngày cho 2 người
 
-Tỷ giá: **1 tệ ≈ 3.873đ**. Vé khứ hồi tính vào 07/01; tiền phòng tính vào ngày nhận phòng.
+Tỷ giá dự toán **1 tệ ≈ 3.873đ**. Tiền phòng ghi theo số thực trả đã gồm VAT và tính vào ngày nhận phòng. Tiền vé Vietjet ghi theo số thực trả do bạn xác nhận.
 
 | Ngày | Khoản chi | Đơn giá (tệ) | Đơn giá (VNĐ) | Số lượng | Thành tiền |
 | --- | --- | ---: | ---: | --- | ---: |
-| 07/01 · Hà Nội → Phố Đông | Vé Sun PhuQuoc khứ hồi (9G674/9G675) | — | 6.100.000đ | 2 vé | 12.200.000đ |
+| 07/01 · Hà Nội → Phố Đông | Vé Vietjet khứ hồi (VJ6010/VJ6011) · đã thanh toán | — | 5.388.000đ | 2 vé | 10.776.000đ |
 |  | Xe buýt đêm Phố Đông → Hồng Kiều | 34 | 131.682đ | 2 vé | 263.000đ |
-|  | **Tổng 07/01** |  |  |  | **12.463.000đ** |
+|  | **Tổng 07/01** |  |  |  | **11.039.000đ** |
 | 08/01 · Hàng Châu | Tàu Hồng Kiều → Hàng Châu Đông | 73 | 282.729đ | 2 vé | 565.000đ |
 |  | Didi ga → khách sạn | 30 | 116.190đ | 1 xe | 116.000đ |
-|  | Homeinn Định An | — | 643.000đ | 2 đêm | 1.286.000đ |
+|  | Ashy Hotel · đã thanh toán | — | — | 2 đêm | 1.323.286đ |
 |  | Trưa 外婆家 | — | — | 1 bữa | 352.000đ |
 |  | Ăn vặt Thanh Hà Phường | — | — | 1 khoản | 163.000đ |
 |  | Ăn vặt Butterful IN77 | 26 | 100.698đ | 1 chiếc | 101.000đ |
 |  | Tối 绿茶 IN77 | — | — | 1 bữa | 546.000đ |
-|  | **Tổng 08/01** |  |  |  | **3.130.000đ** |
+|  | **Tổng 08/01** |  |  |  | **3.166.286đ** |
 | 09/01 · Hàng Châu | Sáng 新丰小吃 | 10 | 38.730đ | 2 phần | 77.000đ |
 |  | Cà phê MANNER | 18 | 69.714đ | 2 ly | 139.000đ |
 |  | Trưa 齐心老弄堂面馆 | 40 | 154.920đ | 2 tô | 310.000đ |
 |  | Trà sữa CHAGEE | 20 | 77.460đ | 2 ly | 155.000đ |
 |  | Tối 蟹叁寳 | 120 | 464.760đ | 1 bữa | 465.000đ |
 |  | Vé 杭州植物园 | 10 | 38.730đ | 2 vé | 77.000đ |
-|  | **Tổng 09/01** |  |  |  | **1.224.000đ** |
+|  | **Tổng 09/01** |  |  |  | **1.223.000đ** |
 | 10/01 · Hàng Châu → Ô Trấn | Khách sạn → bến xe | 20 | 77.460đ | 1 chặng | 77.000đ |
 |  | Xe khách → Tây Sách | 45 | 174.285đ | 2 vé | 349.000đ |
-|  | Nhà dân Tây Sách | — | 1.861.000đ | 1 đêm | 1.861.000đ |
+|  | Wuzhen Guest House · đã thanh toán | — | — | 1 đêm | 1.800.485đ |
 |  | Bánh Định Thắng | 5 | 19.365đ | 2 cái | 39.000đ |
 |  | Trà bánh Kiều Lý Kiều | 30 | 116.190đ | 2 phần | 232.000đ |
 |  | Lẩu bò Ô Trấn | 153 | 592.569đ | 1 bữa | 593.000đ |
 |  | Ăn vặt Tây Sách | 20 | 77.460đ | 1 khoản | 77.000đ |
-|  | **Tổng 10/01** |  |  |  | **3.228.000đ** |
-| 11/01 · Ô Trấn → Thượng Hải | Ăn sáng tại chỗ | 30 | 116.190đ | 2 suất | 232.000đ |
+|  | **Tổng 10/01** |  |  |  | **3.167.485đ** |
+| 11/01 · Ô Trấn → Thượng Hải | Ăn sáng đã gồm trong phòng | — | — | 2 suất | 0đ |
 |  | Ăn trưa nhẹ trong trấn | 21 | 81.333đ | 2 phần | 163.000đ |
 |  | Xe Tây Sách → Nam Thượng Hải | 55 | 213.015đ | 2 vé | 426.000đ |
 |  | Metro về khách sạn | 8 | 30.984đ | 2 vé | 62.000đ |
-|  | Sushi Light Luxury Hotel | — | 1.618.799đ | 2 đêm | 3.238.000đ |
+|  | Sushi Light Luxury Hotel · đã thanh toán | — | — | 2 đêm | 2.969.250đ |
 |  | Tối 裕兴记 | 78 | 302.094đ | 1 phần | 302.000đ |
 |  | Trà Nam Kinh Lộ / Lục Gia Chủy | 22 | 85.206đ | 2 ly | 170.000đ |
-|  | **Tổng 11/01** |  |  |  | **4.593.000đ** |
+|  | **Tổng 11/01** |  |  |  | **4.092.250đ** |
 | 12/01 · Disneyland | Metro khứ hồi | 14 | 54.222đ | 1 khoản | 54.000đ |
 |  | Vé Disneyland | — | 1.611.539đ | 2 vé | 3.223.000đ |
 |  | Cà phê Luckin | 15 | 58.095đ | 2 ly | 116.000đ |
 |  | Trưa trong công viên | 65 | 251.745đ | 2 suất | 503.000đ |
 |  | Kem Zootopia | 45 | 174.285đ | 2 cây | 349.000đ |
 |  | Tối trong công viên | 46 | 178.158đ | 2 suất | 356.000đ |
-|  | **Tổng 12/01** |  |  |  | **4.602.000đ** |
+|  | **Tổng 12/01** |  |  |  | **4.601.000đ** |
 | 13–14/01 · Thượng Hải → Hà Nội | Sáng 小杨生煎 | 15 | 58.095đ | 2 phần | 116.000đ |
 |  | Cà phê 13DE MARZO | 40 | 154.920đ | 2 ly | 310.000đ |
 |  | Trưa 瀚祥本帮面馆 | 31 | 120.063đ | 2 tô | 240.000đ |
 |  | 南翔馒头店 | 45 | 174.285đ | 1 xửng | 174.000đ |
 |  | CHAGEE sân bay | 20 | 77.460đ | 2 ly | 155.000đ |
 |  | Metro ra sân bay | 7 | 27.111đ | 2 vé | 54.000đ |
-|  | **Tổng 13–14/01** |  |  |  | **1.050.000đ** |
-|  | **Tổng chi tiêu theo ngày** |  |  |  | **30.290.000đ** |
+|  | **Tổng 13–14/01** |  |  |  | **1.049.000đ** |
+|  | **Tổng chi tiêu theo ngày** |  |  |  | **28.338.021đ** |
 
 ### Tổng ngân sách
 
+**Đã thanh toán: 16.869.021đ cho hai người**, gồm vé Vietjet và ba khách sạn. Phần ngân sách còn lại theo dự toán là **21.125.000đ**.
+
 | Khoản | Đơn giá (tệ) | Đơn giá (VNĐ) | Số lượng | Thành tiền |
 | --- | ---: | ---: | --- | ---: |
-| Chi tiêu theo ngày | — | — | — | 30.290.000đ |
+| Chi tiêu theo ngày | — | — | — | 28.338.021đ |
 | Visa | — | 2.300.000đ | 2 người | 4.600.000đ |
 | eSIM | — | 250.000đ | 2 người | 500.000đ |
 | Giỏ quà lưu niệm | 660 | 2.556.180đ | 1 giỏ | 2.556.000đ |
 | Quỹ phát sinh | — | 1.000.000đ | 2 người | 2.000.000đ |
-| **Tạm tính cho hai người** | | | | **39.946.000đ** |
-| **Tạm tính mỗi người** | | | | **19.973.000đ** |
-| **Còn lại** | | | | **54.000đ** |
+| **Tạm tính cho hai người** | | | | **37.994.021đ** |
+| **Tạm tính mỗi người** | | | | **18.997.011đ** |
+| **Còn lại** | | | | **2.005.979đ** |
 
 ### Quà lưu niệm cho 2 người
 
@@ -405,12 +406,12 @@ Mua ở Dự Viên ngày 13/01.
 
 ### Giấy tờ & đặt chỗ
 
-- [ ] Vé bay 9G674 ngày 07/01 và 9G675 ngày 14/01 (Sun PhuQuoc)
+- [ ] Vé Vietjet VJ6010 ngày 07/01 và VJ6011 ngày 14/01
 - [ ] Visa L và hộ chiếu bản gốc (còn hạn)
 - [ ] Kiểm tra nghĩa vụ thuế / MST trước khi ra sân bay (nhóm FB: có người bị chặn xuất cảnh ở Nội Bài)
 - [ ] Tàu 08/01 Hồng Kiều → Hàng Châu Đông, khung 07:15–08:00
 - [ ] Xe khách 10/01 13:45 城站 → Tây Sách; xe sáng 11/01 Tây Sách → Nam Thượng Hải
-- [ ] 3 chỗ ở: Homeinn Hàng Châu, Tây Sách (kèm 2 vé), Sushi Thượng Hải
+- [ ] 3 phiếu nhận phòng: Ashy, Wuzhen Guest House và Sushi Light Luxury
 - [ ] Vé Disney ngày 12/01
 - [ ] Lưu / in offline: hộ chiếu+visa, vé khứ hồi, booking KS, lịch trình ngắn tiếng Anh/Trung
 
@@ -426,10 +427,10 @@ Mua ở Dự Viên ngày 13/01.
 ### Ngay trước / ngày bay 07/01
 
 - [ ] Khai tờ nhập cảnh online: Alipay tìm **移民局12367** (hoặc **12367**) → **外国人入境卡填报**; cũng được qua https://s.nia.gov.cn/ArrivalCardFillingPC/ — làm trong ~24h trước bay, lưu QR (miễn phí, chỉ kênh chính thức)
-- [ ] Check-in online Sun PhuQuoc; làm thủ tục Nội Bài trước 21:05
+- [ ] Check-in online Vietjet và đến Nội Bài T2 trước 19:25
 - [ ] Phòng chờ Mastercard Travel Pass (HSBC TravelOne) sau soi chiếu
 - [ ] Tới PVG: bật data eSIM → bật vị trí Alipay và xác thực lại nếu bị treo
 
 ---
 
-Nguồn: `public/hangzhou-trip.html` v2026-12-03 + tip nhóm FB review Trung Quốc (eSIM, định vị MXH, Alipay 12367). Vé Sun PhuQuoc / Sushi đã chốt; Homeinn/Tây Sách chưa đặt.
+Nguồn xác nhận: hành trình điện tử Vietjet và ba phiếu nhận phòng Trip.com.

@@ -1,5 +1,5 @@
 const prefix = 'giang-nam:' + self.registration.scope + ':';
-const cacheName = prefix + 'b26903422777274c';
+const cacheName = prefix + 'f3f085cea26e82bb';
 const shell = new URL('./index.html', self.registration.scope).href;
 const localAssets = [
   './index.html', './trip.css', './trip.js', './data.json', './manifest.webmanifest',
@@ -40,6 +40,14 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (request.method !== 'GET' || url.origin !== self.location.origin) return;
   const scope = self.registration.scope;
+  const pdfDirectory = new URL('./private-pdfs/', scope);
+  if (url.pathname.startsWith(pdfDirectory.pathname)) {
+    event.respondWith((async () => {
+      const cache = await caches.open('giang-nam-private-pdfs:' + pdfDirectory.pathname);
+      return (await cache.match(request)) || fetch(request);
+    })());
+    return;
+  }
   const navigate = request.mode === 'navigate' && (url.origin + url.pathname === scope || url.origin + url.pathname === shell);
   event.respondWith((async () => {
     const cache = await caches.open(cacheName);

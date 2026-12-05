@@ -2,7 +2,7 @@
 
 ## 07–08/01 · Nối chuyến Hồng Kiều
 
-- **9G674** 07/01 **23:05** → PVG **03:00**; xe đêm T2 đến **05:33**; nhập cảnh xong trước ~05:00.
+- **VJ6010** 07/01 **21:25** → PVG **01:15 ngày 08/01**; xe đêm T2 đến **05:33**; nhập cảnh xong trước ~05:00.
 - Tàu Hồng Kiều → Hàng Châu Đông **07:15–08:00** (không đặt trước 07:15).
 
 ## 10–11/01 · Tây Sách
@@ -17,4 +17,4 @@
 ## 13/01 · Ngày về
 
 - Sáng Vũ Khang; chiều Dự Viên phố chợ (không tour đêm vườn).
-- Rời KS **22:00–22:30** cho **9G675** bay **04:15** ngày 14/01.
+- Rời khách sạn khoảng **20:30 ngày 13/01** cho **VJ6011** bay **02:20** ngày 14/01.
