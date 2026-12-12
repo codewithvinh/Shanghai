@@ -147,7 +147,7 @@ export function amapDayLink(pins, userAgent = '', touchPoints = 0) {
 }
 
 export function mapView(workspace, pins, { element, searchable, categories, routes }) {
-  const dayFilter = element('label', 'Lộ trình theo ngày', 'map-filter map-day-filter');
+  const dayFilter = element('label', 'Lộ trình theo ngày', 'trip-select map-day-filter');
   const daySelect = element('select');
   for (const date of ['', ...Object.keys(routes || {})]) {
     const option = element('option', date ? date.replace('-', '/') : 'Tất cả địa điểm');
@@ -171,7 +171,7 @@ export function mapView(workspace, pins, { element, searchable, categories, rout
   input.type = 'search';
   input.placeholder = 'Tên tiếng Việt hoặc tiếng Trung';
   search.append(input);
-  const filter = element('label', 'Loại địa điểm', 'map-filter');
+  const filter = element('label', 'Loại địa điểm', 'trip-select');
   const select = element('select');
   for (const [key, name] of Object.entries({ '': 'Tất cả', ...categories })) {
     const option = element('option', name);

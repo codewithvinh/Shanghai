@@ -268,9 +268,9 @@ const noiBai = ['HAN', 'Nội Bài · T2'];
 const pudong = ['PVG', 'Phố Đông · T2'];
 const stops = [
   { title: 'Hà Nội → Thượng Hải', days: [0], flight: ['VJ6010', '21:25', '01:15', '2 giờ 50 phút', noiBai, pudong, 'Đến 08/01'] },
-  { title: 'Hàng Châu', days: [1, 2], pin: 'homeinn_hz', stay: ['Ashy Hotel (Xihu Lakeside Branch)', '172 Jiefang Road, quận Thượng Thành, Hàng Châu', '08/01', '10/01', '14:00', '2 đêm', 1323286] },
+  { title: 'Hàng Châu', days: [1, 2], pin: 'homeinn_hz', stay: ['Ashy Hotel (Xihu Lakeside Branch)', '172 Jiefang Road, quận Thượng Thành, Hàng Châu', '08/01', '10/01', '14:00', '2 đêm', 1243286] },
   { title: 'Ô Trấn', days: [3], pin: 'wuzhen_visitor', stay: ['Wuzhen Guest House', 'Quầy lễ tân, Trung tâm đón khách Tây Sách, Đồng Hương', '10/01', '11/01', '15:00', '1 đêm', 1800485, 'Gồm bữa sáng và vé vào Tây Sách cho 2 người.'] },
-  { title: 'Thượng Hải', days: [4, 5, 6], pin: 'sushi_sh', stay: ['Sushi Light Luxury Hotel (Shanghai Bund City God Temple)', 'Số 1 Lishui Road, giao Renmin Road, quận Hoàng Phố', '11/01', '13/01', '14:00', '2 đêm', 2969250] },
+  { title: 'Thượng Hải', days: [4, 5, 6], pin: 'sushi_sh', stay: ['Sushi Light Luxury Hotel (Shanghai Bund City God Temple)', 'Số 1 Lishui Road, giao Renmin Road, quận Hoàng Phố', '11/01', '13/01', '14:00', '2 đêm', 2716552] },
   { title: 'Thượng Hải → Hà Nội', days: [7], flight: ['VJ6011', '02:20', '05:15', '3 giờ 55 phút', pudong, noiBai] },
 ];
 
@@ -651,6 +651,202 @@ function syncTicket(plan) {
   costs.classList.toggle('is-over', estimate > budgetCap);
 }
 
+const menuExchangeRate = 3873;
+const menuCurrency = new Intl.NumberFormat('vi-VN', { maximumFractionDigits: 2 });
+const yuan = (amount) => '¥' + menuCurrency.format(amount);
+const foodOrders = new WeakMap();
+
+function currentFoodOrder(menu) {
+  return foodOrders.get(menu) ?? menu.items.map(({ selected, quantity }) => ({ selected, quantity }));
+}
+
+function foodOrderTotal(menu, order) {
+  return menu.items.reduce((sum, item, index) => {
+    const { selected, quantity } = order[index];
+    return sum + (selected ? item.price * quantity : 0);
+  }, 0);
+}
+
+function foodMenuDialog(menu, onOrderChange) {
+  const dialog = element('dialog', null, 'food-menu-dialog');
+  const heading = element('header', null, 'food-menu-header');
+  const title = element('h3', menu.venue);
+  title.id = 'food-menu-title';
+  dialog.setAttribute('aria-labelledby', title.id);
+  const close = element('button', 'Đóng');
+  close.type = 'button';
+  close.addEventListener('click', () => dialog.close());
+  heading.append(title, close);
+  dialog.addEventListener('click', ({ target }) => {
+    if (target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => dialog.remove(), { once: true });
+  if (menu.items.every((item) => item.included)) {
+    dialog.append(heading, element('p', menu.day + ' · Bữa sáng cho 2 người đã gồm trong tiền phòng.', 'food-menu-note'));
+    return dialog;
+  }
+
+  const list = element('div', null, 'food-menu-list');
+  const footer = element('footer', null, 'food-menu-footer');
+  const totals = element('div', null, 'food-menu-totals');
+  const total = element('strong');
+  const totalVnd = element('small');
+  const perPerson = element('strong');
+  const perPersonVnd = element('small');
+  const status = element('p', null, 'food-menu-status');
+  status.setAttribute('role', 'status');
+  totals.setAttribute('aria-live', 'polite');
+  for (const [name, amount, equivalent] of [
+    ['Tổng hóa đơn', total, totalVnd], ['Chi phí/người · 2 người', perPerson, perPersonVnd],
+  ]) {
+    const figure = element('div');
+    figure.append(element('span', name), amount, equivalent);
+    totals.append(figure);
+  }
+  const order = currentFoodOrder(menu);
+  const rows = menu.items.map((item, index) => {
+    const row = element('div', null, 'food-menu-row');
+    const select = element('input');
+    select.type = 'checkbox';
+    select.checked = Boolean(order[index].selected);
+    const body = element('span', null, 'food-item-name');
+    const chinese = element('span', item.zh);
+    chinese.lang = 'zh-CN';
+    body.append(element('strong', item.name), chinese);
+    if (item.note) body.append(element('small', item.note));
+    const label = element('label');
+    label.append(select, body);
+    const quantity = element('input');
+    quantity.type = 'number';
+    quantity.min = '1';
+    quantity.max = '99';
+    quantity.value = String(order[index].quantity);
+    quantity.setAttribute('aria-label', 'Số lượng ' + item.name);
+    const amount = element('span', yuan(item.price) + ' / suất', 'food-item-price');
+    row.append(label, quantity, amount);
+    list.append(row);
+    return { item, select, quantity };
+  });
+  const count = ({ quantity }) => Math.max(1, Math.min(99, Math.trunc(Number(quantity.value)) || 1));
+  const copy = element('button', 'Sao chép món ăn tiếng Trung');
+  copy.type = 'button';
+  function updateTotal() {
+    const selection = rows.map((row) => ({ selected: row.select.checked, quantity: count(row) }));
+    const sum = foodOrderTotal(menu, selection);
+    foodOrders.set(menu, selection);
+    onOrderChange(sum);
+    total.textContent = yuan(sum);
+    totalVnd.textContent = money(Math.round(sum * menuExchangeRate));
+    perPerson.textContent = yuan(sum / 2);
+    perPersonVnd.textContent = money(Math.round(sum * menuExchangeRate / 2));
+    copy.disabled = !rows.some(({ select }) => select.checked);
+  }
+  list.addEventListener('input', () => { status.textContent = ''; updateTotal(); });
+  list.addEventListener('change', ({ target }) => {
+    if (target.type === 'number') target.value = String(count({ quantity: target }));
+    updateTotal();
+  });
+  copy.addEventListener('click', async () => {
+    const text = rows.filter(({ select }) => select.checked)
+      .map((row) => row.item.zh + ' × ' + count(row)).join('\n');
+    try {
+      await navigator.clipboard.writeText(text);
+      status.textContent = 'Đã sao chép món đã chọn.';
+    } catch {
+      const order = element('textarea');
+      order.value = text;
+      order.readOnly = true;
+      order.setAttribute('aria-label', 'Món đã chọn bằng tiếng Trung');
+      status.replaceChildren(element('span', 'Chọn và sao chép danh sách bên dưới.'), order);
+      order.select();
+    }
+  });
+  const priceNote = element('p', menu.day + ' · ' + menu.meals.join(' / ') +
+    (menu.source ? ' · Giá theo thực đơn công bố' : ' · Giá dự trù, kiểm tra lại tại quán'), 'food-menu-note');
+  if (menu.source) priceNote.append(' · ', externalLink('Xem thực đơn', menu.source));
+  footer.append(totals, element('small', 'Quy đổi theo kế hoạch · 1 CNY ≈ ' + money(menuExchangeRate)), copy, status);
+  dialog.append(heading, priceNote, list, footer);
+  updateTotal();
+  return dialog;
+}
+
+const diningDays = {
+  '08/01': { city: 'Hàng Châu', stops: ['Wumingshi Noodle · 无名氏面馆', '外婆家', 'Thanh Hà Phường', 'Xin Bai Lu · 新白鹿餐厅'] },
+  '09/01': { city: 'Hàng Châu', stops: ['新丰小吃', 'Wuzi Noodle · 伍子面馆', '绿茶 IN77', '蟹叁寳 / Cua Tam Bảo'] },
+  '10/01': { city: 'Hàng Châu → Ô Trấn', stops: ['新丰小吃', 'Tây Sách', 'Kiều Lý Kiều', 'Lẩu Lâm Gia Gia · Tây Sách'] },
+  '11/01': { city: 'Ô Trấn → Thượng Hải', stops: ['Wuzhen Guest House', 'Trong trấn', '蟹叁寳 / Cua Tam Bảo', 'Trà sữa · Nam Kinh Đông / Lục Gia Chủy'] },
+  '12/01': { city: 'Disneyland', stops: ['Đại Hồ Xuân · 大壶春（豫园店）', 'LUCKIN', 'Zootopia'] },
+  '13/01': { city: 'Thượng Hải', stops: ['Đức Hưng · 德兴面馆', '瀚祥 · Vũ Khang', '南翔馒头店', 'CHAGEE PVG T2'] },
+};
+let selectedDiningDay;
+
+function foodMenuCards() {
+  const section = element('div', null, 'food-menu-days');
+  const menus = data.foodMenus ?? [];
+  const days = [...new Set(menus.map(({ day }) => day))];
+  const label = element('label', null, 'trip-select food-day-filter');
+  const select = element('select');
+  label.append(element('span', 'Chọn ngày'), select);
+  for (const day of days) {
+    const option = element('option', day + (diningDays[day] ? ' · ' + diningDays[day].city : ''));
+    option.value = day;
+    select.append(option);
+  }
+  const content = element('div', null, 'food-day-content');
+
+  function menuButton(menu) {
+    const button = element('button', null, 'food-menu-card');
+    button.type = 'button';
+    button.setAttribute('aria-haspopup', 'dialog');
+    const details = element('span', null, 'food-menu-card-label');
+    details.append(element('span', menu.meals.join(' / ')), element('strong', menu.venue));
+    const price = element('span', null, 'food-menu-card-price');
+    const included = menu.items.every((item) => item.included);
+    const estimate = element('strong');
+    const unit = element('small');
+    const minPrice = Math.min(...menu.items.map(({ price }) => price));
+    function showEstimate(sum) {
+      estimate.textContent = included ? 'Đã gồm' : sum ? yuan(sum) : 'Từ ' + yuan(minPrice);
+      unit.textContent = included ? 'trong phòng' : sum ? 'cho 2 người' : 'theo món';
+    }
+    showEstimate(foodOrderTotal(menu, currentFoodOrder(menu)));
+    price.append(estimate, unit);
+    button.append(details, price);
+    button.addEventListener('click', () => {
+      const dialog = foodMenuDialog(menu, showEstimate);
+      workspace.append(dialog);
+      dialog.showModal();
+    });
+    return button;
+  }
+
+  function showDay() {
+    selectedDiningDay = select.value;
+    const daily = menus.filter(({ day }) => day === selectedDiningDay);
+    const plannedNames = diningDays[selectedDiningDay]?.stops ?? daily.map(({ venue }) => venue);
+    const byName = new Map(daily.map((menu) => [menu.venue, menu]));
+    const planned = plannedNames.map((name) => byName.get(name)).filter(Boolean);
+    const extras = daily.filter((menu) => !planned.includes(menu));
+    const cards = element('div', null, 'food-menu-cards');
+    cards.append(...planned.map(menuButton));
+    content.replaceChildren(cards);
+    if (extras.length) {
+      const more = element('details', null, 'food-menu-extras');
+      const options = element('div', null, 'food-menu-cards');
+      options.append(...extras.map(menuButton));
+      more.append(element('summary', 'Xem thêm lựa chọn (' + extras.length + ')'), options);
+      content.append(more);
+    }
+  }
+
+  if (!days.length) return element('p', 'Chưa có thực đơn cho chuyến đi.');
+  select.value = days.includes(selectedDiningDay) ? selectedDiningDay : days[0];
+  select.addEventListener('change', showDay);
+  section.append(label, content);
+  showDay();
+  return section;
+}
+
 function render() {
   if (!data) return;
   const hash = location.hash.slice(1);
@@ -671,24 +867,7 @@ function render() {
     workspace.append(disclosure('Di chuyển cho 2 người', plan.transport));
   }
   if (tab === 'dia-diem') places(plan);
-  if (tab === 'an-uong') {
-    const guides = element('div', null, 'food-grid');
-    for (const { title, body } of data.food) {
-      const topic = disclosure(title.replace(/^[A-Z]\.\s+/, ''), body);
-      const photo = data.photos.food[title[0]];
-      if (photo) {
-        const image = element('img', null, 'food-photo');
-        image.src = '../' + photo.path;
-        image.alt = '';
-        image.loading = 'lazy';
-        const summary = topic.querySelector('summary');
-        summary.prepend(image);
-        summary.append(element('span', photo.caption, 'food-caption'));
-      }
-      guides.append(topic);
-    }
-    workspace.append(disclosure('Bữa ăn theo lịch trình', plan.food), guides);
-  }
+  if (tab === 'an-uong') workspace.append(foodMenuCards());
   if (tab === 'chi-phi') budget(plan);
   if (tab === 'chuan-bi') preparation(plan);
 }

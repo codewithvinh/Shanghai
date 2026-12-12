@@ -8,7 +8,7 @@ Chuyến đi 8 ngày 7 đêm, có cảnh đẹp, đồ ăn ngon, thời gian đ�
 
 **Thời gian:** 07/01/2027 – 14/01/2027 · Hàng Châu · Ô Trấn · Thượng Hải
 
-**Ngân sách:** trần 20 triệu/người. Các khoản đã có dự toán là khoảng **18.997.011₫/người**.
+**Ngân sách:** trần 20 triệu/người. Các khoản đã có dự toán là khoảng **19.220.855₫/người**.
 **Tỷ giá dùng trong kế hoạch:** 1 CNY ≈ 3.873₫
 
 Giờ bay và lưu trú lấy từ phiếu xác nhận. Giá Disneyland và giờ xe khách còn là dự toán.
@@ -68,7 +68,7 @@ Giờ bay và lưu trú lấy từ phiếu xác nhận. Giá Disneyland và gi�
 
 - Đón tàu đi Hàng Châu Đông trong khung 07:15–08:00. Đến khách sạn gửi vali, 14:00 nhận phòng.
 - Sáng–trưa dạo bờ đông Hồ Tây, chiều ghé Thanh Hà Phường.
-- Tối ăn ở IN77 rồi về nghỉ. Vũ Lâm để sang hôm sau.
+- Ăn sáng tại Wumingshi Noodle (无名氏面馆) nếu còn thời gian, tối ăn ở Xin Bai Lu (新白鹿餐厅) rồi về nghỉ.
 
 | Thời gian | Hoạt động |
 | --- | --- |
@@ -77,7 +77,7 @@ Giờ bay và lưu trú lấy từ phiếu xác nhận. Giá Disneyland và gi�
 | **10:00–13:00** | **Bờ đông Hồ Tây và Đoạn Kiều.** Dạo qua Liễu Lãng Văn Oanh và cầu Tân Hoành Hà, đều miễn phí. Trời lạnh 1–8°C nên nhớ mặc ấm. Đoạn Kiều nằm gần quán 外婆家. Hai bạn không cần cố đi hết một vòng hồ, cũng đừng ép Linh Ẩn vào lịch. Chuyến này là để đi chơi, không phải chạy cho đủ điểm. `杭州市西湖区南山路87号柳浪闻莺` · `杭州市西湖区北山路断桥残雪` |
 | **13:00** | **Trưa: cơm Hàng Châu.** Ưu tiên **外婆家** ở 北山路10号 (thịt Đông Pha, tôm hấp miến, cơm và nước). Nếu đông quá thì có thể sang **新周记** ở 十五奎巷3号 hoặc **绿茶** ở IN77. `杭州市西湖区北山路10号外婆家` |
 | **14:00–18:00** | **Nhận phòng, rồi đi Thanh Hà Phường.** Tắm rửa cho tỉnh táo trước. Phố cổ lên đèn từ khoảng 17:00. Có thể thử bánh Định Thắng (定胜糕) nhân đậu đỏ khi còn nóng, bánh hoa quế (桂花糕) và một xiên kẹo hồ lô (糖葫芦) chia nhau. Nếu ghé IN77, có thể mua thêm một bánh mì bơ ở 黄油与面包 / Butterful. **Tạm chưa mua trà ở phố cổ**, để sang 09/01 ghé 佑圣观路 sẽ hợp lý hơn. `杭州市上城区河坊街180号清河坊` |
-| **19:00** | **Tối ăn ở 绿茶 IN77 rồi về ngủ.** Gọi gà nướng trà xanh, thịt Đông Pha, đậu hũ nồi đá, cơm và nước. Đêm qua gần như thức trắng nên tối nay đừng kéo nhau sang Vũ Lâm, về nghỉ sớm là hợp lý nhất. `杭州市上城区延安路258号湖滨银泰IN77 C区三楼绿茶` |
+| **19:00** | **Tối ăn ở Xin Bai Lu (新白鹿餐厅).** Dự trù 150 tệ cho hai người, xem món đã chọn trong tab Ăn uống. |
 
 ---
 
@@ -86,7 +86,7 @@ Giờ bay và lưu trú lấy từ phiếu xác nhận. Giá Disneyland và gi�
 **Hàng Châu · Lụa, trà, Vũ Lâm**
 
 - Sáng ngủ thêm một chút, rồi đi mua lụa và trà.
-- Trưa ăn mì trộn ở 齐心老弄堂面馆 / Qixin Lao Nong Tang, khu Hồ Tân. Chiều đi Vườn thực vật Hàng Châu.
+- Theo danh sách ăn đã chọn, ghé Wuzi Noodle (伍子面馆) tại 浣纱路116号-2 và ăn trưa ở 绿茶 IN77. Chiều đi Vườn thực vật Hàng Châu.
 - Tối sang Vũ Lâm ăn món cua.
 
 Nếu trời mưa, hoặc hai bạn muốn dành buổi chiều ở trong nhà, có thể đổi sang **Bảo tàng Hàng Châu (杭州博物馆)** ở số 18 Lương Đạo Sơn, gần Ngô Sơn. Nhớ kiểm tra giờ mở cửa và xem có phải đặt chỗ trước cho ngày 09/01 không. [Thông tin từ thành phố Hàng Châu](https://www.ehangzhou.gov.cn/2022-03/18/c_280117.htm)
@@ -94,7 +94,7 @@ Nếu trời mưa, hoặc hai bạn muốn dành buổi chiều ở trong nhà, 
 | Thời gian | Hoạt động |
 | --- | --- |
 | **08:00–11:00** | **Lụa và trà.** Đô Cẩm Sinh ở 龙游路48号, đi bộ 10–15 phút từ Định An. Trà Long Tỉnh nên mua ở 佑圣观路, không mua trong phố cổ. `杭州市上城区龙游路48号都锦生` · `杭州市上城区佑圣观路` |
-| **11:30** | **Mì trộn ở 齐心老弄堂面馆 / Qixin Lao Nong Tang.** Quán nhỏ trong hẻm khu Hồ Tân, gần Hồ Tây, mì thơm mùi khói chảo. Gọi mì trộn bò thăn xào (生炒牛里脊拌川), hoặc thử mì lòng heo hay gan heo. Có tóp mỡ giòn ăn kèm. Dự trù 30–50 tệ/tô. Nên đến sớm vì quán ít chỗ. |
+| **11:30** | **Bữa trưa ở 绿茶 IN77.** Dự trù 92 tệ cho hai suất cơm. Wuzi Noodle (伍子面馆, 浣纱路116号-2) là điểm ăn thêm trong ngày, dự trù 70 tệ cho hai người. |
 | **13:30–17:30** | **Vườn thực vật Hàng Châu / Hangzhou Botanical Garden.** Vào từ cổng Bắc, dạo vườn và chụp ảnh. Có thể ghé quầy lưu niệm xem magnet hình lá hoặc hoa ép. Vé tham khảo 10 tệ/người. Gần ngày đi, kiểm tra giờ nhận khách cuối. `杭州市西湖区桃源岭1号杭州植物园(北门)` |
 | **19:00** | **Tối ở Vũ Lâm, quán 蟹叁寳**, 武林路129. Gọi một cơm cua và một xửng tiểu long bao để chia nhau. Tạm dự trù 120 tệ cho hai người, chờ xác nhận giá tại quán. Đi Didi khoảng 15–20 phút từ Định An. `杭州市拱墅区武林路129号蟹叁寳` |
 
@@ -131,11 +131,13 @@ Nếu trời mưa, hoặc hai bạn muốn dành buổi chiều ở trong nhà, 
 | **06:00–08:00** | **Dạo Tây Sách và chụp ảnh.** Ăn sáng tại chỗ ở hoặc mua đồ ăn nhẹ. Trả phòng trước khi ra trung tâm xe khách. |
 | **08:00 · Ra bến** | **Tìm chuyến sớm từ Tây Sách đi Nam Thượng Hải.** Giờ xe và điểm lên xe cần xác nhận khi mua vé. Tạm dự trù 55 tệ/người theo giá tham khảo của tuyến. Nếu không có chuyến thuận tiện, cân nhắc đi qua ga Đồng Hương. `浙江省桐乡市乌镇西栅游客服务中心` · `上海长途客运南站` |
 | **Sau khi đến Thượng Hải** | **Dạo phố trước khi nhận phòng.** Gửi vali nếu cần rồi ghé Nam Kinh Lộ đi dạo. Sau đó quay về Sushi Light Luxury Hotel chi nhánh Miếu Thành Hoàng nhận phòng. `上海市黄浦区丽水路1号，近人民路` |
-| **17:00–22:00** | **Bến Thượng Hải lên đèn, ăn ở 裕兴记, rồi sang Lục Gia Chủy.** Đi bộ dọc Bến Thượng Hải từ nam lên bắc. Ăn tối ở 裕兴记 (四川中路410). Nên gọi cơm cua, đừng gọi hai tô mì nguyên giá. Sau đó đi tàu điện ngầm tuyến 2 sang cầu đi bộ để chụp ba tòa tháp. `上海市黄浦区中山东一路外滩` · `上海市黄浦区四川中路410号裕兴记` · `上海市浦东新区陆家嘴环路步行桥` |
+| **17:00–22:00** | **Dạo Bến Thượng Hải, ăn tối ở Xiesanbao (蟹叁寳), rồi sang Lục Gia Chủy.** Dự trù một phần cơm cua và một phần mì cua cho hai người. |
 
 ---
 
 ## Ngày 5 — Thứ ba 12/01 · Rất bận rộn
+
+- Ăn sáng tại Đại Hồ Xuân (大壶春), chi nhánh Dự Viên, trước khi đi Disneyland. Hai bữa trong công viên chưa được phân bổ ngân sách.
 
 **Thượng Hải · Disneyland**
 
@@ -160,7 +162,7 @@ Nếu trời mưa, hoặc hai bạn muốn dành buổi chiều ở trong nhà, 
 
 | Thời gian | Hoạt động |
 | --- | --- |
-| **07:30** | **小杨生煎 ở Ninh Ba Lộ**, món nên thử khi đến Thượng Hải. Vỏ dưới giòn, nhân thịt nhiều nước súp. 12–18 tệ cho 4 cái, gần khách sạn. `上海市黄浦区宁波路178号小杨生煎` |
+| **07:30** | **Ăn sáng tại Đức Hưng (德兴面馆).** Hai phần mì, dự trù 65 tệ cho hai người. |
 | **08:30–13:00** | **Vũ Khang, An Phúc, mì lươn.** Chụp tòa nhà Vũ Khang từ góc chéo, rồi ngồi cà phê ở phố An Phúc. Trưa ăn ở 瀚祥本帮面馆, 淮海中路1861. `上海市徐汇区武康路武康大楼` · `上海市徐汇区淮海中路1861号瀚祥本帮面馆` |
 | **13:00–15:30** | **Tân Thiên Địa hoặc Điền Tử Phường.** Chọn một khu để dạo và chụp ảnh. Nếu muốn ghé Harmay thì ưu tiên Tân Thiên Địa. `上海市黄浦区太仓路181弄新天地` · `上海市黄浦区泰康路210弄田子坊` |
 | **16:00–20:00** | **Mua quà và dạo phố chợ Dự Viên.** Ghé Cổng 1 (豫园商城1号门) trước, đi sâu vào khu quầy và so giá 2–3 chỗ cho kem tay, nam châm, móc khóa và đồ nhỏ. Sau đó mua bánh bướm đóng gói và kẹo sữa Đại Bạch Thố ở khu Dự Viên / Miếu Thành Hoàng. Ghé quầy bánh sớm để có thời gian xếp hàng. Mua xong, dạo quanh Cửu Khúc Kiều và Hồ Tâm Đình lúc lên đèn. Có thể ăn thịt xiên hoặc ghé 南翔馒头店. `上海市黄浦区豫园商城1号门` · `上海市黄浦区豫园商城5号门` |
@@ -172,9 +174,9 @@ Nếu trời mưa, hoặc hai bạn muốn dành buổi chiều ở trong nhà, 
 
 | Đêm | Chỗ ở | Địa chỉ để sao chép | Ghi chú |
 | --- | --- | --- | --- |
-| 08–10/01 · 2 đêm | Ashy Hotel (Xihu Lakeside Branch) | `杭州市上城区解放路172号` | 1.323.286₫ đã trả · nhận sau 14:00, trả trước 12:00 |
+| 08–10/01 · 2 đêm | Ashy Hotel (Xihu Lakeside Branch) | `杭州市上城区解放路172号` | 1.243.286₫ đã trả · nhận sau 14:00, trả trước 12:00 |
 | 10–11/01 · 1 đêm | Wuzhen Guest House | `浙江省桐乡市乌镇西栅游客服务中心` | 1.800.485₫ đã trả · nhận sau 15:00, trả trước 12:00 · gồm bữa sáng và vé Tây Sách cho hai người |
-| 11–13/01 · 2 đêm · đã chốt | [Sushi Light Luxury Hotel (Shanghai Bund City God Temple)](https://www.trip.com/hotels/shanghai-hotel-detail-22273655/sushi-light-luxury-hotel-shanghai-bund-chenghuang-temple-branch/) | `上海市黄浦区丽水路1号，近人民路` | 2.969.250₫ đã trả · nhận sau 14:00, trả trước 12:00 · +86-21-68800999 |
+| 11–13/01 · 2 đêm · đã chốt | [Sushi Light Luxury Hotel (Shanghai Bund City God Temple)](https://www.trip.com/hotels/shanghai-hotel-detail-22273655/sushi-light-luxury-hotel-shanghai-bund-chenghuang-temple-branch/) | `上海市黄浦区丽水路1号，近人民路` | 2.716.552₫ đã trả · nhận sau 14:00, trả trước 12:00 · +86-21-68800999 |
 
 ---
 
@@ -223,32 +225,51 @@ Khẩu phần ở Trung Quốc khá lớn nên hai người chỉ cần gọi í
 
 ### Bảng chi tiết món ăn và giá tham khảo
 
-Giá lấy từ bảng tham khảo (khoảng 1 CNY ≈ 3.858–3.873₫), chưa đặt chỗ. Các quán đã khớp với lịch: 08/01 外婆家 + 绿茶; 09/01 齐心老弄堂面馆 + 蟹叁寳.
+Giá món là mức tham khảo. Dùng tab Ăn uống để xem đơn đã chọn và các món thay thế.
 
 | Ngày | Bữa | Địa điểm | Món | CNY | ₫ | SL | Tổng | Ghi chú |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | --- |
-| 08/01 | Trưa | 外婆家 北山路10号 | Thịt kho Đông Pha / 红烧肉 | 35 | 135.034 | 1 | 135.034 | Món số 1, 1 phần kèm bánh bao là đủ 2 người |
-| 08/01 | Trưa | 外婆家 | Tôm Long Tỉnh / 龙井虾仁 | 40 | 154.324 | 1 | 154.324 | Tôm giòn, thơm mùi trà |
-| 08/01 | Trưa | 外婆家 | Gà trà hương / 茶香鸡 | 35 | 135.034 | 1 | 135.034 | Món đặc trưng của quán |
-| 08/01 | Trưa | 外婆家 | Tôm tỏi miến / 蒜蓉粉丝虾 | 30 | 115.743 | 1 | 115.743 | Ăn cuốn với cơm |
-| 08/01 | Trưa | 外婆家 | Tiểu long bao | 10 | 38.581 | 1 | 38.581 | 1 xửng 8 cái |
-| 08/01 | Trưa | 外婆家 | Cơm và nước | 13 | 50.155 | 2 | 100.311 | ~25k/người |
+| 08/01 | Sáng | Wumingshi Noodle · 无名氏面馆 | Mì trộn sườn heo và trứng lòng đào / 大排拌面加溏心蛋 | 22 | 85.206 | 1 | 85.206 | Dự trù theo danh sách đã chọn |
+| 08/01 | Sáng | Wumingshi Noodle · 无名氏面馆 | Mì trộn gan cật / 肝腰拌面 | 18 | 69.714 | 1 | 69.714 | Dự trù theo danh sách đã chọn |
+| 08/01 | Sáng | Wumingshi Noodle · 无名氏面馆 | Đồ uống / 饮料 | 5 | 19.365 | 2 | 38.730 | Dự trù theo danh sách đã chọn |
+| 08/01 | Trưa | 外婆家 | Đơn đã chọn cho hai người / 外婆红烧肉×1、清炒时蔬×1、米饭×2、饮料×2、外婆茶香鸡×1、杭州小笼包×1 | 200 | 774.600 | 1 | 774.600 | Dự trù theo danh sách đã chọn |
+| 08/01 | Tối | Xin Bai Lu · 新白鹿餐厅 | Đơn đã chọn cho hai người / 糖醋排骨×1、蛋黄鸡翅×1、干锅花菜×1、冰淇淋烤布蕾×1、米饭×2、饮料×2、蟹黄豆腐×1 | 150 | 580.950 | 1 | 580.950 | Dự trù theo danh sách đã chọn |
+| 09/01 | Mì | Wuzi Noodle · 伍子面馆 | Đơn đã chọn cho hai người / 茄汁拌川×1、猪肝拌川×1、卤鸡腿×1、饮料×2 | 70 | 271.110 | 1 | 271.110 | 浣纱路116号-2 |
+| 09/01 | Trưa | 绿茶 IN77 | Suất cơm món Hàng Châu / 杭帮菜米饭套餐 | 46 | 178.158 | 2 | 356.316 | Dự trù theo danh sách đã chọn |
+| 09/01 | Tối | 蟹叁寳 / Cua Tam Bảo | Cơm hoặc mì cua chia đôi / 蟹粉饭或蟹粉面 | 88 | 340.824 | 1 | 340.824 | Dự trù theo danh sách đã chọn |
+| 10/01 | Sáng | 新丰小吃 | Đơn đã chọn cho hai người / 小笼包×1、小馄饨×1、油条×2、豆浆×2、茶叶蛋×2 | 42 | 162.666 | 1 | 162.666 | Dự trù theo danh sách đã chọn |
+| 11/01 | Tối | 蟹叁寳 / Cua Tam Bảo | Một cơm cua và một mì cua / 蟹粉饭×1、蟹粉面×1 | 200 | 774.600 | 1 | 774.600 | Dự trù theo danh sách đã chọn |
+| 12/01 | Sáng | Đại Hồ Xuân · 大壶春（豫园店） | Bánh bao chiên nhân thịt / 鲜肉生煎 | 13 | 50.349 | 1 | 50.349 | Giá tham khảo ¥10–16 |
+| 12/01 | Sáng | Đại Hồ Xuân · 大壶春（豫园店） | Bánh bao chiên nhân tôm / 鲜虾生煎 | 22 | 85.206 | 1 | 85.206 | Giá tham khảo ¥18–25 |
+| 12/01 | Sáng | Đại Hồ Xuân · 大壶春（豫园店） | Miến bò cà ri / 咖喱牛肉粉丝汤 | 20 | 77.460 | 1 | 77.460 | Giá tham khảo ¥15–22 |
+| 12/01 | Sáng | Đại Hồ Xuân · 大壶春（豫园店） | Sữa đậu nành / 豆浆 | 5 | 19.365 | 2 | 38.730 | Giá tham khảo ¥4–6 |
+| 13/01 | Sáng | Đức Hưng · 德兴面馆 | Mì thịt heo kho / 焖肉面 | 25 | 96.825 | 1 | 96.825 | Giá tham khảo ¥20–30 |
+| 13/01 | Sáng | Đức Hưng · 德兴面馆 | Mì thịt kho và móng giò / 焖肉蹄髈面 | 40 | 154.920 | 1 | 154.920 | Giá tham khảo ¥30–45 |
 | 08/01 | Ăn vặt | Thanh Hà Phường | 定胜糕 | 8 | 30.865 | 2 | 61.730 | Ăn nóng mới ngon, để nguội thì kém |
 | 08/01 | Ăn vặt | Thanh Hà Phường | 桂花糕 | 13 | 50.155 | 1 | 50.155 | Thơm mùi hoa quế |
 | 08/01 | Ăn vặt | Thanh Hà Phường | 糖葫芦 | 13 | 50.155 | 1 | 50.155 | 1 xiên chia nhau |
 | 08/01 | Ăn vặt | IN77 黄油与面包 | Bánh bơ | 26 | 100.311 | 1 | 100.311 | Chỉ ăn vặt, đừng thay bữa chính |
-| 08/01 | Tối | 绿茶 IN77 · 延安路258号 | Gà nướng trà xanh / 绿茶烤鸡 | 45 | 173.615 | 1 | 173.615 | Món đặc trưng, da giòn và thơm mùi trà |
-| 08/01 | Tối | 绿茶 IN77 | Thịt Đông Pha / 东坡肉 | 40 | 154.324 | 1 | 154.324 | Ăn kèm bánh bao |
-| 08/01 | Tối | 绿茶 IN77 | Đậu hũ nồi đá / 石锅豆腐 | 30 | 115.743 | 1 | 115.743 | Đậu hũ, thịt băm và đậu Hà Lan, ăn cùng cơm nóng |
-| 08/01 | Tối | 绿茶 IN77 | Cơm và nước | 13 | 50.155 | 2 | 100.311 | |
+| 08/01 | Tối dự phòng | 绿茶 IN77 · 延安路258号 | Gà nướng trà xanh / 绿茶烤鸡 | 45 | 173.615 | 1 | 173.615 | Món đặc trưng, da giòn và thơm mùi trà |
+| 08/01 | Tối dự phòng | 绿茶 IN77 | Thịt Đông Pha / 东坡肉 | 40 | 154.324 | 1 | 154.324 | Ăn kèm bánh bao |
+| 08/01 | Tối dự phòng | 绿茶 IN77 | Đậu hũ nồi đá / 石锅豆腐 | 30 | 115.743 | 1 | 115.743 | Đậu hũ, thịt băm và đậu Hà Lan, ăn cùng cơm nóng |
+| 08/01 | Tối dự phòng | 绿茶 IN77 | Cơm và nước | 13 | 50.155 | 2 | 100.311 | |
 | 09/01 | Sáng | 新丰小吃 | Tiểu long bao và sinh tiễn | 10 | 38.581 | 2 | 77.162 | Quán địa phương, giá rẻ |
 | 09/01 | Sáng | MANNER gần Định An | SOE Latte | 18 | 69.446 | 2 | 138.892 | Uống sáng cho tỉnh táo |
 | 09/01 | Trưa | 齐心老弄堂面馆 / Qixin Lao Nong Tang | Mì trộn bò thăn | 40 | 154.920 | 2 | 309.840 | Lấy mức giữa khoảng 30–50 tệ/tô |
 | 09/01 | Ăn vặt | CHAGEE | 伯牙绝弦 | 20 | 77.162 | 2 | 154.324 | Ô long pha sữa tươi |
 | 09/01 | Ăn vặt | HEYTEA | Brown Sugar Bobo | 22 | 84.878 | 1 | 84.878 | 1 ly chia nhau |
-| 09/01 | Tối | 蟹叁寳 / Cua Tam Bảo | Cơm cua và tiểu long bao | 120 | 464.760 | 1 | 464.760 | Dự trù cho cả bàn, chờ giá tại quán |
 | 10/01 | Ăn vặt | Tây Sách | Định Thắng Ô Trấn | 5 | 19.291 | 2 | 38.581 | Ăn nóng |
-| 10/01 | Tối | Ô Trấn | Lẩu bò tê cay hai ngăn | 153 | 592.569 | 1 | 592.569 | Thực đơn mẫu cho hai người |
+| 10/01 | Tối | Ô Trấn | Đáy nồi lẩu bò tê cay hai ngăn / 麻辣牛肉鸳鸯锅底 | 58 | 224.634 | 1 | 224.634 | Bảng giá tham khảo |
+| 10/01 | Tối | Ô Trấn | Ba chỉ bò / 肥牛卷 | 28 | 108.444 | 1 | 108.444 | Bảng giá tham khảo |
+| 10/01 | Tối | Ô Trấn | Bò viên / 牛肉丸 | 18 | 69.714 | 1 | 69.714 | Bảng giá tham khảo |
+| 10/01 | Tối | Ô Trấn | Lòng bò / 牛杂 | 18 | 69.714 | 1 | 69.714 | Bảng giá tham khảo |
+| 10/01 | Tối | Ô Trấn | Rau mầm / 芽苗菜 | 6 | 23.238 | 1 | 23.238 | Bảng giá tham khảo |
+| 10/01 | Tối | Ô Trấn | Khoai môn / 芋头 | 6 | 23.238 | 1 | 23.238 | Bảng giá tham khảo |
+| 10/01 | Tối | Ô Trấn | Rau xanh / 青菜 | 2 | 7.746 | 1 | 7.746 | Bảng giá tham khảo |
+| 10/01 | Tối | Ô Trấn | Rong biển / 海带 | 4 | 15.492 | 1 | 15.492 | Bảng giá tham khảo |
+| 10/01 | Tối | Ô Trấn | Đậu phụ chiên / 炸豆腐 | 6 | 23.238 | 1 | 23.238 | Bảng giá tham khảo |
+| 10/01 | Tối | Ô Trấn | Mì gói / 方便面 | 2 | 7.746 | 1 | 7.746 | Bảng giá tham khảo |
+| 10/01 | Tối | Ô Trấn | Trà đá / 冰茶 | 5 | 19.365 | 1 | 19.365 | Bảng giá tham khảo |
 | 10/01 | Tối | Trong trấn | Đông Pha miếng nhỏ | 18 | 69.446 | 1 | 69.446 | Thử 1 phần |
 | 10/01 | Ăn vặt | Trong trấn | Rượu gạo nếp | 21 | 81.020 | 1 | 81.020 | Chai nhỏ |
 | 10/01 | Chiều | Kiều Lý Kiều | Long Tỉnh + Định Thắng | 30 | 115.743 | 2 | 231.486 | Tầng 2 ngắm thuyền |
@@ -318,74 +339,76 @@ Tổng di chuyển nội địa khoảng 586 tệ cho hai người. Vé Vietjet 
 
 ### Chi tiết từng ngày cho 2 người
 
-Tỷ giá dự toán **1 tệ ≈ 3.873đ**. Tiền phòng ghi theo số thực trả đã gồm VAT và tính vào ngày nhận phòng. Tiền vé Vietjet ghi theo số thực trả do bạn xác nhận.
+Các khoản theo ngày tính cho hai người. Cột **Tính vào tổng** lấy số đã trả khi có. Các khoản ghi đơn giá được nhân đủ số người, còn mức dự toán trọn khoản bằng đồng lấy theo bảng bạn gửi. Hai bữa Disneyland chưa phân bổ chi phí.
 
-| Ngày | Khoản chi | Đơn giá (tệ) | Đơn giá (VNĐ) | Số lượng | Thành tiền |
-| --- | --- | ---: | ---: | --- | ---: |
-| 07/01 · Hà Nội → Phố Đông | Vé Vietjet khứ hồi (VJ6010/VJ6011) · đã thanh toán | — | 5.388.000đ | 2 vé | 10.776.000đ |
-|  | Xe buýt đêm Phố Đông → Hồng Kiều | 34 | 131.682đ | 2 vé | 263.000đ |
-|  | **Tổng 07/01** |  |  |  | **11.039.000đ** |
-| 08/01 · Hàng Châu | Tàu Hồng Kiều → Hàng Châu Đông | 73 | 282.729đ | 2 vé | 565.000đ |
-|  | Didi ga → khách sạn | 30 | 116.190đ | 1 xe | 116.000đ |
-|  | Ashy Hotel · đã thanh toán | — | — | 2 đêm | 1.323.286đ |
-|  | Trưa 外婆家 | — | — | 1 bữa | 352.000đ |
-|  | Ăn vặt Thanh Hà Phường | — | — | 1 khoản | 163.000đ |
-|  | Ăn vặt Butterful IN77 | 26 | 100.698đ | 1 chiếc | 101.000đ |
-|  | Tối 绿茶 IN77 | — | — | 1 bữa | 546.000đ |
-|  | **Tổng 08/01** |  |  |  | **3.166.286đ** |
-| 09/01 · Hàng Châu | Sáng 新丰小吃 | 10 | 38.730đ | 2 phần | 77.000đ |
-|  | Cà phê MANNER | 18 | 69.714đ | 2 ly | 139.000đ |
-|  | Trưa 齐心老弄堂面馆 | 40 | 154.920đ | 2 tô | 310.000đ |
-|  | Trà sữa CHAGEE | 20 | 77.460đ | 2 ly | 155.000đ |
-|  | Tối 蟹叁寳 | 120 | 464.760đ | 1 bữa | 465.000đ |
-|  | Vé 杭州植物园 | 10 | 38.730đ | 2 vé | 77.000đ |
-|  | **Tổng 09/01** |  |  |  | **1.223.000đ** |
-| 10/01 · Hàng Châu → Ô Trấn | Khách sạn → bến xe | 20 | 77.460đ | 1 chặng | 77.000đ |
-|  | Xe khách → Tây Sách | 45 | 174.285đ | 2 vé | 349.000đ |
-|  | Wuzhen Guest House · đã thanh toán | — | — | 1 đêm | 1.800.485đ |
-|  | Bánh Định Thắng | 5 | 19.365đ | 2 cái | 39.000đ |
-|  | Trà bánh Kiều Lý Kiều | 30 | 116.190đ | 2 phần | 232.000đ |
-|  | Lẩu bò Ô Trấn | 153 | 592.569đ | 1 bữa | 593.000đ |
-|  | Ăn vặt Tây Sách | 20 | 77.460đ | 1 khoản | 77.000đ |
-|  | **Tổng 10/01** |  |  |  | **3.167.485đ** |
-| 11/01 · Ô Trấn → Thượng Hải | Ăn sáng đã gồm trong phòng | — | — | 2 suất | 0đ |
-|  | Ăn trưa nhẹ trong trấn | 21 | 81.333đ | 2 phần | 163.000đ |
-|  | Xe Tây Sách → Nam Thượng Hải | 55 | 213.015đ | 2 vé | 426.000đ |
-|  | Metro về khách sạn | 8 | 30.984đ | 2 vé | 62.000đ |
-|  | Sushi Light Luxury Hotel · đã thanh toán | — | — | 2 đêm | 2.969.250đ |
-|  | Tối 裕兴记 | 78 | 302.094đ | 1 phần | 302.000đ |
-|  | Trà Nam Kinh Lộ / Lục Gia Chủy | 22 | 85.206đ | 2 ly | 170.000đ |
-|  | **Tổng 11/01** |  |  |  | **4.092.250đ** |
-| 12/01 · Disneyland | Metro khứ hồi | 14 | 54.222đ | 1 khoản | 54.000đ |
-|  | Vé Disneyland | — | 1.611.539đ | 2 vé | 3.223.000đ |
-|  | Cà phê Luckin | 15 | 58.095đ | 2 ly | 116.000đ |
-|  | Trưa trong công viên | 65 | 251.745đ | 2 suất | 503.000đ |
-|  | Kem Zootopia | 45 | 174.285đ | 2 cây | 349.000đ |
-|  | Tối trong công viên | 46 | 178.158đ | 2 suất | 356.000đ |
-|  | **Tổng 12/01** |  |  |  | **4.601.000đ** |
-| 13–14/01 · Thượng Hải → Hà Nội | Sáng 小杨生煎 | 15 | 58.095đ | 2 phần | 116.000đ |
-|  | Cà phê 13DE MARZO | 40 | 154.920đ | 2 ly | 310.000đ |
-|  | Trưa 瀚祥本帮面馆 | 31 | 120.063đ | 2 tô | 240.000đ |
-|  | 南翔馒头店 | 45 | 174.285đ | 1 xửng | 174.000đ |
-|  | CHAGEE sân bay | 20 | 77.460đ | 2 ly | 155.000đ |
-|  | Metro ra sân bay | 7 | 27.111đ | 2 vé | 54.000đ |
-|  | **Tổng 13–14/01** |  |  |  | **1.049.000đ** |
-|  | **Tổng chi tiêu theo ngày** |  |  |  | **28.338.021đ** |
+| Ngày | Khoản chi | ¥ | Dự kiến | Đã trả | Mô tả / ghi chú | Tính vào tổng |
+| --- | --- | ---: | ---: | ---: | --- | ---: |
+| 07/01 · Hà Nội → Phố Đông | Visa L15 | — | 4.600.000đ | 4.600.000đ |  | 4.600.000đ |
+|  | eSIM 20 GB | — | 207.602đ | 207.602đ | 20GB data | 207.602đ |
+|  | Vé Vietjet Deluxe khứ hồi | — | 10.776.000đ | 10.776.000đ | Gồm cả chuyến về 14/01 | 10.776.000đ |
+|  | Xe buýt đêm Phố Đông → Hồng Kiều | 68 | 263.364đ | — | 2 vé × 34 tệ | 263.364đ |
+|  | **Tổng 07/01** |  | 15.846.966đ | 15.583.602đ |  | **15.846.966đ** |
+| 08/01 · Hàng Châu | Tàu Hồng Kiều → Hàng Châu Đông | 182 | 709.800đ | — | Hạng 2 · Vé tàu hạng 2 (2 người) | 709.800đ |
+|  | Didi từ ga về khách sạn | 30 | 116.190đ | — | Hai người đi chung một xe · 1 chuyến xe cho 2 người | 116.190đ |
+|  | Ashy Hotel (Xihu Lakeside Branch) | — | 1.060.733đ | 1.243.286đ | 1 phòng 2 đêm · 1 phòng, 2 đêm | 1.243.286đ |
+|  | Ăn sáng tại Wumingshi Noodle – 无名氏面馆 | 50 | 193.650đ | — | Quán mì bình dân truyền thống Hàng Châu · 大排拌面加溏心蛋 × 1 · 肝腰拌面 × 1 · 饮料 × 2 | 193.650đ |
+|  | Trưa ăn tại 外婆家 / Nhà Bà Ngoại | 200 | 780.000đ | — | Thịt Đông Pha, Tôm hấp miến, cơm và nước · 外婆红烧肉 × 1 · 清炒时蔬 × 1 · 米饭 × 2 · 饮料 × 2 · 外婆茶香鸡 × 1 · 杭州小笼包 × 1 | 780.000đ |
+|  | Ăn vặt ở Thanh Hà Phường | 34 | 131.682đ | — | Bánh Định Thắng, bánh hoa quế và kẹo hồ lô · Bánh Định Thắng (2 bánh) 30.984đ · Bánh hoa quế (1 phần) 50.349đ · Kẹo hồ lô (1 xiên) 50.349đ | 131.682đ |
+|  | Xin Bai Lu (新白鹿餐厅 – Tân Bạch Lộc) | 150 | 585.000đ | — | 糖醋排骨 × 1 · 蛋黄鸡翅 × 1 · 干锅花菜 × 1 · 冰淇淋烤布蕾 × 1 · 米饭 × 2 · 饮料 × 2 · 蟹黄豆腐 × 1 | 585.000đ |
+|  | **Tổng 08/01** |  | 3.577.055đ | 1.243.286đ |  | **3.759.608đ** |
+| 09/01 · Hàng Châu | Sáng tại 新丰小吃 / Tiệm ăn vặt Tân Phong | 20 | 77.460đ | — | Tiểu long bao và bánh sinh tiễn · Tiểu long bao và bánh sinh tiễn, 2 phần × 10 CNY (38.730đ/phần) | 77.460đ |
+|  | Wuzi Noodle – 伍子面馆 | 70 | 271.110đ | — | Địa chỉ: 浣纱路116号-2 · Phong cách: Mì trộn truyền thống Hàng Châu. · 茄汁拌川 × 1 · 猪肝拌川 × 1 · 卤鸡腿 × 1 · 饮料 × 2 | 271.110đ |
+|  | Cà phê MANNER | 36 | 139.428đ | — | Mỗi người một ly · Cà phê, 2 ly × 18 CNY (69.714đ/ly) | 139.428đ |
+|  | Trưa tại 绿茶 / Trà Xanh ở IN77 | 92 | 356.316đ | — | Cơm món Hàng Châu · Cơm món Hàng Châu, 2 suất × 46 CNY (178.158đ/suất) | 356.316đ |
+|  | Trà sữa CHAGEE | 40 | 154.920đ | — | Mỗi người một ly · Trà sữa, 2 ly × 20 CNY (77.460đ/ly) | 154.920đ |
+|  | Tối tại 蟹叁寳 / Cua Tam Bảo | 88 | 340.824đ | — | Một phần cơm hoặc mì cua chia đôi · Cơm hoặc mì cua, 1 phần 88 CNY (340.824đ), chia đôi | 340.824đ |
+|  | **Tổng 09/01** |  | 1.340.058đ | — |  | **1.340.058đ** |
+| 10/01 · Hàng Châu → Ô Trấn | Xinfeng Snacks – 新丰小吃 | 42 | 162.666đ | — | Tiểu long bao · 小笼包 × 1 · 小馄饨 × 1 · 油条 × 2 · 豆浆 × 2 · 茶叶蛋 × 2 | 162.666đ |
+|  | Từ khách sạn ra bến xe | 20 | 77.460đ | — | Dự trù 20 tệ cho cả hai · 1 chặng, 20 CNY (77.460đ) cho cả hai | 77.460đ |
+|  | Xe khách đến Tây Sách | 90 | 348.570đ | — | Dự trù mức 45 tệ/người · 2 vé × 45 CNY (174.285đ/vé) | 348.570đ |
+|  | Wuzhen Guest House | — | 1.800.485đ | 1.800.485đ | 1 phòng 1 đêm · Gồm bữa sáng và vé Tây Sách cho hai người. | 1.800.485đ |
+|  | Bánh Định Thắng | 10 | 38.730đ | — | Mỗi người một cái · 2 bánh × 5 CNY (19.365đ/cái) | 38.730đ |
+|  | Trà và bánh ở Kiều Lý Kiều | 60 | 232.380đ | — | Mỗi người một phần · Trà và bánh, 2 phần × 30 CNY (116.190đ/phần) | 232.380đ |
+|  | Lẩu Lâm Gia Gia | 153 | 596.700đ | — | Lẩu bò · 11 món, tổng 153 tệ cho hai người. Xem thực đơn trong tab Ăn uống. | 596.700đ |
+|  | **Tổng 10/01** |  | 3.256.991đ | 1.800.485đ |  | **3.256.991đ** |
+| 11/01 · Ô Trấn → Thượng Hải | Ăn sáng ngoài gói phòng (dự phòng) | 60 | 232.380đ | — | Dự trù 30 tệ/người theo lịch trình · Bữa sáng ở Wuzhen Guest House đã gồm trong tiền phòng. Khoản này dự trù nếu ăn thêm bên ngoài. | 232.380đ |
+|  | Ăn trưa nhẹ trong trấn | 42 | 162.666đ | — | Mì hoặc đồ ăn ở Lawson · Mì hoặc đồ ăn ở Lawson, 2 phần × 21 CNY (81.333đ/phần) | 162.666đ |
+|  | Xe khách Tây Sách → Nam Thượng Hải | 110 | 426.030đ | — | Mỗi người một vé · 2 vé × 55 CNY (213.015đ/vé) | 426.030đ |
+|  | Metro về khách sạn | 16 | 61.968đ | — | Dự trù 8 tệ/người · 2 vé × 8 CNY (30.984đ/vé) | 61.968đ |
+|  | Sushi Light Luxury Hotel (Shanghai Bund City God Temple) | — | 2.716.552đ | 2.716.552đ | Giá một phòng cho cả hai đêm · 1 phòng, 2 đêm, | 2.716.552đ |
+|  | Tối tại Xiesanbao | 200 | 800.000đ | — | 1 cơm cua + 1 mì cua · Dự trù cho 1 cơm cua và 1 mì cua. | 800.000đ |
+|  | Trà ở Nam Kinh Lộ hoặc Lục Gia Chủy | 44 | 170.412đ | — | Mỗi người một ly · Trà, 2 ly × 22 CNY (85.206đ/ly) | 170.412đ |
+|  | **Tổng 11/01** |  | 4.570.008đ | 2.716.552đ |  | **4.570.008đ** |
+| 12/01 · Disneyland | Đại Hồ Xuân – 大壶春 (chi nhánh Dự Viên) | 65 | 252.000đ | — | Thương hiệu bánh bao chiên lâu đời, thành lập năm 1932. · Món ăn – Giá tham khảo · Bánh bao chiên nhân thịt 鲜肉生煎 – ¥10–16 · Bánh bao chiên nhân tôm 鲜虾生煎 – ¥18–25 · Bánh bao chiên gạch cua 蟹粉生煎 – ¥25–38 · Miến bò cà ri 咖喱牛肉粉丝汤 – ¥15–22 · Hoành thánh tôm 虾肉小馄饨 – ¥12–18 · Sữa đậu nành 豆浆 – ¥4–6 | 252.000đ |
+|  | Metro khứ hồi | 14 | 54.222đ | — | Tạm tính 14 tệ cho hai người theo dự toán trước · 14 CNY (54.222đ) cho cả hai | 54.222đ |
+|  | Vé Disneyland | 998 | 3.155.704đ | — | Giá vé ngày thường dự kiến · Mốc tham khảo 499 tệ/vé. Ngân sách bằng đồng lấy theo mức bạn chọn cho 2 vé. | 3.155.704đ |
+|  | Cà phê Luckin | 30 | 116.190đ | — | Mỗi người một ly · Cà phê, 2 ly × 15 CNY (58.095đ/ly) | 116.190đ |
+|  | Bữa trưa trong công viên | 0 | 0đ | — | Chưa phân bổ tiền cho bữa này | 0đ |
+|  | Kem Zootopia | 90 | 348.570đ | — | Mỗi người một cây · 2 cây kem × 45 CNY (174.285đ/cây) | 348.570đ |
+|  | Bữa tối trong công viên | 0 | 0đ | — | Chưa phân bổ tiền cho bữa này | 0đ |
+|  | **Tổng 12/01** |  | 3.926.686đ | — |  | **3.926.686đ** |
+| 13–14/01 · Thượng Hải → Hà Nội | Sáng tại Đức Hưng – 德兴面馆 (Dexing Noodle) | 65 | 252.000đ | — | Mỗi người một phần · Món ăn – Giá dự trù · Mì trộn dầu hành 葱油拌面 – ¥10–18 · Mì thịt heo kho 焖肉面 – ¥20–30 · Mì sườn heo 大排面 – ¥22–32 · Mì thịt cay 辣肉面 – ¥18–28 · Mì thịt kho và móng giò 焖肉蹄髈面 – ¥30–45 | 252.000đ |
+|  | Cà phê 13DE MARZO | 80 | 309.840đ | — | Mỗi người một ly · Cà phê, 2 ly × 40 CNY (154.920đ/ly) | 309.840đ |
+|  | Trưa tại 瀚祥本帮面馆 / Quán mì Hãn Tường | 62 | 240.126đ | — | Mỗi người một tô mì lươn · Mì lươn, 2 tô × 31 CNY (120.063đ/tô) | 240.126đ |
+|  | Ăn chiều tại 南翔馒头店 / Tiệm tiểu long bao Nam Tường | 45 | 174.285đ | — | Một xửng chia đôi · Tiểu long bao, 1 xửng 45 CNY (174.285đ), chia đôi | 174.285đ |
+|  | CHAGEE tại sân bay Phố Đông | 40 | 154.920đ | — | Mỗi người một ly · Trà sữa, 2 ly × 20 CNY (77.460đ/ly) | 154.920đ |
+|  | Metro ra sân bay | 14 | 54.222đ | — | Mỗi người một vé · 2 vé × 7 CNY (27.111đ/vé) | 54.222đ |
+|  | **Tổng 13–14/01** |  | 1.185.393đ | — |  | **1.185.393đ** |
+|  | **Tổng chi tiêu theo ngày** |  | 33.703.157đ | 21.343.925đ |  | **33.885.710đ** |
 
 ### Tổng ngân sách
 
-**Đã thanh toán: 16.869.021đ cho hai người**, gồm vé Vietjet và ba khách sạn. Phần ngân sách còn lại theo dự toán là **21.125.000đ**.
+**Đã thanh toán: 21.343.925đ cho hai người**, gồm visa, eSIM, vé Vietjet và ba khách sạn. **Còn dự toán: 17.097.785đ**, đã tính giỏ quà và quỹ phát sinh.
 
-| Khoản | Đơn giá (tệ) | Đơn giá (VNĐ) | Số lượng | Thành tiền |
-| --- | ---: | ---: | --- | ---: |
-| Chi tiêu theo ngày | — | — | — | 28.338.021đ |
-| Visa | — | 2.300.000đ | 2 người | 4.600.000đ |
-| eSIM | — | 250.000đ | 2 người | 500.000đ |
-| Giỏ quà lưu niệm | 660 | 2.556.180đ | 1 giỏ | 2.556.000đ |
-| Quỹ phát sinh | — | 1.000.000đ | 2 người | 2.000.000đ |
-| **Tạm tính cho hai người** | | | | **37.994.021đ** |
-| **Tạm tính mỗi người** | | | | **18.997.011đ** |
-| **Còn lại** | | | | **2.005.979đ** |
+| Khoản | Thành tiền |
+| --- | ---: |
+| Chi tiêu theo ngày | 33.885.710đ |
+| Giỏ quà lưu niệm | 2.556.000đ |
+| Quỹ phát sinh | 2.000.000đ |
+| **Tạm tính cho hai người** | **38.441.710đ** |
+| **Tạm tính mỗi người** | **19.220.855đ** |
+| **Còn lại** | **1.558.290đ** |
+
 
 ### Quà lưu niệm cho 2 người
 

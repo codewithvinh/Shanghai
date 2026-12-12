@@ -1,6 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import vm from 'node:vm';
+import { foodMenus } from './food-menus.mjs';
 
 const read = (path) => readFile(new URL(`../${path}`, import.meta.url), 'utf8');
 const [first, food, places, review] = await Promise.all([
@@ -108,8 +109,9 @@ const pins = Object.entries(context.window.PINS).map(([id, { img, ...details }])
   }
   return pin;
 });
+const itinerary = plan(first);
 const data = {
-  plan: plan(first),
+  plan: itinerary,
   pins,
   routes: {
     '07-01': [['pvg', '03:00 · Rạng sáng 08/01'], ['hongqiao_hub', '04:30 · Xe buýt đêm', 'bus'], ['hongqiao_station', '05:50 · Chờ tàu', 'walk']],
@@ -122,6 +124,7 @@ const data = {
   },
   photos,
   food: sections(food, '##'),
+  foodMenus: foodMenus(itinerary.food),
   review: sections(review, '##').map(({ title, body }) => '### ' + title + '\n\n' + body).join('\n\n'),
   tips: [],
 };
