@@ -722,7 +722,7 @@ function foodMenuDialog(menu, onOrderChange) {
     quantity.max = '99';
     quantity.value = String(order[index].quantity);
     quantity.setAttribute('aria-label', 'Số lượng ' + item.name);
-    const amount = element('span', yuan(item.price) + ' / suất', 'food-item-price');
+    const amount = element('span', item.price === null ? 'Chưa có giá' : yuan(item.price) + ' / suất', 'food-item-price');
     row.append(label, quantity, amount);
     list.append(row);
     return { item, select, quantity };
@@ -735,7 +735,7 @@ function foodMenuDialog(menu, onOrderChange) {
     const sum = foodOrderTotal(menu, selection);
     foodOrders.set(menu, selection);
     onOrderChange(sum);
-    total.textContent = yuan(sum);
+    total.textContent = yuan(sum) + (rows.some(({ item, select }) => select.checked && item.price === null) ? ' + món chưa có giá' : '');
     totalVnd.textContent = money(Math.round(sum * menuExchangeRate));
     perPerson.textContent = yuan(sum / 2);
     perPersonVnd.textContent = money(Math.round(sum * menuExchangeRate / 2));
@@ -804,9 +804,9 @@ function foodMenuCards() {
     const included = menu.items.every((item) => item.included);
     const estimate = element('strong');
     const unit = element('small');
-    const minPrice = Math.min(...menu.items.map(({ price }) => price));
+    const minPrice = Math.min(...menu.items.map(({ price }) => price ?? Infinity));
     function showEstimate(sum) {
-      estimate.textContent = included ? 'Đã gồm' : sum ? yuan(sum) : 'Từ ' + yuan(minPrice);
+      estimate.textContent = included ? 'Đã gồm' : sum ? yuan(sum) : Number.isFinite(minPrice) ? 'Từ ' + yuan(minPrice) : 'Chưa có giá';
       unit.textContent = included ? 'trong phòng' : sum ? 'cho 2 người' : 'theo món';
     }
     showEstimate(foodOrderTotal(menu, currentFoodOrder(menu)));

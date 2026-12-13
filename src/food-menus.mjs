@@ -11,6 +11,7 @@ const venueNames = {
 
 const dishNames = {
   'Tiểu long bao': '小笼包',
+
   'Cơm và nước': '米饭、饮用水',
   'Bánh bơ': '黄油面包',
   'Tiểu long bao và sinh tiễn': '小笼包、生煎包',
@@ -88,11 +89,11 @@ export function foodMenus(markdown) {
     menu.items.push({
       name: included ? 'Bữa sáng tại nhà dân' : vietnameseNames[label] ?? label,
       zh: included ? '住宿含早餐' : dishNames[dish] ?? translation ?? label,
-      price: included ? 0 : Number(price),
+      price: included ? 0 : price === '—' ? null : Number(price),
       included,
       quantity: Number(quantity),
       note: included ? 'Đã gồm trong tiền phòng' : note,
-      selected: venue !== 'Trong trấn' || /Mì bò/.test(dish),
+      selected: venue === '外婆家' ? /Đông Pha|Gà trà|Tiểu long bao|Cơm và nước/.test(dish) : venue !== 'Trong trấn' || /Mì bò/.test(dish),
     });
   }
   for (const menu of venues.values()) {

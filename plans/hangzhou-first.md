@@ -77,7 +77,7 @@ Giờ bay và lưu trú lấy từ phiếu xác nhận. Giá Disneyland và gi�
 | **10:00–13:00** | **Bờ đông Hồ Tây và Đoạn Kiều.** Dạo qua Liễu Lãng Văn Oanh và cầu Tân Hoành Hà, đều miễn phí. Trời lạnh 1–8°C nên nhớ mặc ấm. Đoạn Kiều nằm gần quán 外婆家. Hai bạn không cần cố đi hết một vòng hồ, cũng đừng ép Linh Ẩn vào lịch. Chuyến này là để đi chơi, không phải chạy cho đủ điểm. `杭州市西湖区南山路87号柳浪闻莺` · `杭州市西湖区北山路断桥残雪` |
 | **13:00** | **Trưa: cơm Hàng Châu.** Ưu tiên **外婆家** ở 北山路10号 (thịt Đông Pha, tôm hấp miến, cơm và nước). Nếu đông quá thì có thể sang **新周记** ở 十五奎巷3号 hoặc **绿茶** ở IN77. `杭州市西湖区北山路10号外婆家` |
 | **14:00–18:00** | **Nhận phòng, rồi đi Thanh Hà Phường.** Tắm rửa cho tỉnh táo trước. Phố cổ lên đèn từ khoảng 17:00. Có thể thử bánh Định Thắng (定胜糕) nhân đậu đỏ khi còn nóng, bánh hoa quế (桂花糕) và một xiên kẹo hồ lô (糖葫芦) chia nhau. Nếu ghé IN77, có thể mua thêm một bánh mì bơ ở 黄油与面包 / Butterful. **Tạm chưa mua trà ở phố cổ**, để sang 09/01 ghé 佑圣观路 sẽ hợp lý hơn. `杭州市上城区河坊街180号清河坊` |
-| **19:00** | **Tối ăn ở Xin Bai Lu (新白鹿餐厅).** Dự trù 150 tệ cho hai người, xem món đã chọn trong tab Ăn uống. |
+| **19:00** | **Tối ăn ở Xin Bai Lu (新白鹿餐厅).** Dự trù 150 tệ cho hai người, xem món dự định gọi trong tab Ăn uống. |
 
 ---
 
@@ -225,20 +225,26 @@ Khẩu phần ở Trung Quốc khá lớn nên hai người chỉ cần gọi í
 
 ### Bảng chi tiết món ăn và giá tham khảo
 
-Giá món là mức tham khảo. Dùng tab Ăn uống để xem đơn đã chọn và các món thay thế.
+Giá món là mức tham khảo. Dùng tab Ăn uống để xem món dự định gọi và các món thay thế.
 
 | Ngày | Bữa | Địa điểm | Món | CNY | ₫ | SL | Tổng | Ghi chú |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | --- |
-| 08/01 | Sáng | Wumingshi Noodle · 无名氏面馆 | Mì trộn sườn heo và trứng lòng đào / 大排拌面加溏心蛋 | 22 | 85.206 | 1 | 85.206 | Dự trù theo danh sách đã chọn |
-| 08/01 | Sáng | Wumingshi Noodle · 无名氏面馆 | Mì trộn gan cật / 肝腰拌面 | 18 | 69.714 | 1 | 69.714 | Dự trù theo danh sách đã chọn |
-| 08/01 | Sáng | Wumingshi Noodle · 无名氏面馆 | Đồ uống / 饮料 | 5 | 19.365 | 2 | 38.730 | Dự trù theo danh sách đã chọn |
-| 08/01 | Trưa | 外婆家 | Đơn đã chọn cho hai người / 外婆红烧肉×1、清炒时蔬×1、米饭×2、饮料×2、外婆茶香鸡×1、杭州小笼包×1 | 200 | 774.600 | 1 | 774.600 | Dự trù theo danh sách đã chọn |
-| 08/01 | Tối | Xin Bai Lu · 新白鹿餐厅 | Đơn đã chọn cho hai người / 糖醋排骨×1、蛋黄鸡翅×1、干锅花菜×1、冰淇淋烤布蕾×1、米饭×2、饮料×2、蟹黄豆腐×1 | 150 | 580.950 | 1 | 580.950 | Dự trù theo danh sách đã chọn |
-| 09/01 | Mì | Wuzi Noodle · 伍子面馆 | Đơn đã chọn cho hai người / 茄汁拌川×1、猪肝拌川×1、卤鸡腿×1、饮料×2 | 70 | 271.110 | 1 | 271.110 | 浣纱路116号-2 |
-| 09/01 | Trưa | 绿茶 IN77 | Suất cơm món Hàng Châu / 杭帮菜米饭套餐 | 46 | 178.158 | 2 | 356.316 | Dự trù theo danh sách đã chọn |
-| 09/01 | Tối | 蟹叁寳 / Cua Tam Bảo | Cơm hoặc mì cua chia đôi / 蟹粉饭或蟹粉面 | 88 | 340.824 | 1 | 340.824 | Dự trù theo danh sách đã chọn |
-| 10/01 | Sáng | 新丰小吃 | Đơn đã chọn cho hai người / 小笼包×1、小馄饨×1、油条×2、豆浆×2、茶叶蛋×2 | 42 | 162.666 | 1 | 162.666 | Dự trù theo danh sách đã chọn |
-| 11/01 | Tối | 蟹叁寳 / Cua Tam Bảo | Một cơm cua và một mì cua / 蟹粉饭×1、蟹粉面×1 | 200 | 774.600 | 1 | 774.600 | Dự trù theo danh sách đã chọn |
+| 08/01 | Sáng | Wumingshi Noodle · 无名氏面馆 | Mì trộn sườn heo và trứng lòng đào / 大排拌面加溏心蛋 | 22 | 85.206 | 1 | 85.206 | Dự trù theo món dự định gọi |
+| 08/01 | Sáng | Wumingshi Noodle · 无名氏面馆 | Mì trộn gan cật / 肝腰拌面 | 18 | 69.714 | 1 | 69.714 | Dự trù theo món dự định gọi |
+| 08/01 | Sáng | Wumingshi Noodle · 无名氏面馆 | Đồ uống / 饮料 | 5 | 19.365 | 2 | 38.730 | Dự trù theo món dự định gọi |
+| 08/01 | Trưa | 外婆家 北山路10号 | Thịt kho Đông Pha / 外婆红烧肉 | 35 | 135.034 | 1 | 135.034 | Món số 1, 1 phần kèm bánh bao là đủ 2 người |
+| 08/01 | Trưa | 外婆家 | Tôm Long Tỉnh / 龙井虾仁 | 40 | 154.324 | 1 | 154.324 | Tôm giòn, thơm mùi trà |
+| 08/01 | Trưa | 外婆家 | Gà trà hương / 外婆茶香鸡 | 35 | 135.034 | 1 | 135.034 | Món đặc trưng của quán |
+| 08/01 | Trưa | 外婆家 | Tôm tỏi miến / 蒜蓉粉丝虾 | 30 | 115.743 | 1 | 115.743 | Ăn cuốn với cơm |
+| 08/01 | Trưa | 外婆家 | Tiểu long bao / 杭州小笼包 | 10 | 38.581 | 1 | 38.581 | 1 xửng 8 cái |
+| 08/01 | Trưa | 外婆家 | Cơm và nước | 13 | 50.155 | 2 | 100.311 | ~25k/người |
+| 08/01 | Trưa | 外婆家 | Rau xào theo mùa / 清炒时蔬 | — | — | 1 | — | Món dự định gọi, chưa có giá riêng |
+| 08/01 | Tối | Xin Bai Lu · 新白鹿餐厅 | Gợi ý gọi cho hai người / 糖醋排骨×1、蛋黄鸡翅×1、干锅花菜×1、冰淇淋烤布蕾×1、米饭×2、饮料×2、蟹黄豆腐×1 | 150 | 580.950 | 1 | 580.950 | Dự trù theo món dự định gọi |
+| 09/01 | Mì | Wuzi Noodle · 伍子面馆 | Gợi ý gọi cho hai người / 茄汁拌川×1、猪肝拌川×1、卤鸡腿×1、饮料×2 | 70 | 271.110 | 1 | 271.110 | 浣纱路116号-2 |
+| 09/01 | Trưa | 绿茶 IN77 | Suất cơm món Hàng Châu / 杭帮菜米饭套餐 | 46 | 178.158 | 2 | 356.316 | Dự trù theo món dự định gọi |
+| 09/01 | Tối | 蟹叁寳 / Cua Tam Bảo | Cơm hoặc mì cua chia đôi / 蟹粉饭或蟹粉面 | 88 | 340.824 | 1 | 340.824 | Dự trù theo món dự định gọi |
+| 10/01 | Sáng | 新丰小吃 | Gợi ý gọi cho hai người / 小笼包×1、小馄饨×1、油条×2、豆浆×2、茶叶蛋×2 | 42 | 162.666 | 1 | 162.666 | Dự trù theo món dự định gọi |
+| 11/01 | Tối | 蟹叁寳 / Cua Tam Bảo | Một cơm cua và một mì cua / 蟹粉饭×1、蟹粉面×1 | 200 | 774.600 | 1 | 774.600 | Dự trù theo món dự định gọi |
 | 12/01 | Sáng | Đại Hồ Xuân · 大壶春（豫园店） | Bánh bao chiên nhân thịt / 鲜肉生煎 | 13 | 50.349 | 1 | 50.349 | Giá tham khảo ¥10–16 |
 | 12/01 | Sáng | Đại Hồ Xuân · 大壶春（豫园店） | Bánh bao chiên nhân tôm / 鲜虾生煎 | 22 | 85.206 | 1 | 85.206 | Giá tham khảo ¥18–25 |
 | 12/01 | Sáng | Đại Hồ Xuân · 大壶春（豫园店） | Miến bò cà ri / 咖喱牛肉粉丝汤 | 20 | 77.460 | 1 | 77.460 | Giá tham khảo ¥15–22 |
