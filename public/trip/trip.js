@@ -772,7 +772,7 @@ function foodMenuDialog(menu, onOrderChange) {
 
 const diningDays = {
   '08/01': { city: 'Hàng Châu', stops: ['Wumingshi Noodle · 无名氏面馆', '外婆家', 'Thanh Hà Phường', 'Xin Bai Lu · 新白鹿餐厅'] },
-  '09/01': { city: 'Hàng Châu', stops: ['新丰小吃', 'Wuzi Noodle · 伍子面馆', '绿茶 IN77', '蟹叁寳 / Cua Tam Bảo'] },
+  '09/01': { city: 'Hàng Châu', stops: ['新丰小吃', '齐心老弄堂面馆', '蟹叁寳 / Cua Tam Bảo'] },
   '10/01': { city: 'Hàng Châu → Ô Trấn', stops: ['新丰小吃', 'Tây Sách', 'Kiều Lý Kiều', 'Lẩu Lâm Gia Gia · Tây Sách'] },
   '11/01': { city: 'Ô Trấn → Thượng Hải', stops: ['Wuzhen Guest House', 'Trong trấn', '蟹叁寳 / Cua Tam Bảo', 'Trà sữa · Nam Kinh Đông / Lục Gia Chủy'] },
   '12/01': { city: 'Disneyland', stops: ['Đại Hồ Xuân · 大壶春（豫园店）', 'LUCKIN', 'Zootopia'] },

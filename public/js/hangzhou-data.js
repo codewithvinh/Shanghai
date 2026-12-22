@@ -59,14 +59,14 @@ var PINS = window.PINS = {
     name: "杭州植物园(北门)", zh: "杭州市西湖区桃源岭1号杭州植物园(北门)",
     lat: "30.255465", lng: "120.124269", amap: "https://www.amap.com/place/B0FFHKJ8LN"
   },
-  tea_street: { group: "sight", k: "09/01 mua trà", vi: "Hữu Thánh Quan Lộ", name: "佑圣观路", zh: "杭州市上城区佑圣观路", img: "img/sight-qinghefang.jpg" },
+  tea_street: { group: "sight", k: "dọc đường 09/01", vi: "Hữu Thánh Quan Lộ", name: "佑圣观路", zh: "杭州市上城区佑圣观路", img: "img/sight-qinghefang.jpg" },
   qinghefang: {
     group: "sight", k: "08/01 chiều", vi: "Thanh Hà Phường",
     name: "清河坊历史文化特色街区", zh: "杭州市上城区河坊街180号清河坊",
     img: "img/sight-qinghefang.jpg", lat: "30.239827", lng: "120.169899",
     amap: "https://www.amap.com/?p=B023B07SJZ,30.239827,120.169899,%E6%B8%85%E6%B2%B3%E5%9D%8A%E5%8E%86%E5%8F%B2%E6%96%87%E5%8C%96%E7%89%B9%E8%89%B2%E8%A1%97%E5%8C%BA,%E6%B2%B3%E5%9D%8A%E8%A1%97180%E5%8F%B7"
   },
-  dujinsheng: { group: "sight", k: "09/01 sáng", vi: "Đô Cẩm Sinh (lụa)", name: "都锦生", zh: "杭州市上城区龙游路48号都锦生", img: "img/sight-qinghefang.jpg" },
+  dujinsheng: { group: "sight", k: "dọc đường 09/01", vi: "Đô Cẩm Sinh (lụa)", name: "都锦生", zh: "杭州市上城区龙游路48号都锦生", img: "img/sight-qinghefang.jpg" },
   wuzhen_xizha: {
     group: "sight", k: "10–11/01", vi: "Tây Sách",
     name: "乌镇西栅景区", zh: "浙江省桐乡市乌镇石佛南路18号西栅景区",
@@ -110,7 +110,7 @@ var PINS = window.PINS = {
     dishes: ["红烧肉 35", "龙井虾仁 40", "茶香鸡 35", "小笼包 10"]
   },
   xinzhouji: {
-    group: "food", kind: "eat", area: "hz_qinghefang", k: "Trưa 09/01", vi: "Tân Châu Ký / 新周记 Cổ Lâu",
+    group: "food", kind: "eat", area: "hz_qinghefang", k: "Dự phòng", vi: "Tân Châu Ký / 新周记 Cổ Lâu",
     name: "新周记·巷子里的江南味(鼓楼店)", zh: "杭州市上城区十五奎巷3号新周记",
     img: "img/food-xinzhouji.jpg", lat: "30.238027", lng: "120.170421",
     amap: "https://www.amap.com/?p=B0FFF4XZMX,30.238027,120.170421,%E6%96%B0%E5%91%A8%E8%AE%B0%C2%B7%E5%B7%B7%E5%AD%90%E9%87%8C%E7%9A%84%E6%B1%9F%E5%8D%97%E5%91%B3(%E9%BC%93%E6%A5%BC%E5%BA%97),%E5%8D%81%E4%BA%94%E5%A5%8E%E5%B7%B72-3%E5%8F%B7"
@@ -237,8 +237,7 @@ var FOOD = window.FOOD = [
   {
     city: "Hàng Châu 09/01", items: [
       ["Sáng", "新丰小吃 / khách sạn", "小笼包 / 生煎", "Ngủ bù rồi ăn"],
-      ["Trưa", "新周记", "东坡肉 / 油焖虾", "Cổ Lâu, gần 清河坊"],
-      ["Trà", "佑圣观路 / CHAGEE", "龙井 / 伯牙绝弦", "Đừng mua trà phố cổ"],
+      ["Trưa", "齐心老弄堂面馆", "Mì trộn / 生炒牛里脊拌川", "Hồ Tân, Didi ~15 phút"],
       ["Tối", "蟹叁寳 Vũ Lâm", "蟹黄捞饭 / 面 88 tệ", "1 tô và xlb cho 2 người"]
     ]
   },

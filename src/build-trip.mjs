@@ -116,7 +116,7 @@ const data = {
   routes: {
     '07-01': [['pvg', '03:00 · Rạng sáng 08/01'], ['hongqiao_hub', '04:30 · Xe buýt đêm', 'bus'], ['hongqiao_station', '05:50 · Chờ tàu', 'walk']],
     '08-01': [['hongqiao_station', '07:15 · Tàu cao tốc'], ['hz_east', '08:30 · Đến Hàng Châu'], ['homeinn_hz', 'Gửi vali', 'car'], ['liulang', '10:00 · Dạo Hồ Tây', 'walk'], ['duanqiao', 'Buổi sáng', 'walk'], ['waipojia', '13:00 · Ăn trưa', 'walk'], ['qinghefang', 'Buổi chiều', 'walk'], ['greentea', '19:00 · Ăn tối', 'walk']],
-    '09-01': [['homeinn_hz', 'Buổi sáng'], ['dujinsheng', 'Nếu ghé xem lụa', 'walk'], ['tea_street', 'Nếu ghé xem trà', 'walk'], ['qixin', '11:30 · Ăn mì trộn', 'walk'], ['botanical_garden', '13:30 · Dạo vườn', 'car'], ['sanbao', '19:00 · Ăn tối', 'car']],
+    '09-01': [['homeinn_hz', 'Buổi sáng'], ['botanical_garden', '09:30 · Vườn thực vật', 'car'], ['qixin', '11:30 · Ăn trưa Hồ Tân', 'car'], ['sanbao', '19:00 · Ăn tối Vũ Lâm', 'car'], ['homeinn_hz', '20:30 · Về khách sạn', 'car']],
     '10-01': [['homeinn_hz', '12:00 · Trả phòng'], ['hz_chengzhan_bus', '13:45 · Xe khách', 'car'], ['wuzhen_visitor', 'Đến Tây Sách'], ['wuzhen_xizha', '15:00 · Dạo phố cổ', 'walk'], ['qiaoliqiao_tea', 'Ăn vặt', 'walk']],
     '11-01': [['wuzhen_xizha', '06:00 · Chụp ảnh'], ['wuzhen_visitor', '08:00 · Ra trung tâm xe khách', 'walk'], ['sh_south', 'Giờ xe chờ xác nhận'], ['nanjing_walk', 'Dạo phố trước khi nhận phòng', 'bus'], ['sushi_sh', 'Nhận phòng', 'walk'], ['bund', '17:00 · Dạo Bến Thượng Hải', 'walk'], ['yuxingji', 'Ăn tối', 'walk'], ['lujiazui', 'Buổi tối', 'bus']],
     '12-01': [['sushi_sh', '07:45 · Khởi hành'], ['disney', 'Cả ngày ở Disneyland', 'bus'], ['sushi_sh', 'Sau show · Về khách sạn', 'bus']],

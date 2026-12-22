@@ -27,7 +27,7 @@ Giờ bay và lưu trú lấy từ phiếu xác nhận. Giá Disneyland và gi�
 
 ## 4 trải nghiệm không nên bỏ lỡ
 
-1. **Hai ngày ở Hàng Châu.** Sáng 08/01 dạo Hồ Tây sau khi đáp đêm và lên tàu muộn hơn một chút. Ngày 09/01 ngủ bù, đi mua lụa và trà, tối ra phố Vũ Lâm. Mình không xếp Linh Ẩn vào lịch.
+1. **Hai ngày ở Hàng Châu.** Sáng 08/01 dạo Hồ Tây sau khi đáp đêm và lên tàu muộn hơn một chút. Ngày 09/01 ngủ bù, đi Vườn thực vật, trưa ở Hồ Tân, tối ra Vũ Lâm ăn cua. Mình không xếp Linh Ẩn vào lịch.
 2. **Đêm lên đèn ở Tây Sách.** Ngủ lại một đêm trong trấn để dạo được cả tối lẫn sáng sớm hôm sau. Gói phòng kèm hai vé vào khu.
 3. **Một ngày ở Disney.** Thứ ba 12/01. Ưu tiên TRON và Zootopia từ sáng, xem ILLUMINATE! theo lịch công viên rồi đi tàu điện ngầm về.
 4. **Phố chợ Dự Viên lúc lên đèn.** Dạo phố chợ thì không mất vé. Tour đêm trong vườn cổ có lịch riêng, nên tối thứ Tư hai bạn dạo khu thương thành.
@@ -76,27 +76,29 @@ Giờ bay và lưu trú lấy từ phiếu xác nhận. Giá Disneyland và gi�
 | **08:30** | **Đi Didi về khách sạn gửi vali**, khoảng 20–30 tệ/xe. Tài xế sẽ hỏi 4 số cuối điện thoại gắn với Alipay. 14:00 mới nhận phòng. Five-Star Bay Hotel (Hangzhou West Lake Hubin Yongjin Plaza) · `浙江杭州上城区延安路135号涌金广场5楼` · `+86-17366636580` |
 | **10:00–13:00** | **Bờ đông Hồ Tây và Đoạn Kiều.** Dạo qua Liễu Lãng Văn Oanh và cầu Tân Hoành Hà, đều miễn phí. Trời lạnh 1–8°C nên nhớ mặc ấm. Đoạn Kiều nằm gần quán 外婆家. Hai bạn không cần cố đi hết một vòng hồ, cũng đừng ép Linh Ẩn vào lịch. Chuyến này là để đi chơi, không phải chạy cho đủ điểm. `杭州市西湖区南山路87号柳浪闻莺` · `杭州市西湖区北山路断桥残雪` |
 | **13:00** | **Trưa: cơm Hàng Châu.** Ưu tiên **外婆家** ở 北山路10号 (thịt Đông Pha, tôm hấp miến, cơm và nước). Nếu đông quá thì có thể sang **新周记** ở 十五奎巷3号 hoặc **绿茶** ở IN77. `杭州市西湖区北山路10号外婆家` |
-| **14:00–18:00** | **Nhận phòng, rồi đi Thanh Hà Phường.** Tắm rửa cho tỉnh táo trước. Phố cổ lên đèn từ khoảng 17:00. Có thể thử bánh Định Thắng (定胜糕) nhân đậu đỏ khi còn nóng, bánh hoa quế (桂花糕) và một xiên kẹo hồ lô (糖葫芦) chia nhau. Nếu ghé IN77, có thể mua thêm một bánh mì bơ ở 黄油与面包 / Butterful. **Tạm chưa mua trà ở phố cổ**, để sang 09/01 ghé 佑圣观路 sẽ hợp lý hơn. `杭州市上城区河坊街180号清河坊` |
+| **14:00–18:00** | **Nhận phòng, rồi đi Thanh Hà Phường.** Tắm rửa cho tỉnh táo trước. Phố cổ lên đèn từ khoảng 17:00. Có thể thử bánh Định Thắng (定胜糕) nhân đậu đỏ khi còn nóng, bánh hoa quế (桂花糕) và một xiên kẹo hồ lô (糖葫芦) chia nhau. Nếu ghé IN77, có thể mua thêm một bánh mì bơ ở 黄油与面包 / Butterful. **Tạm chưa mua trà ở phố cổ**, trà và lụa nếu cần sẽ mua dọc đường ngày 09/01. `杭州市上城区河坊街180号清河坊` |
 | **19:00** | **Tối ăn ở Xin Bai Lu (新白鹿餐厅).** Dự trù 150 tệ cho hai người, xem món dự định gọi trong tab Ăn uống. |
 
 ---
 
 ## Ngày 2 — Thứ bảy 09/01 · Nhịp độ vừa phải
 
-**Hàng Châu · Lụa, trà, Vũ Lâm**
+**Hàng Châu · Vườn thực vật, Hồ Tân, Vũ Lâm**
 
-- Sáng ngủ thêm một chút, rồi đi mua lụa và trà.
-- Theo danh sách ăn đã chọn, ghé Wuzi Noodle (伍子面馆) tại 浣纱路116号-2 và ăn trưa ở 绿茶 IN77. Chiều đi Vườn thực vật Hàng Châu.
-- Tối sang Vũ Lâm ăn món cua.
+- Sáng ăn gần khách sạn, rồi Didi sang Vườn thực vật.
+- Trưa ăn ở khu Hồ Tân (齐心老弄堂面馆). Đường về Vũ Lâm có cửa hàng lụa và trà, ghé nếu gặp, không đi riêng.
+- Tối ăn cua ở Vũ Lâm, về khách sạn bằng metro hoặc Didi.
 
 Nếu trời mưa, hoặc hai bạn muốn dành buổi chiều ở trong nhà, có thể đổi sang **Bảo tàng Hàng Châu (杭州博物馆)** ở số 18 Lương Đạo Sơn, gần Ngô Sơn. Nhớ kiểm tra giờ mở cửa và xem có phải đặt chỗ trước cho ngày 09/01 không. [Thông tin từ thành phố Hàng Châu](https://www.ehangzhou.gov.cn/2022-03/18/c_280117.htm)
 
 | Thời gian | Hoạt động |
 | --- | --- |
-| **08:00–11:00** | **Lụa và trà.** Đô Cẩm Sinh ở 龙游路48号, đi bộ 10–15 phút từ Định An. Trà Long Tỉnh nên mua ở 佑圣观路, không mua trong phố cổ. `杭州市上城区龙游路48号都锦生` · `杭州市上城区佑圣观路` |
-| **11:30** | **Bữa trưa ở 绿茶 IN77.** Dự trù 92 tệ cho hai suất cơm. Wuzi Noodle (伍子面馆, 浣纱路116号-2) là điểm ăn thêm trong ngày, dự trù 70 tệ cho hai người. |
-| **13:30–17:30** | **Vườn thực vật Hàng Châu / Hangzhou Botanical Garden.** Vào từ cổng Bắc, dạo vườn và chụp ảnh. Có thể ghé quầy lưu niệm xem magnet hình lá hoặc hoa ép. Vé tham khảo 10 tệ/người. Gần ngày đi, kiểm tra giờ nhận khách cuối. `杭州市西湖区桃源岭1号杭州植物园(北门)` |
-| **19:00** | **Tối ở Vũ Lâm, quán 蟹叁寳**, 武林路129. Gọi một cơm cua và một xửng tiểu long bao để chia nhau. Tạm dự trù 120 tệ cho hai người, chờ xác nhận giá tại quán. Đi Didi khoảng 15–20 phút từ Định An. `杭州市拱墅区武林路129号蟹叁寳` |
+| **08:30–09:30** | **Ăn sáng gần khách sạn.** 新丰小吃 có tiểu long bao và sinh tiễn, thêm cà phê Manner. Ngủ bù rồi ăn cũng được. |
+| **09:30–11:30** | **Vườn thực vật Hàng Châu / Hangzhou Botanical Garden.** Didi khoảng 20 phút từ khách sạn, vào cổng Bắc, dạo vườn và chụp ảnh. Vé tham khảo 10 tệ/người. Gần ngày đi, kiểm tra giờ nhận khách cuối. `杭州市西湖区桃源岭1号杭州植物园(北门)` |
+| **11:30** | **Trưa ở 齐心老弄堂面馆 (khu Hồ Tân).** Didi khoảng 15 phút. Dự trù 40 tệ/tô, 2 tô cho hai người. |
+| **12:30–17:00** | **Đường về Vũ Lâm.** Dọc đường có cửa hàng lụa và trà. Ghé nếu gặp, không đi riêng. Nghỉ ngơi nếu mệt. |
+| **19:00** | **Tối ở Vũ Lâm, quán 蟹叁寳**, 武林路129. Gọi một cơm cua và một xửng tiểu long bao để chia nhau. Tạm dự trù 120 tệ cho hai người, chờ xác nhận giá tại quán. Didi khoảng 10–15 phút từ khu Hồ Tân. `杭州市拱墅区武林路129号蟹叁寳` |
+| **20:30** | **Về khách sạn** bằng Metro Line 1 hoặc Didi. |
 
 ---
 
@@ -199,7 +201,7 @@ Khẩu phần ở Trung Quốc khá lớn nên hai người chỉ cần gọi í
 | --- | --- | --- | --- |
 | Sáng | 新丰小吃 / khách sạn | 小笼包 / 生煎 | Ngủ dậy muộn rồi hãy ăn |
 | Trưa | 齐心老弄堂面馆 / Qixin Lao Nong Tang | Mì trộn bò thăn xào (生炒牛里脊拌川) | 30–50 tệ/tô. Nên đến sớm. |
-| Trà | 佑圣观路 / CHAGEE | 龙井 / 伯牙绝弦 | Không mua trà ở phố cổ |
+| Trà | CHAGEE dọc đường (nếu muốn) | 伯牙绝弦 | Không bắt buộc |
 | Tối | 蟹叁寳 / Cua Tam Bảo | Cơm cua và tiểu long bao | Gọi chung cho hai người |
 
 ### Ô Trấn 10–11/01
@@ -240,8 +242,6 @@ Giá món là mức tham khảo. Dùng tab Ăn uống để xem món dự địn
 | 08/01 | Trưa | 外婆家 | Cơm và nước | 13 | 50.155 | 2 | 100.311 | ~25k/người |
 | 08/01 | Trưa | 外婆家 | Rau xào theo mùa / 清炒时蔬 | — | — | 1 | — | Món dự định gọi, chưa có giá riêng |
 | 08/01 | Tối | Xin Bai Lu · 新白鹿餐厅 | Gợi ý gọi cho hai người / 糖醋排骨×1、蛋黄鸡翅×1、干锅花菜×1、冰淇淋烤布蕾×1、米饭×2、饮料×2、蟹黄豆腐×1 | 150 | 580.950 | 1 | 580.950 | Dự trù theo món dự định gọi |
-| 09/01 | Mì | Wuzi Noodle · 伍子面馆 | Gợi ý gọi cho hai người / 茄汁拌川×1、猪肝拌川×1、卤鸡腿×1、饮料×2 | 70 | 271.110 | 1 | 271.110 | 浣纱路116号-2 |
-| 09/01 | Trưa | 绿茶 IN77 | Suất cơm món Hàng Châu / 杭帮菜米饭套餐 | 46 | 178.158 | 2 | 356.316 | Dự trù theo món dự định gọi |
 | 09/01 | Tối | 蟹叁寳 / Cua Tam Bảo | Cơm hoặc mì cua chia đôi / 蟹粉饭或蟹粉面 | 88 | 340.824 | 1 | 340.824 | Dự trù theo món dự định gọi |
 | 10/01 | Sáng | 新丰小吃 | Gợi ý gọi cho hai người / 小笼包×1、小馄饨×1、油条×2、豆浆×2、茶叶蛋×2 | 42 | 162.666 | 1 | 162.666 | Dự trù theo món dự định gọi |
 | 11/01 | Tối | 蟹叁寳 / Cua Tam Bảo | Một cơm cua và một mì cua / 蟹粉饭×1、蟹粉面×1 | 200 | 774.600 | 1 | 774.600 | Dự trù theo món dự định gọi |
@@ -363,12 +363,11 @@ Các khoản theo ngày tính cho hai người. Cột **Tính vào tổng** lấ
 |  | Xin Bai Lu (新白鹿餐厅 – Tân Bạch Lộc) | 150 | 585.000đ | — | 糖醋排骨 × 1 · 蛋黄鸡翅 × 1 · 干锅花菜 × 1 · 冰淇淋烤布蕾 × 1 · 米饭 × 2 · 饮料 × 2 · 蟹黄豆腐 × 1 | 585.000đ |
 |  | **Tổng 08/01** |  | 3.577.055đ | 1.370.736đ |  | **3.887.058đ** |
 | 09/01 · Hàng Châu | Sáng tại 新丰小吃 / Tiệm ăn vặt Tân Phong | 20 | 77.460đ | — | Tiểu long bao và bánh sinh tiễn · Tiểu long bao và bánh sinh tiễn, 2 phần × 10 CNY (38.730đ/phần) | 77.460đ |
-|  | Wuzi Noodle – 伍子面馆 | 70 | 271.110đ | — | Địa chỉ: 浣纱路116号-2 · Phong cách: Mì trộn truyền thống Hàng Châu. · 茄汁拌川 × 1 · 猪肝拌川 × 1 · 卤鸡腿 × 1 · 饮料 × 2 | 271.110đ |
 |  | Cà phê MANNER | 36 | 139.428đ | — | Mỗi người một ly · Cà phê, 2 ly × 18 CNY (69.714đ/ly) | 139.428đ |
-|  | Trưa tại 绿茶 / Trà Xanh ở IN77 | 92 | 356.316đ | — | Cơm món Hàng Châu · Cơm món Hàng Châu, 2 suất × 46 CNY (178.158đ/suất) | 356.316đ |
+|  | Trưa tại 齐心老弄堂面馆 / Qixin Lao Nong Tang | 80 | 309.840đ | — | Mì trộn bò thăn xào · 2 tô × 40 CNY (154.920đ/tô) | 309.840đ |
 |  | Trà sữa CHAGEE | 40 | 154.920đ | — | Mỗi người một ly · Trà sữa, 2 ly × 20 CNY (77.460đ/ly) | 154.920đ |
 |  | Tối tại 蟹叁寳 / Cua Tam Bảo | 88 | 340.824đ | — | Một phần cơm hoặc mì cua chia đôi · Cơm hoặc mì cua, 1 phần 88 CNY (340.824đ), chia đôi | 340.824đ |
-|  | **Tổng 09/01** |  | 1.340.058đ | — |  | **1.340.058đ** |
+|  | **Tổng 09/01** |  | 1.022.472đ | — |  | **1.022.472đ** |
 | 10/01 · Hàng Châu → Ô Trấn | Xinfeng Snacks – 新丰小吃 | 42 | 162.666đ | — | Tiểu long bao · 小笼包 × 1 · 小馄饨 × 1 · 油条 × 2 · 豆浆 × 2 · 茶叶蛋 × 2 | 162.666đ |
 |  | Từ khách sạn ra bến xe | 20 | 77.460đ | — | Dự trù 20 tệ cho cả hai · 1 chặng, 20 CNY (77.460đ) cho cả hai | 77.460đ |
 |  | Xe khách đến Tây Sách | 90 | 348.570đ | — | Dự trù mức 45 tệ/người · 2 vé × 45 CNY (174.285đ/vé) | 348.570đ |
@@ -400,20 +399,20 @@ Các khoản theo ngày tính cho hai người. Cột **Tính vào tổng** lấ
 |  | CHAGEE tại sân bay Phố Đông | 40 | 154.920đ | — | Mỗi người một ly · Trà sữa, 2 ly × 20 CNY (77.460đ/ly) | 154.920đ |
 |  | Metro ra sân bay | 14 | 54.222đ | — | Mỗi người một vé · 2 vé × 7 CNY (27.111đ/vé) | 54.222đ |
 |  | **Tổng 13–14/01** |  | 1.185.393đ | — |  | **1.185.393đ** |
-|  | **Tổng chi tiêu theo ngày** |  | 33.703.157đ | 21.471.375đ |  | **34.013.160đ** |
+|  | **Tổng chi tiêu theo ngày** |  | 33.385.571đ | 21.471.375đ |  | **33.695.574đ** |
 
 ### Tổng ngân sách
 
-**Đã thanh toán: 21.471.375đ cho hai người**, gồm visa, eSIM, vé Vietjet và ba khách sạn. **Còn dự toán: 17.097.785đ**, đã tính giỏ quà và quỹ phát sinh.
+**Đã thanh toán: 21.471.375đ cho hai người**, gồm visa, eSIM, vé Vietjet và ba khách sạn. **Còn dự toán: 16.780.199đ**, đã tính giỏ quà và quỹ phát sinh.
 
 | Khoản | Thành tiền |
 | --- | ---: |
-| Chi tiêu theo ngày | 34.013.160đ |
+| Chi tiêu theo ngày | 33.695.574đ |
 | Giỏ quà lưu niệm | 2.556.000đ |
 | Quỹ phát sinh | 2.000.000đ |
-| **Tạm tính cho hai người** | **38.569.160đ** |
-| **Tạm tính mỗi người** | **19.284.580đ** |
-| **Còn lại** | **1.430.840đ** |
+| **Tạm tính cho hai người** | **38.251.574đ** |
+| **Tạm tính mỗi người** | **19.125.787đ** |
+| **Còn lại** | **1.748.426đ** |
 
 
 ### Quà lưu niệm cho 2 người
