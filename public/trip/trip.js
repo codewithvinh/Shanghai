@@ -268,7 +268,7 @@ const noiBai = ['HAN', 'Nội Bài · T2'];
 const pudong = ['PVG', 'Phố Đông · T2'];
 const stops = [
   { title: 'Hà Nội → Thượng Hải', days: [0], flight: ['VJ6010', '21:25', '01:15', '2 giờ 50 phút', noiBai, pudong, 'Đến 08/01'] },
-  { title: 'Hàng Châu', days: [1, 2], pin: 'homeinn_hz', stay: ['Ashy Hotel (Xihu Lakeside Branch)', '172 Jiefang Road, quận Thượng Thành, Hàng Châu', '08/01', '10/01', '14:00', '2 đêm', 1243286] },
+  { title: 'Hàng Châu', days: [1, 2], pin: 'homeinn_hz', stay: ['Five-Star Bay Hotel (Hangzhou West Lake Hubin Yongjin Plaza)', "5th Floor, Yongjin Plaza, No. 135 Yan'an Road, quận Thượng Thành, Hàng Châu", '08/01', '10/01', '14:00', '2 đêm', 1370736, 'Smart Room (2 giường đơn), chưa gồm bữa sáng · +86-17366636580.'] },
   { title: 'Ô Trấn', days: [3], pin: 'wuzhen_visitor', stay: ['Wuzhen Guest House', 'Quầy lễ tân, Trung tâm đón khách Tây Sách, Đồng Hương', '10/01', '11/01', '15:00', '1 đêm', 1800485, 'Gồm bữa sáng và vé vào Tây Sách cho 2 người.'] },
   { title: 'Thượng Hải', days: [4, 5, 6], pin: 'sushi_sh', stay: ['Sushi Light Luxury Hotel (Shanghai Bund City God Temple)', 'Số 1 Lishui Road, giao Renmin Road, quận Hoàng Phố', '11/01', '13/01', '14:00', '2 đêm', 2716552] },
   { title: 'Thượng Hải → Hà Nội', days: [7], flight: ['VJ6011', '02:20', '05:15', '3 giờ 55 phút', pudong, noiBai] },

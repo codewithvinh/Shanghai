@@ -3,9 +3,10 @@ var PINS = window.PINS = {
   homeinn_hz: {
     group: "hotel",
     k: "khách sạn Hàng Châu · 08–10/01 · 2 đêm",
-    vi: "Ashy Hotel (Xihu Lakeside Branch)",
-    name: "雅诗酒店（西湖湖滨定安路地铁站店）",
-    zh: "杭州市上城区解放路172号",
+    vi: "Five-Star Bay Hotel (Hangzhou West Lake Hubin Yongjin Plaza)",
+    name: "五星湾酒店(杭州西湖湖滨涌金广场店)",
+    zh: "浙江杭州上城区延安路135号涌金广场5楼",
+    tel: "+86-17366636580",
     img: "img/sight-westlake.jpg"
   },
   wuzhen_visitor: {
