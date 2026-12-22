@@ -74,7 +74,7 @@ Giờ bay và lưu trú lấy từ phiếu xác nhận. Giá Disneyland và gi�
 | --- | --- |
 | **07:15–08:30** | **Tàu G từ Hồng Kiều đến Hàng Châu Đông.** Hạng 2 khoảng 73 tệ. Chọn chuyến trong khung 07:15–08:00 trên 12306/Trip gần ngày đi; tránh mọi chuyến trước 07:15. `杭州东站` |
 | **08:30** | **Đi Didi về khách sạn gửi vali**, khoảng 20–30 tệ/xe. Tài xế sẽ hỏi 4 số cuối điện thoại gắn với Alipay. 14:00 mới nhận phòng. Five-Star Bay Hotel (Hangzhou West Lake Hubin Yongjin Plaza) · `浙江杭州上城区延安路135号涌金广场5楼` · `+86-17366636580` |
-| **10:00–13:00** | **Bờ đông Hồ Tây và Đoạn Kiều.** Dạo qua Liễu Lãng Văn Oanh và cầu Tân Hoành Hà, đều miễn phí. Trời lạnh 1–8°C nên nhớ mặc ấm. Đoạn Kiều nằm gần quán 外婆家. Hai bạn không cần cố đi hết một vòng hồ, cũng đừng ép Linh Ẩn vào lịch. Chuyến này là để đi chơi, không phải chạy cho đủ điểm. `杭州市西湖区南山路87号柳浪闻莺` · `杭州市西湖区北山路断桥残雪` |
+| **10:00–13:00** | **Bờ đông Hồ Tây và Đoạn Kiều.** Dạo qua Liễu Lãng Văn Oanh và cầu Tân Hoành Hà, đều miễn phí. Từ Liễu Lãng sang Đoạn Kiều khoảng 3,3 km nên đi Didi khoảng 15 phút, không đi bộ. Trời lạnh 1–8°C nên nhớ mặc ấm. Đoạn Kiều nằm gần quán 外婆家. Hai bạn không cần cố đi hết một vòng hồ, cũng đừng ép Linh Ẩn vào lịch. Chuyến này là để đi chơi, không phải chạy cho đủ điểm. `杭州市西湖区南山路87号柳浪闻莺` · `杭州市西湖区北山路断桥残雪` |
 | **13:00** | **Trưa: cơm Hàng Châu.** Ưu tiên **外婆家** ở 北山路10号 (thịt Đông Pha, tôm hấp miến, cơm và nước). Nếu đông quá thì có thể sang **新周记** ở 十五奎巷3号 hoặc **绿茶** ở IN77. `杭州市西湖区北山路10号外婆家` |
 | **14:00–18:00** | **Nhận phòng, rồi đi Thanh Hà Phường.** Tắm rửa cho tỉnh táo trước. Phố cổ lên đèn từ khoảng 17:00. Có thể thử bánh Định Thắng (定胜糕) nhân đậu đỏ khi còn nóng, bánh hoa quế (桂花糕) và một xiên kẹo hồ lô (糖葫芦) chia nhau. Nếu ghé IN77, có thể mua thêm một bánh mì bơ ở 黄油与面包 / Butterful. **Tạm chưa mua trà ở phố cổ**, trà và lụa nếu cần sẽ mua dọc đường ngày 09/01. `杭州市上城区河坊街180号清河坊` |
 | **19:00** | **Tối ăn ở Xin Bai Lu (新白鹿餐厅).** Dự trù 150 tệ cho hai người, xem món dự định gọi trong tab Ăn uống. |
@@ -361,7 +361,8 @@ Các khoản theo ngày tính cho hai người. Cột **Tính vào tổng** lấ
 |  | Trưa ăn tại 外婆家 / Nhà Bà Ngoại | 200 | 780.000đ | — | Thịt Đông Pha, Tôm hấp miến, cơm và nước · 外婆红烧肉 × 1 · 清炒时蔬 × 1 · 米饭 × 2 · 饮料 × 2 · 外婆茶香鸡 × 1 · 杭州小笼包 × 1 | 780.000đ |
 |  | Ăn vặt ở Thanh Hà Phường | 34 | 131.682đ | — | Bánh Định Thắng, bánh hoa quế và kẹo hồ lô · Bánh Định Thắng (2 bánh) 30.984đ · Bánh hoa quế (1 phần) 50.349đ · Kẹo hồ lô (1 xiên) 50.349đ | 131.682đ |
 |  | Xin Bai Lu (新白鹿餐厅 – Tân Bạch Lộc) | 150 | 585.000đ | — | 糖醋排骨 × 1 · 蛋黄鸡翅 × 1 · 干锅花菜 × 1 · 冰淇淋烤布蕾 × 1 · 米饭 × 2 · 饮料 × 2 · 蟹黄豆腐 × 1 | 585.000đ |
-|  | **Tổng 08/01** |  | 3.577.055đ | 1.370.736đ |  | **3.887.058đ** |
+|  | Didi nội đô (Liễu Lãng → Đoạn Kiều → Thanh Hà Phường) | 40 | 154.920đ | — | 2 chặng × 20 CNY (77.460đ/chặng), hai người đi chung một xe | 154.920đ |
+|  | **Tổng 08/01** |  | 3.731.975đ | 1.370.736đ |  | **4.041.978đ** |
 | 09/01 · Hàng Châu | Sáng tại 新丰小吃 / Tiệm ăn vặt Tân Phong | 20 | 77.460đ | — | Tiểu long bao và bánh sinh tiễn · Tiểu long bao và bánh sinh tiễn, 2 phần × 10 CNY (38.730đ/phần) | 77.460đ |
 |  | Cà phê MANNER | 36 | 139.428đ | — | Mỗi người một ly · Cà phê, 2 ly × 18 CNY (69.714đ/ly) | 139.428đ |
 |  | Trưa tại 齐心老弄堂面馆 / Qixin Lao Nong Tang | 80 | 309.840đ | — | Mì trộn bò thăn xào · 2 tô × 40 CNY (154.920đ/tô) | 309.840đ |
@@ -399,20 +400,20 @@ Các khoản theo ngày tính cho hai người. Cột **Tính vào tổng** lấ
 |  | CHAGEE tại sân bay Phố Đông | 40 | 154.920đ | — | Mỗi người một ly · Trà sữa, 2 ly × 20 CNY (77.460đ/ly) | 154.920đ |
 |  | Metro ra sân bay | 14 | 54.222đ | — | Mỗi người một vé · 2 vé × 7 CNY (27.111đ/vé) | 54.222đ |
 |  | **Tổng 13–14/01** |  | 1.185.393đ | — |  | **1.185.393đ** |
-|  | **Tổng chi tiêu theo ngày** |  | 33.385.571đ | 21.471.375đ |  | **33.695.574đ** |
+|  | **Tổng chi tiêu theo ngày** |  | 33.540.491đ | 21.471.375đ |  | **33.850.494đ** |
 
 ### Tổng ngân sách
 
-**Đã thanh toán: 21.471.375đ cho hai người**, gồm visa, eSIM, vé Vietjet và ba khách sạn. **Còn dự toán: 16.780.199đ**, đã tính giỏ quà và quỹ phát sinh.
+**Đã thanh toán: 21.471.375đ cho hai người**, gồm visa, eSIM, vé Vietjet và ba khách sạn. **Còn dự toán: 16.935.119đ**, đã tính giỏ quà và quỹ phát sinh.
 
 | Khoản | Thành tiền |
 | --- | ---: |
-| Chi tiêu theo ngày | 33.695.574đ |
+| Chi tiêu theo ngày | 33.850.494đ |
 | Giỏ quà lưu niệm | 2.556.000đ |
 | Quỹ phát sinh | 2.000.000đ |
-| **Tạm tính cho hai người** | **38.251.574đ** |
-| **Tạm tính mỗi người** | **19.125.787đ** |
-| **Còn lại** | **1.748.426đ** |
+| **Tạm tính cho hai người** | **38.406.494đ** |
+| **Tạm tính mỗi người** | **19.203.247đ** |
+| **Còn lại** | **1.593.506đ** |
 
 
 ### Quà lưu niệm cho 2 người

@@ -614,6 +614,107 @@ function budgetCards(table) {
   return cards;
 }
 
+function budgetDayDialog(day) {
+  const dialog = element('dialog', null, 'food-menu-dialog budget-detail-dialog');
+  const title = element('h3', day.title);
+  title.id = 'budget-day-title-' + Math.random().toString(36).slice(2, 8);
+  dialog.setAttribute('aria-labelledby', title.id);
+  const close = element('button', 'Đóng');
+  close.type = 'button';
+  close.addEventListener('click', () => dialog.close());
+  const heading = element('div', null, 'food-menu-header');
+  heading.append(title, close);
+  dialog.addEventListener('click', ({ target }) => {
+    if (target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => dialog.remove(), { once: true });
+
+  const list = element('div', null, 'food-menu-list budget-detail-list');
+  for (const item of day.items) {
+    const card = element('div', null, 'budget-card');
+    card.append(
+      element('p', item.title, 'budget-card-title'),
+      element('p', item.amount, 'budget-card-amount'),
+    );
+    if (item.specs.length) {
+      const specs = element('dl', null, 'budget-card-specs');
+      for (const [label, value] of item.specs) {
+        const spec = element('div');
+        spec.append(element('dt', label), element('dd', value));
+        specs.append(spec);
+      }
+      card.append(specs);
+    }
+    list.append(card);
+  }
+
+  const footer = element('div', null, 'food-menu-footer budget-detail-footer');
+  footer.append(element('span', `Tổng cộng (${day.items.length} khoản)`), element('strong', day.total));
+  dialog.append(heading, list, footer);
+  return dialog;
+}
+
+function budgetDayList(table) {
+  const labels = Array.from(table.tHead.rows[0].cells, (cell) => cell.textContent);
+  const lastColumn = labels.length - 1;
+  const days = [];
+  let current = null;
+  let grandTotal = null;
+
+  for (const row of table.tBodies[0].rows) {
+    const values = Array.from(row.cells);
+    const dayLabel = values[0].textContent.trim();
+    const title = values[1].textContent.trim();
+    const amount = values[lastColumn].textContent.trim();
+
+    if (dayLabel) {
+      current = { title: dayLabel, total: '', items: [] };
+      days.push(current);
+    }
+    if (title === 'Tổng chi tiêu theo ngày') {
+      grandTotal = { title, amount };
+      continue;
+    }
+    if (title.startsWith('Tổng ')) {
+      if (current) current.total = amount;
+      continue;
+    }
+    if (!current) continue;
+    const specs = [];
+    for (let column = 2; column < lastColumn; column++) {
+      const value = values[column].textContent.trim();
+      if (!value || value === '—') continue;
+      specs.push([labels[column], value]);
+    }
+    current.items.push({ title, amount, specs });
+  }
+
+  const list = element('div', null, 'budget-day-list');
+  for (const day of days) {
+    const button = element('button', null, 'budget-day-row');
+    button.type = 'button';
+    button.setAttribute('aria-haspopup', 'dialog');
+    const info = element('span', null, 'budget-day-info');
+    info.append(
+      element('span', day.title, 'budget-day-title'),
+      element('small', `${day.items.length} khoản · Nhấn xem chi tiết`),
+    );
+    button.append(info, element('strong', day.total, 'budget-day-amount'));
+    button.addEventListener('click', () => {
+      const dialog = budgetDayDialog(day);
+      workspace.append(dialog);
+      dialog.showModal();
+    });
+    list.append(button);
+  }
+  if (grandTotal) {
+    const totalRow = element('div', null, 'budget-day-total');
+    totalRow.append(element('span', grandTotal.title), element('strong', grandTotal.amount));
+    list.append(totalRow);
+  }
+  return list;
+}
+
 function budget(plan) {
   const estimate = personEstimate(plan.budget) ?? budgetCap;
   const remaining = budgetCap - estimate;
@@ -636,7 +737,13 @@ function budget(plan) {
   const breakdown = markdown(plan.budget);
   breakdown.classList.add('budget-breakdown');
   breakdown.querySelectorAll('.table-wrap').forEach((wrapper) => {
-    wrapper.after(budgetCards(wrapper.querySelector('table')));
+    const table = wrapper.querySelector('table');
+    const labels = Array.from(table.tHead.rows[0].cells, (cell) => cell.textContent);
+    if (labels[0] === 'Ngày' && labels.includes('Khoản chi')) {
+      wrapper.replaceWith(budgetDayList(table));
+    } else {
+      wrapper.after(budgetCards(table));
+    }
   });
   workspace.append(summary, breakdown);
 }
