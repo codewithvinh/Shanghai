@@ -7,7 +7,8 @@ var PINS = window.PINS = {
     name: "五星湾酒店(杭州西湖湖滨涌金广场店)",
     zh: "浙江杭州上城区延安路135号涌金广场5楼",
     tel: "+86-17366636580",
-    img: "img/sight-westlake.jpg"
+    img: "img/sight-westlake.jpg",
+    lat: "30.246850", lng: "120.163650"
   },
   wuzhen_visitor: {
     group: "hotel",
@@ -33,7 +34,8 @@ var PINS = window.PINS = {
   hz_chengzhan_bus: {
     group: "transit", k: "10/01 lên xe khách", vi: "Bến 城站 (gần KS)",
     name: "杭州城站汽车客运站", zh: "杭州市上城区环城东路12号杭州城站汽车客运站",
-    img: "img/sight-qinghefang.jpg", tel: "0571-87068785"
+    img: "img/sight-qinghefang.jpg", tel: "0571-87068785",
+    lat: "30.244250", lng: "120.181850"
   },
   hz_east_bus: {
     group: "transit", k: "10/01 bến dự phòng", vi: "Bến xe khách ga Đông",
@@ -79,7 +81,7 @@ var PINS = window.PINS = {
     img: "img/sight-bund.jpg", lat: "31.233516", lng: "121.492127",
     amap: "https://www.amap.com/?p=B00155FXB3,31.233516,121.492127,%E5%A4%96%E6%BB%A9,%E4%B8%AD%E5%B1%B1%E4%B8%9C%E4%B8%80%E8%B7%AF"
   },
-  lujiazui: { group: "sight", k: "11/01 tối", vi: "Lục Gia Chủy — cầu đi bộ / Minh Châu", name: "陆家嘴", zh: "上海市浦东新区陆家嘴环路步行桥", img: "img/sight-lujiazui.jpg" },
+  lujiazui: { group: "sight", k: "11/01 tối", vi: "Lục Gia Chủy — cầu đi bộ / Minh Châu", name: "陆家嘴", zh: "上海市浦东新区陆家嘴环路步行桥", img: "img/sight-lujiazui.jpg", lat: "31.239700", lng: "121.499800" },
   disney: {
     group: "sight", k: "12/01 cả ngày", vi: "Shanghai Disneyland",
     name: "上海迪士尼乐园", zh: "上海市浦东新区申迪西路753号上海迪士尼乐园",
@@ -88,9 +90,36 @@ var PINS = window.PINS = {
   },
   wukang: { group: "sight", k: "13/01 sáng", vi: "Tòa Vũ Khang", name: "武康大楼", zh: "上海市徐汇区武康路武康大楼", img: "img/sight-wukang.jpg", lat: "31.204430", lng: "121.438278" },
   xintiandi: { group: "sight", k: "13/01 chiều", vi: "Tân Thiên Địa", name: "新天地", zh: "上海市黄浦区太仓路181弄新天地", img: "img/sight-xintiandi.jpg", lat: "31.220351", lng: "121.474491" },
-  tianzifang: { group: "sight", k: "13/01 chiều", vi: "Điền Tử Phường", name: "田子坊", zh: "上海市黄浦区泰康路210弄田子坊", img: "img/sight-xintiandi.jpg" },
-  nanjing_walk: { group: "sight", k: "11/01 · dạo phố", vi: "Phố đi bộ Nam Kinh Lộ", name: "南京路步行街", zh: "上海市黄浦区南京东路步行街" },
-  qixin: { group: "food", k: "Trưa 09/01", vi: "Qixin Lao Nong Tang", name: "齐心老弄堂面馆", zh: "杭州市上城区湖滨 齐心老弄堂面馆" },
+  tianzifang: { group: "sight", k: "13/01 chiều", vi: "Điền Tử Phường", name: "田子坊", zh: "上海市黄浦区泰康路210弄田子坊", img: "img/sight-xintiandi.jpg", lat: "31.207800", lng: "121.469200" },
+  nanjing_walk: { group: "sight", k: "11/01 · dạo phố", vi: "Phố đi bộ Nam Kinh Lộ", name: "南京路步行街", zh: "上海市黄浦区南京东路步行街", lat: "31.235600", lng: "121.479500" },
+  qixin: {
+    group: "food", kind: "eat", area: "hz_hubin", k: "Trưa 09/01", vi: "Qixin Lao Nong Tang · 齐心老弄堂面馆",
+    name: "齐心老弄堂面馆", zh: "杭州市上城区湖滨 齐心老弄堂面馆",
+    lat: "30.254650", lng: "120.163950"
+  },
+  xinfeng: {
+    group: "food", kind: "eat", area: "hz_hubin", k: "Sáng 09–10/01", vi: "Tân Phong · 新丰小吃",
+    name: "新丰小吃", zh: "杭州市上城区延安路新丰小吃",
+    img: "img/food-waipojia.jpg", lat: "30.248500", lng: "120.164200",
+    dishes: ["小笼包 ~10", "生煎 ~10"]
+  },
+  xinbailu: {
+    group: "food", kind: "eat", area: "hz_hubin", k: "Tối 08/01", vi: "Tân Bạch Lộc · 新白鹿餐厅 IN77",
+    name: "新白鹿餐厅(湖滨银泰in77店)", zh: "杭州市上城区延安路258号湖滨银泰in77新白鹿餐厅",
+    img: "img/food-greentea.jpg", lat: "30.253500", lng: "120.164800",
+    dishes: ["糖醋排骨", "蛋黄鸡翅", "干锅花菜", "蟹黄豆腐"]
+  },
+  qingzhi: {
+    group: "sight", k: "08/01 chiều · kem tay", vi: "Tiệm kem tay Qingzhi · 青稚护手霜",
+    name: "青稚护手霜(河坊街店)", zh: "杭州市上城区河坊街青稚护手霜",
+    img: "img/sight-qinghefang.jpg", lat: "30.239750", lng: "120.169450"
+  },
+  zhiweiguan: {
+    group: "food", kind: "eat", area: "hz_hubin", k: "09/01 chiều · bánh trà", vi: "Bánh trà Zhiweiguan · 知味观总店",
+    name: "知味观(总店)", zh: "杭州市上城区仁和路83号知味观",
+    img: "img/sight-qinghefang.jpg", lat: "30.254950", lng: "120.162100",
+    dishes: ["龙井茶酥", "桂花糕", "定胜糕"]
+  },
   yuyuan_gate1: {
     group: "sight", k: "13/01 · mua quà", vi: "Cổng 1 phố chợ Dự Viên",
     name: "豫园商城(1号门)", zh: "上海市黄浦区方浜中路265号豫园商城1号门",
@@ -123,21 +152,21 @@ var PINS = window.PINS = {
     dishes: ["绿茶烤鸡 45", "东坡肉 40", "石锅豆腐 30", "面包诱惑 25"]
   },
   butterful: {
-    group: "food", kind: "eat", area: "hz_hubin", k: "Vặt Hồ Tân", vi: "黄油与面包 / Butterful IN77",
-    name: "黄油与面包", zh: "杭州市上城区延安路239号湖滨银泰IN77黄油与面包",
-    img: "img/food-greentea.jpg",
+    group: "food", kind: "eat", area: "hz_hubin", k: "08/01 chiều · bánh ngọt", vi: "Butterful & Creamorous · 黄油与面包 IN77",
+    name: "黄油与面包(湖滨银泰in77店)", zh: "杭州市上城区延安路239号湖滨银泰IN77黄油与面包",
+    img: "img/food-greentea.jpg", lat: "30.254200", lng: "120.163800",
     dishes: ["Croissant ~26"]
   },
   chagee_hubin: {
     group: "food", kind: "drink", area: "hz_hubin", k: "Trà sữa 08–09/01", vi: "CHAGEE Hồ Tân",
     name: "霸王茶姬CHAGEE", zh: "杭州市上城区湖滨银泰in77霸王茶姬",
-    img: "img/sight-qinghefang.jpg",
+    img: "img/sight-qinghefang.jpg", lat: "30.253800", lng: "120.164500",
     dishes: ["伯牙绝弦 ~20"]
   },
   manner_dingan: {
     group: "food", kind: "drink", area: "hz_hubin", k: "Cà phê sáng", vi: "Manner Coffee gần Định An",
     name: "Manner Coffee", zh: "杭州市上城区定安路Manner咖啡",
-    img: "img/sight-westlake.jpg",
+    img: "img/sight-westlake.jpg", lat: "30.246200", lng: "120.166500",
     dishes: ["SOE Latte ~18"]
   },
   sanbao: {
@@ -150,17 +179,17 @@ var PINS = window.PINS = {
   dachafan: {
     group: "food", kind: "eat", area: "wz_xizha", k: "Tối 10/01", vi: "Dai Cha Fun — vịt quay",
     name: "大茶饭", zh: "浙江省桐乡市乌镇西栅大街612号大茶饭",
-    img: "img/food-greentea.jpg",
+    img: "img/food-greentea.jpg", lat: "30.751600", lng: "120.481800",
     amap: "https://surl.amap.com/7vU4xfA1q8E7"
   },
   shusheng: {
     group: "food", kind: "eat", area: "wz_xizha", k: "Tối 10/01", vi: "Thư Sinh — mì cừu",
-    name: "书生灯面", zh: "乌镇西栅大街216号书生灯面", img: "img/food-sanbao.jpg"
+    name: "书生灯面", zh: "乌镇西栅大街216号书生灯面", img: "img/food-sanbao.jpg", lat: "30.750500", lng: "120.484800"
   },
   qiaoliqiao_tea: {
     group: "food", kind: "drink", area: "wz_xizha", k: "Trà Ô Trấn", vi: "Kiều Lý Kiều trà lâu tầng 2",
     name: "桥里桥茶楼", zh: "乌镇西栅桥里桥茶楼二楼",
-    img: "img/sight-wuzhen.jpg",
+    img: "img/sight-wuzhen.jpg", lat: "30.751200", lng: "120.483200",
     dishes: ["龙井 + 定胜糕 ~30/2"]
   },
   yuxingji: {
@@ -178,15 +207,52 @@ var PINS = window.PINS = {
   },
   luckin_bund: {
     group: "food", kind: "drink", area: "sh_bund", k: "Sáng 12/01", vi: "Luckin gần khách sạn",
-    name: "瑞幸咖啡Luckin", zh: "上海市黄浦区南京东路瑞幸咖啡",
-    img: "img/sight-bund.jpg",
+    name: "瑞幸咖啡Luckin", zh: "上海市黄浦区豫园/南京东路瑞幸咖啡",
+    img: "img/sight-bund.jpg", lat: "31.228600", lng: "121.490200",
     dishes: ["Iced Latte"]
+  },
+  xiesanbao_sh: {
+    group: "food", kind: "eat", area: "sh_bund", k: "Tối 11/01", vi: "Xiesanbao / 蟹叁寳 Thượng Hải",
+    name: "蟹叁寳·蟹黄捞饭(南京东路店)", zh: "上海市黄浦区南京东路蟹叁寳",
+    img: "img/food-sanbao.jpg", lat: "31.237800", lng: "121.485200",
+    dishes: ["蟹黄捞饭", "蟹黄面"]
+  },
+  dahuchun: {
+    group: "food", kind: "eat", area: "sh_yuyuan", k: "Sáng 12/01", vi: "Đại Hồ Xuân / 大壶春 (Dự Viên)",
+    name: "大壶春(豫园店)", zh: "上海市黄浦区豫园大壶春",
+    img: "img/food-shengjian.jpg", lat: "31.227500", lng: "121.492600",
+    dishes: ["鲜肉生煎", "蟹粉生煎", "咖喱牛肉粉丝汤"]
+  },
+  dexing: {
+    group: "food", kind: "eat", area: "sh_bund", k: "Sáng 13/01", vi: "Đức Hưng / 德兴面馆",
+    name: "德兴馆(广东路店)", zh: "上海市黄浦区广东路471号德兴馆",
+    img: "img/food-shengjian.jpg", lat: "31.233900", lng: "121.483600",
+    dishes: ["葱油拌面", "焖肉面", "大排面"]
+  },
+  cafe_13demarzo: {
+    group: "food", kind: "drink", area: "sh_wukang", k: "Sáng 13/01", vi: "Cà phê 13DE MARZO (An Phúc)",
+    name: "13DE MARZO CAFE", zh: "上海市徐汇区安福路322号13DE MARZO",
+    img: "img/sight-wukang.jpg", lat: "31.213400", lng: "121.440800",
+    dishes: ["Cà phê gấu ~40"]
+  },
+  nanxiang: {
+    group: "food", kind: "eat", area: "sh_yuyuan", k: "Chiều 13/01", vi: "Tiểu long bao Nam Tường / 南翔馒头店",
+    name: "南翔馒头店(豫园店)", zh: "上海市黄浦区豫园路87号南翔馒头店",
+    img: "img/sight-yuyuan.jpg", lat: "31.227300", lng: "121.492000",
+    dishes: ["鲜肉小笼 ~45"]
   },
   chagee_nanjing: {
     group: "food", kind: "drink", area: "sh_bund", k: "Vặt 11/01", vi: "CHAGEE Nam Kinh Đông",
     name: "霸王茶姬CHAGEE", zh: "上海市黄浦区南京东路霸王茶姬",
-    img: "img/sight-bund.jpg",
+    img: "img/sight-bund.jpg", lat: "31.236400", lng: "121.482000",
     dishes: ["White Peach Oolong ~20"]
+  },
+  zhuguangyu: {
+    group: "food", kind: "eat", area: "sh_bund", k: "Tối 12/01 · lẩu khuya", vi: "Zhuguangyu Hot Pot Hall · 朱光玉火锅馆 (人民广场店)",
+    name: "朱光玉火锅馆(人民广场店)", zh: "上海市黄浦区福州路555-1号朱光玉火锅馆",
+    img: "img/food-fuxiaoguan.jpg", lat: "31.232950", lng: "121.481200",
+    tel: "+86-21-53099980", amap: "https://www.amap.com/place/B0IR7Z996W",
+    dishes: ["Lẩu Trùng Khánh · mở đến 02:00", "~120 tệ/người"]
   },
   fuxiaoguan: {
     group: "food", kind: "eat", area: "sh_huanghe", k: "Đêm 12/01", vi: "Phú Tiểu Quán",
@@ -196,18 +262,18 @@ var PINS = window.PINS = {
   },
   hanxiang: {
     group: "food", kind: "eat", area: "sh_wukang", k: "Trưa 13/01", vi: "Hãn Tường — mì lươn",
-    name: "瀚祥本帮面馆", zh: "上海市徐汇区淮海中路1861号瀚祥本帮面馆", img: "img/food-sanbao.jpg"
+    name: "瀚祥本帮面馆", zh: "上海市徐汇区淮海中路1861号瀚祥本帮面馆", img: "img/food-sanbao.jpg", lat: "31.204600", lng: "121.437500"
   },
   linlee_yuyuan: {
     group: "food", kind: "drink", area: "sh_yuyuan", k: "Chiều 13/01", vi: "LINLEE / trà sữa Dự Viên",
     name: "LINLEE", zh: "上海市黄浦区豫园商城LINLEE",
-    img: "img/sight-yuyuan.jpg",
+    img: "img/sight-yuyuan.jpg", lat: "31.227100", lng: "121.492200",
     dishes: ["Lemon tea"]
   },
   chagee_pvg: {
     group: "food", kind: "drink", area: "sh_pvg", k: "Tối 13/01", vi: "CHAGEE sân bay Phố Đông T2",
     name: "霸王茶姬CHAGEE T2", zh: "上海浦东国际机场T2航站楼霸王茶姬",
-    img: "img/transit-pvg.jpg",
+    img: "img/transit-pvg.jpg", lat: "31.144500", lng: "121.808500",
     dishes: ["伯牙绝弦 — ly cuối"]
   }
 };
