@@ -157,6 +157,18 @@ var PINS = window.PINS = {
     amap: "https://www.amap.com/?p=B0J09RYXWE,30.253246,120.165468,%E7%BB%BF%E8%8C%B6%E9%A4%90%E5%8E%85(%E6%9D%AD%E5%B7%9E%E6%B9%96%E6%BB%A8in77%E5%BA%97),%E5%BB%B6%E5%AE%89%E8%B7%AF258%E5%8F%B7%E6%B9%96%E6%BB%A8%E9%93%B6%E6%B3%B0in77C%E5%8C%BA%E4%B8%89%E6%A5%BC",
     dishes: ["绿茶烤鸡 45", "东坡肉 40", "石锅豆腐 30", "面包诱惑 25"]
   },
+  ahma_in77: {
+    group: "food", kind: "drink", area: "hz_hubin", k: "Chiều 08/01 · trà sữa tay", vi: "Ah Ma Handmade · 阿嬷手作 (湖滨 in77 C区)",
+    name: "阿嬷手作(湖滨银泰in77店)", zh: "杭州市上城区延安路258号湖滨银泰in77C区F1",
+    img: "img/food-greentea.jpg", lat: "30.253300", lng: "120.165500",
+    dishes: ["打·米麻薯 ~28", "抹茶浓奶 ~28"]
+  },
+  heytea_in77: {
+    group: "food", kind: "drink", area: "hz_hubin", k: "Chiều 09/01 · trà sữa", vi: "HEYTEA · 喜茶 (湖滨 in77 B区)",
+    name: "喜茶(湖滨银泰in77B区店)", zh: "杭州市上城区延安路245号湖滨银泰in77B区负一层138室",
+    img: "img/sight-qinghefang.jpg", lat: "30.252700", lng: "120.167200", tel: "+86-571-89779485",
+    dishes: ["Brown sugar / 芝士奶盖 ~22"]
+  },
   butterful: {
     group: "food", kind: "eat", area: "hz_hubin", k: "08/01 chiều · bánh ngọt", vi: "Butterful & Creamorous · 黄油与面包 IN77",
     name: "黄油与面包(湖滨银泰in77店)", zh: "杭州市上城区延安路239号湖滨银泰IN77黄油与面包",
@@ -247,9 +259,21 @@ var PINS = window.PINS = {
     img: "img/sight-yuyuan.jpg", lat: "31.227300", lng: "121.492000",
     dishes: ["鲜肉小笼 ~45"]
   },
+  ahma_yuyuan: {
+    group: "food", kind: "drink", area: "sh_yuyuan", k: "Chiều 13/01 · trà sữa tay", vi: "Ah Ma Handmade · 阿嬷手作 (豫园店)",
+    name: "阿嬷手作(豫园店)", zh: "上海市黄浦区方浜中路249号豫园百货1层阿嬷手作（靠近7号门）",
+    img: "img/sight-yuyuan.jpg", lat: "31.227200", lng: "121.492500",
+    dishes: ["打·米麻薯 ~28", "抹茶浓奶 ~28"]
+  },
+  molly_daimaru: {
+    group: "food", kind: "drink", area: "sh_bund", k: "Chiều 11/01 · trà sữa hoa", vi: "Molly Tea · 茉莉奶白 (大丸 B2)",
+    name: "茉莉奶白(新世界大丸百货B2店)", zh: "上海市黄浦区南京东路228号新世界大丸百货B2层B2F-02",
+    img: "img/sight-bund.jpg", lat: "31.234900", lng: "121.477500",
+    dishes: ["白兰 / 栀子 / 茉莉鲜奶 ~24"]
+  },
   chagee_nanjing: {
-    group: "food", kind: "drink", area: "sh_bund", k: "Vặt 11/01", vi: "CHAGEE Nam Kinh Đông",
-    name: "霸王茶姬CHAGEE", zh: "上海市黄浦区南京东路霸王茶姬",
+    group: "food", kind: "drink", area: "sh_bund", k: "Chiều 11/01 · trà sữa", vi: "CHAGEE · 霸王茶姬 (第一百货, Nam Kinh Đông)",
+    name: "CHAGEE霸王茶姬(上海第一百货商业中心店)", zh: "上海市黄浦区南京东路800号第一百货C馆1层（星巴克旁）",
     img: "img/sight-bund.jpg", lat: "31.236400", lng: "121.482000",
     dishes: ["White Peach Oolong ~20"]
   },
@@ -303,6 +327,7 @@ var FOOD = window.FOOD = [
       ["Trưa", "外婆家", "红烧肉 / 龙井虾仁 / 茶香鸡", "Gọi 1 phần và cơm, đủ 2 người"],
       ["Vặt", "清河坊", "定胜糕 / 桂花糕 / 糖葫芦", "Ăn thử, đừng thay cơm"],
       ["Vặt", "黄油与面包 IN77", "Bánh bơ", "Hot, chỉ ăn vặt"],
+      ["Chiều", "阿嬷手作 in77 C区", "打·米麻薯 / 抹茶浓奶", "Trà sữa tay, chia đôi"],
       ["Tối", "绿茶 IN77", "绿茶烤鸡 / 东坡肉 / 面包诱惑", "Ngày mất ngủ — skip Vũ Lâm"]
     ]
   },
@@ -310,6 +335,8 @@ var FOOD = window.FOOD = [
     city: "Hàng Châu 09/01", items: [
       ["Sáng", "新丰小吃 / khách sạn", "小笼包 / 生煎", "Ngủ bù rồi ăn"],
       ["Trưa", "齐心老弄堂面馆", "Mì trộn / 生炒牛里脊拌川", "Hồ Tân, Didi ~15 phút"],
+      ["Trà", "喜茶 in77 B区", "Brown sugar / 芝士奶盖", "Chia đôi 1 ly"],
+      ["Trà", "霸王茶姬 in77 C3", "伯牙绝弦", "Mỗi người 1 ly"],
       ["Tối", "蟹叁寳 Vũ Lâm", "蟹黄捞饭 / 面 88 tệ", "1 tô và xlb cho 2 người"]
     ]
   },
@@ -324,12 +351,15 @@ var FOOD = window.FOOD = [
   },
   {
     city: "Thượng Hải 11–13/01", items: [
+      ["Chiều 11", "Molly Tea · 茉莉奶白 (大丸 B2)", "白兰 / 栀子 / 茉莉鲜奶", "Hoa nhài, chia đôi 1 ly"],
+      ["Chiều 11", "CHAGEE · 第一百货 Nam Kinh", "White Peach Oolong", "Mỗi người 1 ly"],
       ["Tối 11", "裕兴记", "蟹粉饭 (ưu tiên) / 蟹黄面", "Đừng 2 tô mì full giá"],
       ["Sáng 12", "LUCKIN", "Iced Latte", "Trước Disney"],
       ["12", "Trong Disney", "Cơm park và kem Zootopia", "Đắt, mang snack"],
       ["Sáng 13", "小杨生煎", "生煎包", "Nên thử"],
       ["Trưa 13", "瀚祥", "Mì lươn", "Cạnh Vũ Khang"],
       ["Chiều 13", "Dự Viên", "南翔小笼 / thịt xiên / LINLEE", "Ghim cổng 5"],
+      ["Chiều 13", "阿嬷手作 Dự Viên (豫园百货 7号门)", "打·米麻薯 / 抹茶浓奶", "Ghé sau khi mua quà"],
       ["Tối 13", "CHAGEE sân bay Phố Đông, nhà ga 2", "伯牙绝弦", "Ly cuối"]
     ]
   }
