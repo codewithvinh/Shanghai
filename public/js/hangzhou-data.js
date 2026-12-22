@@ -55,6 +55,12 @@ var PINS = window.PINS = {
     img: "img/sight-westlake.jpg", lat: "30.240389", lng: "120.156326",
     amap: "https://www.amap.com/?p=B023B0247C,30.240389,120.156326,%E6%9D%AD%E5%B7%9E%E8%A5%BF%E6%B9%96%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA-%E6%9F%B3%E6%B5%AA%E9%97%BB%E8%8E%BA,%E5%8D%97%E5%B1%B1%E8%B7%AF87%E5%8F%B7"
   },
+  leifeng: {
+    group: "sight", k: "08/01 sáng · Tháp Lôi Phong", vi: "Tháp Lôi Phong · 雷峰塔",
+    name: "雷峰塔", zh: "杭州市西湖区南山路15号雷峰塔",
+    img: "img/sight-westlake.jpg", lat: "30.231400", lng: "120.149000",
+    dishes: ["Vé tham khảo ~40 tệ/người, kiểm tra giá khi đến"]
+  },
   duanqiao: { group: "sight", k: "08/01 sáng", vi: "Đoạn Kiều", name: "断桥", zh: "杭州市西湖区北山路断桥残雪", img: "img/sight-westlake.jpg", lat: "30.258151", lng: "120.151347" },
   botanical_garden: {
     group: "sight", k: "09/01 chiều", vi: "Vườn thực vật Hàng Châu · Cổng Bắc",
