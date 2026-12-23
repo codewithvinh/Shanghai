@@ -499,8 +499,6 @@ function schedule(plan) {
     }
     itinerary.append(stage);
   }
-  const sights = element('details', null, 'sights-panel');
-  sights.append(element('summary', 'Những điểm đáng ghé'), sightsList(plan.sights));
   const overviewMap = element('details', null, 'disclosure overview-map');
   const overviewBody = element('div', null, 'overview-map-body');
   overviewMap.append(element('summary', 'Bản đồ tổng quan toàn chuyến'), overviewBody);
@@ -513,11 +511,7 @@ function schedule(plan) {
       mapDisposers.push(dispose);
     }
   });
-  workspace.append(itinerary,
-    overviewMap,
-    disclosure('Di chuyển cho 2 người', plan.transport),
-    disclosure('4 trải nghiệm không nên bỏ lỡ', plan.highlights),
-    sights);
+  workspace.append(itinerary, overviewMap);
 }
 
 function searchable(value) {
