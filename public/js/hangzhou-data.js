@@ -6,6 +6,12 @@ var PINS = window.PINS = {
     vi: "Five-Star Bay Hotel (Hangzhou West Lake Hubin Yongjin Plaza)",
     name: "Wuxingwan Hotel (West Lake Hangzhou Hubin Yongjin Plaza Branch)",
     amapPoiId: "B0J09AOKZX",
+    didi: {
+      hotel: "五星湾酒店(杭州西湖湖滨涌金广场店)",
+      building: "杭州涌金广场",
+      address: "杭州市上城区延安路135号涌金广场",
+      instruction: "麻烦送我到涌金广场一楼入口，我住在五楼的五星湾酒店。"
+    },
     zh: "浙江杭州上城区延安路135号涌金广场5楼",
     tel: "+86-17366636580",
     img: "img/sight-westlake.jpg",
