@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { exportData } from '../public/trip/excel-export.js';
+import { exportData, wrappedLines } from '../public/trip/excel-export.js';
 
 const data = JSON.parse(await readFile(new URL('../public/trip/data.json', import.meta.url), 'utf8'));
 
@@ -53,4 +53,27 @@ test('exports each explicit address only in the location column', () => {
     }
   }
   assert.ok(checked > 0);
+});
+
+test('hotel notes do not repeat check-in/out and booked dates remain numeric', () => {
+  for (const hotel of exportData(data).hotels) {
+    assert.ok(Number.isFinite(hotel[3]) && Number.isFinite(hotel[4]));
+    assert.ok(hotel[4] > hotel[3]);
+    assert.doesNotMatch(hotel[7], /nhận sau \d{2}:\d{2}, trả trước \d{2}:\d{2}/i);
+  }
+});
+
+test('sight time and note retain route details without duplicating the place name', () => {
+  const sights = exportData(data).sights;
+  assert.ok(sights.some(x => x.time === '10:45' && x.ticket === 40));
+  assert.ok(sights.some(x => x.note.includes('Didi khoảng 15 phút')));
+  assert.ok(sights.every(x => !x.name.includes('雷峰塔 / 雷峰塔')));
+});
+
+test('row-height estimation handles long words, CJK characters and explicit line breaks', () => {
+  assert.equal(wrappedLines('hello', 10), 1);
+  assert.equal(wrappedLines('12345678901234567890', 10), 2);
+  assert.equal(wrappedLines('上海市黄浦区', 5), 3);
+  assert.equal(wrappedLines('A\nB', 5), 2);
+  assert.ok(wrappedLines('Ghi chú dài để kiểm tra nội dung xuống dòng', 12) >= 3);
 });
