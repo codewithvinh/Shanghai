@@ -12,19 +12,8 @@ export function amapLinks(pin, userAgent = '', touchPoints = 0) {
   // verified GCJ-02 coordinate. Keep a keyword only when no coordinates exist.
   const name = pin.name || pin.vi || '';
   const ios = /iPhone|iPad|iPod/i.test(userAgent) || (/Macintosh/i.test(userAgent) && touchPoints > 1);
-  // When an exact AMap POI ID is known, open its canonical detail page.
-  // callnative=1 asks AMap URI API to hand the detail page to the installed app.
-  if (pin.amapPoiId) {
-    const detail = new URL('https://uri.amap.com/poidetail');
-    detail.search = new URLSearchParams({
-      poiid: pin.amapPoiId,
-      src: 'giang-nam',
-      callnative: '1',
-    });
-    const apple = new URL('https://maps.apple.com/search');
-    apple.search = new URLSearchParams({ query: [name, pin.zh].filter(Boolean).join(' ') });
-    return { app: detail.href, apple: apple.href };
-  }
+  // Always invoke the native AMap app scheme on iOS. Do not route through
+  // uri.amap.com/poidetail: that is an HTTPS page and opens Safari first.
   const url = new URL(located ? 'https://uri.amap.com/marker' : 'https://uri.amap.com/search');
   const params = located
     ? { position: String(pin.lng) + ',' + String(pin.lat), coordinate: 'gaode' }
