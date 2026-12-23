@@ -19,7 +19,7 @@ Giờ bay và lưu trú lấy từ phiếu xác nhận. Giá Disneyland và gi�
 
 **Lộ trình:** Hà Nội → sân bay Phố Đông (Thượng Hải) → Hàng Châu → Ô Trấn → Thượng Hải → Hà Nội
 **Đêm đầu tiên:** Mình không thuê khách sạn gần sân bay cho đỡ tốn. Hai bạn đi xe buýt đêm 守航夜宵线 đến Hồng Kiều, rồi bắt tàu đi Hàng Châu.
-**Nơi ở đã đặt:** Five-Star Bay Hotel (08–10/01) · Wuzhen Guest House (10–11/01) · Sushi Light Luxury Hotel (11–13/01).
+**Nơi ở đã đặt:** Wuxingwan Hotel (West Lake Hangzhou Hubin Yongjin Plaza Branch) (08–10/01) · Wuzhen Guest House (10–11/01) · Sushi Light Luxury Hotel (11–13/01).
 
 > Sổ tay xem trên điện thoại: [Giang Nam PWA](https://codewithvinh.github.io/Shanghai/trip/)
 
@@ -73,7 +73,7 @@ Giờ bay và lưu trú lấy từ phiếu xác nhận. Giá Disneyland và gi�
 | Thời gian | Hoạt động |
 | --- | --- |
 | **07:15–08:30** | **Tàu G từ Hồng Kiều đến Hàng Châu Đông.** Hạng 2 khoảng 73 tệ. Chọn chuyến trong khung 07:15–08:00 trên 12306/Trip gần ngày đi; tránh mọi chuyến trước 07:15. `杭州东站` Lưu ý: Mang hộ chiếu bản gốc để qua cổng kiểm vé và đến ga sớm 45–60 phút. |
-| **08:30** | **Đi Didi về khách sạn gửi vali**, khoảng 20–30 tệ/xe. Tài xế sẽ hỏi 4 số cuối điện thoại gắn với Alipay. 14:00 mới nhận phòng. Five-Star Bay Hotel (Hangzhou West Lake Hubin Yongjin Plaza) · `浙江杭州上城区延安路135号涌金广场5楼` · `+86-17366636580` |
+| **08:30** | **Đi Didi về khách sạn gửi vali**, khoảng 20–30 tệ/xe. Tài xế sẽ hỏi 4 số cuối điện thoại gắn với Alipay. 14:00 mới nhận phòng. Wuxingwan Hotel (West Lake Hangzhou Hubin Yongjin Plaza Branch) · `浙江杭州上城区延安路135号涌金广场5楼` · `+86-17366636580` |
 | **10:00–11:30** | **Bờ đông Hồ Tây: Liễu Lãng Văn Oanh.** Dạo qua Liễu Lãng Văn Oanh và cầu Tân Hoành Hà, đều miễn phí. Trời lạnh 1–8°C nên nhớ mặc ấm. `杭州市西湖区南山路87号柳浪闻莺` |
 | **11:30–12:30** | **Tháp Lôi Phong (雷峰塔).** Đi bộ khoảng 15 phút dọc theo Nam Sơn Lộ từ Liễu Lãng Văn Oanh, lên tháp ngắm hồ và đường Nam Sơn. Vé tham khảo ~40 tệ/người, kiểm tra giá trước khi đi. `杭州市西湖区南山路15号雷峰塔` Lưu ý: Nhớ mang theo hộ chiếu bản gốc khi mua vé và lên tháp. |
 | **12:30–13:00** | **Đi Didi sang Đoạn Kiều** khoảng 15 phút, đoạn đi vào nhà hàng 外婆家. Đoạn Kiều nằm gần quán 外婆家, không cần cố đi hết một vòng hồ. `杭州市西湖区北山路断桥残雪` |
@@ -179,7 +179,7 @@ Nếu trời mưa, hoặc hai bạn muốn dành buổi chiều ở trong nhà, 
 
 | Đêm | Chỗ ở | Địa chỉ để sao chép | Ghi chú |
 | --- | --- | --- | --- |
-| 08–10/01 · 2 đêm | Five-Star Bay Hotel (Hangzhou West Lake Hubin Yongjin Plaza) | `浙江杭州上城区延安路135号涌金广场5楼` | 1.370.736₫ đã trả · nhận sau 14:00, trả trước 12:00 · Smart Room (2 giường đơn), chưa gồm bữa sáng · +86-17366636580 |
+| 08–10/01 · 2 đêm | Wuxingwan Hotel (West Lake Hangzhou Hubin Yongjin Plaza Branch) | `浙江杭州上城区延安路135号涌金广场5楼` | 1.370.736₫ đã trả · nhận sau 14:00, trả trước 12:00 · Smart Room (2 giường đơn), chưa gồm bữa sáng · +86-17366636580 |
 | 10–11/01 · 1 đêm | Wuzhen Guest House | `浙江省桐乡市乌镇西栅游客服务中心` | 1.800.485₫ đã trả · nhận sau 15:00, trả trước 12:00 · gồm bữa sáng và vé Tây Sách cho hai người |
 | 11–13/01 · 2 đêm · đã chốt | [Sushi Light Luxury Hotel (Shanghai Bund City God Temple)](https://www.trip.com/hotels/shanghai-hotel-detail-22273655/sushi-light-luxury-hotel-shanghai-bund-chenghuang-temple-branch/) | `上海市黄浦区丽水路1号，近人民路` | 2.716.552₫ đã trả · nhận sau 14:00, trả trước 12:00 · +86-21-68800999 |
 
@@ -359,7 +359,7 @@ Các khoản theo ngày tính cho hai người. Cột **Tính vào tổng** lấ
 |  | **Tổng 07/01** |  | 15.846.966đ | 15.583.602đ |  | **15.846.966đ** |
 | 08/01 · Hàng Châu | Tàu Hồng Kiều → Hàng Châu Đông | 182 | 709.800đ | — | Hạng 2 · Vé tàu hạng 2 (2 người) | 709.800đ |
 |  | Didi từ ga về khách sạn | 30 | 116.190đ | — | Hai người đi chung một xe · 1 chuyến xe cho 2 người | 116.190đ |
-|  | Five-Star Bay Hotel (Hangzhou West Lake Hubin Yongjin Plaza) | — | 1.060.733đ | 1.370.736đ | Smart Room (2 giường đơn) · 1 phòng, 2 đêm | 1.370.736đ |
+|  | Wuxingwan Hotel (West Lake Hangzhou Hubin Yongjin Plaza Branch) | — | 1.060.733đ | 1.370.736đ | Smart Room (2 giường đơn) · 1 phòng, 2 đêm | 1.370.736đ |
 |  | Ăn sáng tại Wumingshi Noodle – 无名氏面馆 | 50 | 193.650đ | — | Quán mì bình dân truyền thống Hàng Châu · 大排拌面加溏心蛋 × 1 · 肝腰拌面 × 1 · 饮料 × 2 | 193.650đ |
 |  | Trưa ăn tại 外婆家 / Nhà Bà Ngoại | 200 | 780.000đ | — | Thịt Đông Pha, Tôm hấp miến, cơm và nước · 外婆红烧肉 × 1 · 清炒时蔬 × 1 · 米饭 × 2 · 饮料 × 2 · 外婆茶香鸡 × 1 · 杭州小笼包 × 1 | 780.000đ |
 |  | Ăn vặt ở Thanh Hà Phường | 34 | 131.682đ | — | Bánh Định Thắng, bánh hoa quế và kẹo hồ lô · Bánh Định Thắng (2 bánh) 30.984đ · Bánh hoa quế (1 phần) 50.349đ · Kẹo hồ lô (1 xiên) 50.349đ | 131.682đ |
@@ -448,7 +448,7 @@ Mua ở Dự Viên ngày 13/01.
 - [ ] Kiểm tra nghĩa vụ thuế / MST trước khi ra sân bay (nhóm FB: có người bị chặn xuất cảnh ở Nội Bài)
 - [ ] Tàu 08/01 Hồng Kiều → Hàng Châu Đông, khung 07:15–08:00
 - [ ] Xe khách 10/01 13:45 城站 → Tây Sách; xe sáng 11/01 Tây Sách → Nam Thượng Hải
-- [ ] 3 phiếu nhận phòng: Five-Star Bay Hotel, Wuzhen Guest House và Sushi Light Luxury
+- [ ] 3 phiếu nhận phòng: Wuxingwan Hotel (West Lake Hangzhou Hubin Yongjin Plaza Branch), Wuzhen Guest House và Sushi Light Luxury
 - [ ] Vé Disney ngày 12/01
 - [ ] Lưu / in offline: hộ chiếu+visa, vé khứ hồi, booking KS, lịch trình ngắn tiếng Anh/Trung
 
