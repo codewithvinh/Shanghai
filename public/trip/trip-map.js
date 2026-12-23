@@ -6,24 +6,27 @@ export function hasCoordinates({ lat, lng }) {
 /** Build links that open AMap Global (Play: com.autonavi.minimap / iOS: AMap Global). */
 export function amapLinks(pin, userAgent = '', touchPoints = 0) {
   const located = hasCoordinates(pin);
+  // For coordinates, do not pass the English hotel title as poiname/name:
+  // AMap treats it as a free-text search and displays '+'-joined query text,
+  // rather than resolving the actual POI. Let AMap identify the place at the
+  // verified GCJ-02 coordinate. Keep a keyword only when no coordinates exist.
   const name = pin.name || pin.vi || '';
   const ios = /iPhone|iPad|iPod/i.test(userAgent) || (/Macintosh/i.test(userAgent) && touchPoints > 1);
   const url = new URL(located ? 'https://uri.amap.com/marker' : 'https://uri.amap.com/search');
   const params = located
-    ? { position: String(pin.lng) + ',' + String(pin.lat), coordinate: 'gaode', name }
+    ? { position: String(pin.lng) + ',' + String(pin.lat), coordinate: 'gaode' }
     : { keyword: name, view: 'map' };
   url.search = new URLSearchParams({ ...params, src: 'giang-nam', callnative: '1' });
   let app = url.href;
   if (ios) {
     const destination = located
-      ? { poiname: name, lat: String(pin.lat), lon: String(pin.lng), dev: '0' }
+      ? { lat: String(pin.lat), lon: String(pin.lng), dev: '0' }
       : { name };
     const query = new URLSearchParams({ sourceApplication: 'Giang Nam', ...destination });
     app = 'iosamap://' + (located ? 'viewMap' : 'poi') + '?' + query;
   } else if (located && /Android/i.test(userAgent)) {
     const query = new URLSearchParams({
       sourceApplication: 'Giang Nam',
-      poiname: name,
       lat: String(pin.lat),
       lon: String(pin.lng),
       dev: '0',
