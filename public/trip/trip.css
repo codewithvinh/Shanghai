@@ -721,3 +721,14 @@ progress.is-over::-moz-progress-bar { background: var(--danger) }
 @media (max-width: 420px) {
   .itinerary { --rail-offset: 8px; --stage-inset: 24px }
 }
+
+
+/* Excel export uses the existing dialog design and works on mobile. */
+#export-excel { white-space: nowrap; color: var(--blue); border-color: var(--rail) }
+#export-excel:disabled { opacity: .55; cursor: not-allowed }
+.excel-dialog { width: min(460px, calc(100% - 24px)); }
+.excel-dialog-body { display: grid; gap: 14px; padding: 12px 16px 20px; overflow: auto; }
+.excel-dialog-body label { display: grid; gap: 6px; font-weight: var(--weight-semibold); }
+.excel-dialog-body input { width: 100%; max-width: 100%; padding: 8px; border: 1px solid var(--rail); border-radius: 10px; background: var(--input-bg); font-size: var(--text-detail); }
+.excel-dialog-body button:not(:disabled) { color: var(--on-accent); background: var(--blue); border-color: var(--blue); }
+.excel-status { font-size: var(--text-detail); color: var(--muted); overflow-wrap: anywhere; }

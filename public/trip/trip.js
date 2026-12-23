@@ -1,3 +1,4 @@
+import { buildExcel } from './excel-export.js';
 import { amapActions, amapDayLink, amapLinks, amapRouteLink, mapView } from './trip-map.js';
 
 const workspace = document.querySelector('#workspace');
@@ -1164,6 +1165,66 @@ window.addEventListener('hashchange', () => {
   if (data) scrollToWorkspace();
 });
 
+
+const exportButton = document.querySelector('#export-excel');
+exportButton.addEventListener('click', () => {
+  if (!data) return;
+  const dialog = element('dialog', null, 'food-menu-dialog excel-dialog');
+  const title = element('h3', 'Xuất Excel theo mẫu');
+  title.id = 'excel-export-title';
+  dialog.setAttribute('aria-labelledby', title.id);
+  const close = element('button', 'Đóng');
+  close.type = 'button';
+  close.addEventListener('click', () => dialog.close());
+  const header = element('div', null, 'food-menu-header');
+  header.append(title, close);
+  const body = element('div', null, 'excel-dialog-body');
+  const instructions = element('p', 'Chọn bản .xlsx tải từ Google Sheets của bạn. Website cập nhật dữ liệu chuyến đi vào mẫu, giữ các sheet khác và không tải file lên máy chủ.');
+  const templateLink = element('p', 'Trong Google Sheets: Tệp → Tải xuống → Microsoft Excel (.xlsx).');
+  const label = element('label', 'File Excel mẫu (.xlsx)');
+  const input = element('input');
+  input.type = 'file';
+  input.accept = '.xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet';
+  label.append(input);
+  const status = element('p', null, 'excel-status');
+  status.setAttribute('role', 'status');
+  const download = element('button', 'Xuất file Excel');
+  download.type = 'button';
+  download.disabled = true;
+  input.addEventListener('change', () => {
+    download.disabled = !input.files?.length;
+    status.textContent = '';
+  });
+  download.addEventListener('click', async () => {
+    const file = input.files?.[0];
+    if (!file) return;
+    input.disabled = download.disabled = close.disabled = true;
+    status.textContent = 'Đang điền dữ liệu và giữ định dạng mẫu…';
+    try {
+      const blob = await buildExcel(await file.arrayBuffer(), data, currentFoodOrder);
+      const url = URL.createObjectURL(blob);
+      const link = element('a');
+      link.href = url;
+      link.download = 'Giang-Nam-07-14-01-2027.xlsx';
+      body.append(link);
+      link.click();
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 60000);
+      status.textContent = 'File Excel đã sẵn sàng. Kiểm tra thư mục tải xuống.';
+    } catch (error) {
+      status.textContent = 'Không thể xuất Excel: ' + error.message;
+    } finally {
+      input.disabled = download.disabled = close.disabled = false;
+    }
+  });
+  dialog.addEventListener('cancel', event => { if (download.disabled && input.disabled) event.preventDefault(); });
+  dialog.addEventListener('close', () => dialog.remove(), { once: true });
+  body.append(instructions, templateLink, label, download, status);
+  dialog.append(header, body);
+  document.body.append(dialog);
+  dialog.showModal();
+});
+
 const install = document.querySelector('#install');
 window.addEventListener('beforeinstallprompt', (event) => {
   event.preventDefault();
@@ -1198,6 +1259,7 @@ try {
   const response = await fetch('./data.json');
   if (!response.ok) throw new Error('Không tải được dữ liệu');
   data = await response.json();
+  exportButton.disabled = false;
   render();
   if (location.hash.length > 1) scrollToWorkspace();
 } catch {
@@ -1205,3 +1267,4 @@ try {
   retry.addEventListener('click', () => location.reload());
   workspace.replaceChildren(element('p', 'Chưa tải được sổ tay. Kiểm tra kết nối rồi thử lại.'), retry);
 }
+

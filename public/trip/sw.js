@@ -3,7 +3,7 @@ const cacheName = prefix + '12d20bc3db405872';
 const shell = new URL('./index.html', self.registration.scope).href;
 const localAssets = [
   './index.html', './trip.css', './trip.js', './data.json', './manifest.webmanifest',
-  './trip-map.js', './leaflet.js', './leaflet.css',
+  './excel-export.js', './jszip.min.js', './trip-map.js', './leaflet.js', './leaflet.css',
   './fonts/InterVariable.woff2', './fonts/InterVariable-Italic.woff2',
   './icons/giang-nam.svg', './icons/giang-nam-180.png', './icons/giang-nam-192.png', './icons/giang-nam-512.png',
 ];
@@ -55,3 +55,4 @@ self.addEventListener('fetch', (event) => {
     return saved || fetch(request);
   })());
 });
+

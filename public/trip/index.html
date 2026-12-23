@@ -14,11 +14,12 @@
   <link rel="stylesheet" href="leaflet.css">
   <link rel="stylesheet" href="trip.css">
   <script src="leaflet.js" defer></script>
+  <script src="jszip.min.js" defer></script>
   <script src="trip.js" type="module"></script>
 </head>
 <body>
   <header class="masthead">
-    <div class="frame topbar"><a class="brand" href="./"><img src="icons/giang-nam.svg" alt="" width="37" height="37"> Giang Nam</a><div class="tools"><span id="offline" role="status"></span><button id="install" hidden>Cài ứng dụng</button></div></div>
+    <div class="frame topbar"><a class="brand" href="./"><img src="icons/giang-nam.svg" alt="" width="37" height="37"> Giang Nam</a><div class="tools"><span id="offline" role="status"></span><button id="export-excel" type="button" disabled>Xuất Excel</button><button id="install" hidden>Cài ứng dụng</button></div></div>
   </header>
   <main class="frame">
     <section class="trip-ticket" aria-labelledby="title">
@@ -60,3 +61,4 @@
   </main>
 </body>
 </html>
+

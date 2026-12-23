@@ -51,3 +51,12 @@ GitHub Actions dựng và triển khai thư mục `public/` khi có thay đổi 
 | `skill/` | Skill hỗ trợ lên kế hoạch |
 
 Thư mục `visa/` và file PDF được bỏ qua bởi `.gitignore` (tài liệu cá nhân).
+
+### Xuất Excel theo mẫu
+
+- Trên Google Sheets, tải workbook mẫu bằng **Tệp → Tải xuống → Microsoft Excel (.xlsx)**.
+- Mở sổ tay → **Xuất Excel**, chọn file mẫu và nhấn **Xuất file Excel**. Dữ liệu lấy từ sổ tay hiện tại, gồm các món đang được chọn và số lượng trong tab Ăn uống.
+- File được xử lý hoàn toàn trên thiết bị và tải về một bản mới. Không tải workbook mẫu lên GitHub hay máy chủ; các sheet ẩn và những phần không được cập nhật vẫn được giữ lại. Mẫu cần có 7 tab hiện hành: Shanghai, Chi phí dự kiến, Di chuyển, Khách sạn, Ăn uống, Địa điểm tham quan và Bản sao của Quà lưu niệm.
+- Giữ bố cục, định dạng và công thức tổng của mẫu; khi số món/địa điểm thay đổi, mở rộng các nhóm dòng của hai bảng này. Các mục không có giá trên website để trống; chi phí được tổng hợp tại Chi phí dự kiến (không phân bổ ngược lại cho từng hoạt động).
+- Nếu số ngày/số dòng ở các nhóm cố định thay đổi vượt khả năng của mẫu, hiển thị lỗi thay vì ghi đè dữ liệu. Cần mẫu có bố cục tương ứng để xuất tiếp.
+- Kiểm thử dữ liệu: `node --test tests/excel-export.test.mjs`. JSZip 3.10.1 được lưu cục bộ để dùng cả khi offline (xem giấy phép trong `public/trip/jszip-LICENSE.md`).

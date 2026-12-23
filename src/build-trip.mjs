@@ -131,7 +131,7 @@ const data = {
 const json = JSON.stringify(data, null, 2) + '\n';
 const worker = await read('public/trip/sw.js');
 const workerPattern = /const cacheName = prefix \+ '[^']+';/;
-const shellFiles = ['index.html', 'trip.css', 'trip.js', 'trip-map.js', 'leaflet.js', 'leaflet.css', 'manifest.webmanifest'].map((path) => 'public/trip/' + path);
+const shellFiles = ['index.html', 'trip.css', 'trip.js', 'excel-export.js', 'jszip.min.js', 'trip-map.js', 'leaflet.js', 'leaflet.css', 'manifest.webmanifest'].map((path) => 'public/trip/' + path);
 const images = [...new Set([
   ...photos.days,
   ...Object.values(photos.food).map(({ path }) => path),
@@ -162,3 +162,4 @@ await Promise.all([
   writeFile(new URL('../public/trip/sw.js', import.meta.url), worker.replace(workerPattern, "const cacheName = prefix + '" + revision + "';")),
   writeFile(new URL('../public/index.html', import.meta.url), redirect),
 ]);
+
