@@ -38,3 +38,19 @@ test('uses live menu selection and quantities, including an empty selection', ()
 test('fails clearly when a required data table is missing', () => {
   assert.throws(() => exportData({...data, plan: {...data.plan, budget: ''}}), /Thiếu bảng dữ liệu/);
 });
+
+
+test('exports each explicit address only in the location column', () => {
+  const result = exportData(data);
+  let checked = 0;
+  for (const day of result.itinerary) for (const row of day.items) {
+    const [, locations, , , , , note, references] = row;
+    for (const place of locations.split(' · ').filter(Boolean)) {
+      if (!/\p{Script=Han}/u.test(place)) continue;
+      assert.ok(!note.includes(place), 'Địa chỉ không được lặp trong ghi chú');
+      assert.ok(!references.includes(place), 'Địa chỉ không được lặp trong tham khảo');
+      checked++;
+    }
+  }
+  assert.ok(checked > 0);
+});

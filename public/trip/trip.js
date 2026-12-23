@@ -1173,7 +1173,7 @@ exportButton.addEventListener('click', () => {
   const header = element('div', null, 'food-menu-header');
   header.append(title, close);
   const body = element('div', null, 'excel-dialog-body');
-  const instructions = element('p', 'Chọn bản .xlsx tải từ Google Sheets của bạn. Website cập nhật dữ liệu chuyến đi vào mẫu, giữ các sheet khác và không tải file lên máy chủ.');
+  const instructions = element('p', 'Chọn bản .xlsx tải từ Google Sheets của bạn. Website cập nhật dữ liệu chuyến đi vào các sheet đang hiển thị, bỏ sheet ẩn và không tải file lên máy chủ.');
   const templateLink = element('p', 'Trong Google Sheets: Tệp → Tải xuống → Microsoft Excel (.xlsx).');
   const label = element('label', 'File Excel mẫu (.xlsx)');
   const input = element('input');
@@ -1261,4 +1261,5 @@ try {
   retry.addEventListener('click', () => location.reload());
   workspace.replaceChildren(element('p', 'Chưa tải được sổ tay. Kiểm tra kết nối rồi thử lại.'), retry);
 }
+
 

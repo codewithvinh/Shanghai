@@ -55,10 +55,17 @@ export function exportData(data, orderFor) {
     title: clean(day.body.match(/^\*\*([^*]+)\*\*$/m)?.[1] ?? day.title),
     items: table(day.body, ['Thời gian', 'Hoạt động'], true).map(([time, description]) => {
       const heading = description.match(/^\*\*([^*]+)\*\*/)?.[1] ?? clean(description);
-      const addresses = [...description.matchAll(/\x60([^\x60]+)\x60/g)].map(m => m[1]);
-      // Keep the complete details and distinguish the title from addresses, without
-      // inventing per-stop prices that are not present in the site's daily table.
-      return [clean(time), addresses.filter(x => /[\p{Script=Han}]/u.test(x)).join(' · '), clean(heading), null, null, null, clean(description.replace(/^\*\*[^*]+\*\*/, '')) || clean(heading), addresses.join(' · ')];
+      const addresses = [...new Set([...description.matchAll(/\x60([^\x60]+)\x60/g)].map(m => m[1]))];
+      const places = addresses.filter(x => /[\p{Script=Han}]/u.test(x));
+      const references = addresses.filter(x => !places.includes(x));
+      // Put explicit addresses in the location column once, not also in notes/references.
+      const detail = clean(description.replace(/^\*\*[^*]+\*\*/, ''))
+        .replace(/\s*[·,;]\s*$/u, '');
+      let note = detail;
+      for (const address of addresses) note = note.replaceAll(address, '');
+      note = note.replace(/\(\s*\)|（\s*）/gu, '').replace(/(?:\s*·\s*){2,}/gu, ' · ')
+        .replace(/^[\s·,;]+|[\s·,;]+$/gu, '').replace(/ {2,}/g, ' ').trim();
+      return [clean(time), places.join(' · '), clean(heading), null, null, null, note, references.join(' · ')];
     }),
   }));
   const last = itinerary.at(-1);
@@ -213,68 +220,140 @@ class Worksheet {
     if (merge.children.length) merge.setAttribute('count', merge.children.length);
     else merge.remove();
   }
+  mergeRefs() { return nodes(this.doc, 'mergeCell').map(m => m.getAttribute('ref')); }
+  // For a compact table, retain any sidebar cells at their original coordinates.
+  tableRow(n, template, lastCol) {
+    const existing = this.rows.get(n);
+    const right = existing ? nodes(existing, 'c').filter(c => this.columnIndex(c) > lastCol).map(c => c.cloneNode(true)) : [];
+    const row = this.styleRow(n, template);
+    for (const c of nodes(row, 'c')) if (this.columnIndex(c) > lastCol) c.remove();
+    for (const c of right) row.append(c);
+    return row;
+  }
+  columnIndex(cell) {
+    return [...cell.getAttribute('r').match(/^[A-Z]+/)[0]].reduce((a,c) => a*26+c.charCodeAt(0)-64, 0);
+  }
+  removeTableCells(start, end, lastCol) {
+    for(let n=start;n<=end;n++) {
+      const row=this.rows.get(n);
+      if(!row) continue;
+      for(const c of nodes(row,'c')) if(this.columnIndex(c)<=lastCol) c.remove();
+      if(!nodes(row,'c').length) { row.remove(); this.rows.delete(n); }
+    }
+  }
+  findRow(column, pattern, from=1) {
+    return [...this.rows.keys()].sort((a,b)=>a-b).find(n=>n>=from && pattern.test(this.text(column+n)));
+  }
+  // Existing source merges are used as style exemplars, rather than fixed row counts.
+  groups(column, minRow, test) {
+    const re=new RegExp('^'+column+'(\\d+):'+column+'(\\d+)$');
+    return this.mergeRefs().map(ref=>ref.match(re)).filter(Boolean)
+      .map(m=>[Number(m[1]),Number(m[2])]).filter(([start])=>start>=minRow && (!test || test(this.text(column+start),start)))
+      .sort((a,b)=>a[0]-b[0]);
+  }
+  updateDimension() {
+    const dim=first(this.doc,'dimension');
+    if(!dim) return;
+    let maxRow=1,maxCol=1;
+    for(const [n,row] of this.rows) for(const c of nodes(row,'c')){
+      maxRow=Math.max(maxRow,n);maxCol=Math.max(maxCol,this.columnIndex(c));
+    }
+    let name='';for(let i=maxCol;i>0;i=Math.floor((i-1)/26)) name=String.fromCharCode(65+(i-1)%26)+name;
+    dim.setAttribute('ref','A1:'+name+maxRow);
+  }
   dropLinks() {const links=first(this.doc,'hyperlinks'); if(links) links.remove();}
 }
 
 function scheduleSheet(s, result) {
   s.assert('B3','Hoạt động'); s.assert('D3','Nội dung');
-  const blocks = [[4,9],[10,20],[21,30],[31,42],[43,54],[55,64],[65,76]];
-  if (result.itinerary.length !== blocks.length) throw new Error('Số ngày khác mẫu lịch trình.');
+  const refs=s.mergeRefs();
+  const blocks=s.groups('A',4,(_,start)=>refs.includes('B'+start+':I'+start));
+  const oldTotal=s.findRow('A',/^Tổng$/i,4);
+  if(!blocks.length || !oldTotal) throw new Error('Không xác định được các nhóm ngày và dòng tổng của mẫu lịch trình.');
   s.set('A2','Thời gian: Ngày 07/01–14/01/2027 (5 đêm lưu trú)');
-  s.clear(4,76,0,9); s.dropLinks();
-  result.itinerary.forEach((day,i) => {
-    const [start,end]=blocks[i];
-    if(day.items.length > end-start) throw new Error('Lịch trình ngày '+day.day+' vượt số dòng của mẫu.');
-    s.set('A'+start,serial(day.day)); s.set('B'+start,day.title);
-    day.items.forEach((row,j) => s.row(start+j+1,row,1));
+  // Rebuild only the itinerary region, one row per actual activity.
+  const merges=[];
+  let n=4;
+  result.itinerary.forEach((day,i)=>{
+    const [from,to]=blocks[Math.min(i,blocks.length-1)];
+    const start=n;
+    s.styleRow(n,from);
+    s.set('A'+n,serial(day.day));s.set('B'+n,day.title);
+    merges.push('B'+n+':I'+n);n++;
+    day.items.forEach((row,j)=>{
+      const exemplar=j===day.items.length-1?to:Math.min(from+1+j,to-1);
+      s.styleRow(n,Math.max(from+1,exemplar));s.row(n,row,1);n++;
+    });
+    merges.push('A'+start+':A'+(n-1));
   });
-  s.set('E77',formula('IF(COUNT(E5:E76)=0,"",SUM(E5:E76))',''));
+  const total=n;
+  s.styleRow(total,oldTotal);s.set('A'+total,'Tổng');
+  s.set('E'+total,formula(total>5?'IF(COUNT(E5:E'+(total-1)+')=0,"",SUM(E5:E'+(total-1)+'))':'""',''));
+  merges.push('A'+total+':D'+total);
+  s.removeTableCells(total+1,oldTotal,19);
+  s.replaceMerges(ref=>{const matched=ref.match(/^[A-Z]+(\d+)/);return matched && Number(matched[1])>=4 && Number(matched[1])<=oldTotal;},merges);
+  s.dropLinks();s.updateDimension();
 }
 
 function budgetSheet(s, result) {
   s.assert('B1','Khoản chi'); s.assert('D1','¥'); s.assert('F1','Thực tế');
-  const blocks = [[2,6],[7,18],[19,27],[28,35],[36,45],[46,54],[55,63]];
-  if(result.budgets.length!==blocks.length) throw new Error('Số ngày chi phí khác mẫu.');
-  s.clear(2,67,0,6);
-  s.set('J1',RATE); s.set('J2',CAP);
-  const subtotals=[], itemRows=[];
-  let plannedAll=0, actualAll=0, cnyAll=0, effectiveAll=0;
-  result.budgets.forEach((g,i) => {
-    const [start,end]=blocks[i];
-    if(g.items.length>end-start) throw new Error('Ngày '+g.title+' có nhiều khoản chi hơn số dòng trong mẫu.');
-    s.set('A'+start,g.title);
-    g.items.forEach((item,j) => {
-      const n=start+j; itemRows.push(n);
-      const value = item.cny != null && item.planned === Math.round(item.cny*RATE)
-        ? formula('ROUND(D'+n+'*$J$1,0)',item.planned) : item.planned;
-      s.row(n,[item.title,item.note,item.cny,value,item.actual,null],1);
+  const blocks=s.groups('A',2,value=>/\d{1,2}[–-]?\d{0,2}\/01/.test(value));
+  const oldGift=s.findRow('B',/^Giỏ quà lưu niệm$/i,2);
+  const oldReserve=s.findRow('B',/^Quỹ phát sinh$/i,2);
+  const oldTotal=s.findRow('B',/^Tổng chi tiêu/i,2);
+  const oldRemaining=s.findRow('B',/^Còn lại so với budget/i,2);
+  if(!blocks.length || !oldGift || !oldReserve || !oldTotal || !oldRemaining)throw new Error('Không xác định được các nhóm và dòng tổng của mẫu chi phí.');
+  const subtotals=[], itemRows=[], merges=[];
+  let plannedAll=0, actualAll=0, cnyAll=0, effectiveAll=0,n=2;
+  result.budgets.forEach((g,i)=>{
+    const [from,to]=blocks[Math.min(i,blocks.length-1)];
+    const start=n;
+    g.items.forEach((item,j)=>{
+      s.tableRow(n,Math.min(from+j,to-1),7);
+      if(j===0)s.set('A'+n,g.title);
+      itemRows.push(n);
+      const value=item.cny!=null && item.planned===Math.round(item.cny*RATE)
+        ? formula('ROUND(D'+n+'*$J$1,0)',item.planned):item.planned;
+      s.row(n,[item.title,item.note,item.cny,value,item.actual,null],1);n++;
     });
-    const cny=sum(g.items,'cny'), planned=sum(g.items,'planned'), actual=sum(g.items,'actual');
+    s.tableRow(n,to,7);
+    if(n===start)s.set('A'+n,g.title);
+    const cny=sum(g.items,'cny'),planned=sum(g.items,'planned'),actual=sum(g.items,'actual');
     const effective=g.items.reduce((a,x)=>a+(x.actual??x.planned??0),0);
-    cnyAll+=cny; plannedAll+=planned; actualAll+=actual; effectiveAll+=effective;
-    s.set('B'+end,'Tổng '+g.title.split(' · ')[0]);
-    ['D','E','F'].forEach((c,i)=>s.set(c+end,formula('SUM('+c+start+':'+c+(end-1)+')',[cny,planned,actual][i])));
-    subtotals.push(end);
+    cnyAll+=cny;plannedAll+=planned;actualAll+=actual;effectiveAll+=effective;
+    s.set('B'+n,'Tổng '+g.title.split(' · ')[0]);
+    ['D','E','F'].forEach((c,i)=>s.set(c+n,formula(n>start?'SUM('+c+start+':'+c+(n-1)+')':'0',[cny,planned,actual][i])));
+    merges.push('A'+start+':A'+n,'B'+n+':C'+n);subtotals.push(n);n++;
   });
-  s.row(64,['Phát Sinh','Giỏ quà lưu niệm','Theo giỏ quà trên website',null,result.gifts,null,null]);
-  s.row(65,[null,'Quỹ phát sinh','Dự phòng 2 người',null,result.reserve,null,null]);
-  plannedAll+=result.gifts+result.reserve; effectiveAll+=result.gifts+result.reserve;
-  s.set('B66','Tổng chi tiêu');
-  ['D','E','F'].forEach((c,i) => s.set(c+'66',formula('SUM('+[...subtotals,64,65].map(n=>c+n).join(',')+')',[cnyAll,plannedAll,actualAll][i])));
-  // In the original Note column, display the site's effective total (actual if present).
-  const effectiveFormula = itemRows.map(n=>'IF(ISNUMBER(F'+n+'),F'+n+',E'+n+')').join('+')+'+E64+E65';
-  s.set('G66',formula('"Tạm tính (đã trả khi có): "&TEXT('+effectiveFormula+',"#,##0")&" đ"', 'Tạm tính (đã trả khi có): '+money(effectiveAll)));
-  s.set('B67','Còn lại so với budget');
-  s.set('E67',formula('J2-E66',CAP-plannedAll)); s.set('F67',formula('J2-F66',CAP-actualAll));
-  s.set('G67',formula('E66-F66',plannedAll-actualAll));
+  const gift=n++,reserve=n++,total=n++,remaining=n++;
+  s.tableRow(gift,oldGift,7);s.row(gift,['Phát Sinh','Giỏ quà lưu niệm','Theo giỏ quà trên website',null,result.gifts,null,null]);
+  s.tableRow(reserve,oldReserve,7);s.row(reserve,[null,'Quỹ phát sinh','Dự phòng 2 người',null,result.reserve,null,null]);
+  plannedAll+=result.gifts+result.reserve;effectiveAll+=result.gifts+result.reserve;
+  s.tableRow(total,oldTotal,7);s.set('B'+total,'Tổng chi tiêu');
+  ['D','E','F'].forEach((c,i)=>s.set(c+total,formula('SUM('+[...subtotals,gift,reserve].map(n=>c+n).join(',')+')',[cnyAll,plannedAll,actualAll][i])));
+  const effectiveFormula=itemRows.map(n=>'IF(ISNUMBER(F'+n+'),F'+n+',E'+n+')').concat('E'+gift,'E'+reserve).join('+');
+  s.set('G'+total,formula('"Tạm tính (đã trả khi có): "&TEXT('+effectiveFormula+',"#,##0")&" đ"', 'Tạm tính (đã trả khi có): '+money(effectiveAll)));
+  s.tableRow(remaining,oldRemaining,7);s.set('B'+remaining,'Còn lại so với budget');
+  s.set('E'+remaining,formula('J2-E'+total,CAP-plannedAll));s.set('F'+remaining,formula('J2-F'+total,CAP-actualAll));
+  s.set('G'+remaining,formula('E'+total+'-F'+total,plannedAll-actualAll));
+  s.set('J1',RATE);s.set('J2',CAP);
+  merges.push('A'+gift+':A'+reserve,'B'+total+':C'+total,'B'+remaining+':C'+remaining);
+  s.removeTableCells(remaining+1,oldRemaining,7);
+  s.replaceMerges(ref=>/^[A-G]\d+:/.test(ref)&&Number(ref.match(/\d+/)[0])>=2&&Number(ref.match(/\d+/)[0])<=oldRemaining,merges);
+  s.updateDimension();
 }
 
 function transportSheet(s,result) {
   s.assert('B1','Phương tiện'); s.assert('F1','Thành tiền (đ)');
-  if(result.transport.length>12) throw new Error('Danh sách di chuyển vượt số dòng trong mẫu.');
-  s.clear(2,13,0,6);
+  const oldTotal=s.findRow('A',/^Tổng$/i,2);
+  if(!oldTotal || result.transport.length>oldTotal-2)throw new Error('Danh sách di chuyển vượt số dòng trong mẫu.');
+  s.clear(2,oldTotal,0,6);
   result.transport.forEach((r,i)=>s.row(i+2,r));
-  s.set('F14',formula('SUM(F2:F13)',result.transport.reduce((a,r)=>a+(r[5]??0),0)));
+  const total=result.transport.length+2;
+  s.styleRow(total,oldTotal);s.set('A'+total,'Tổng');
+  s.set('F'+total,formula(total>2?'SUM(F2:F'+(total-1)+')':'0',result.transport.reduce((a,r)=>a+(r[5]??0),0)));
+  s.removeTableCells(total+1,oldTotal,7);
+  s.replaceMerges(ref=>ref==='A'+oldTotal+':C'+oldTotal,['A'+total+':C'+total]);
 }
 function hotelSheet(s,result) {
   s.assert('A1','Khách sạn'); s.assert('F1','Thành tiền (phòng, 2 người)');
@@ -306,7 +385,8 @@ function foodSheet(s,result) {
   }
   const end=n-1;
   s.styleRow(n,52); s.set('I'+n,formula(end >= 2 ? 'SUM(I2:I'+end+')' : '0',total));
-  if(n<52)s.clear(n+1,52,0,9);
+  if(n<52)s.removeTableCells(n+1,52,10);
+  s.updateDimension();
   s.replaceMerges(()=>true,merges);
 }
 function sightsSheet(s,result) {
@@ -321,7 +401,8 @@ function sightsSheet(s,result) {
     });
     if(n>start)merges.push('A'+start+':A'+(n-1));
   }
-  if(n<=21)s.clear(n,21,0,6);
+  if(n<=21)s.removeTableCells(n,21,7);
+  s.updateDimension();
   s.replaceMerges(()=>true,merges);
 }
 function giftSheet(s,result) {
@@ -333,8 +414,128 @@ function giftSheet(s,result) {
     const type = /kem|护手霜/i.test(name) ? 'Mỹ phẩm' : /bánh|kẹo|蝴蝶酥|奶糖/i.test(name) ? 'Đồ ăn' : /magnet|冰箱贴/i.test(name) ? 'Quà lưu niệm' : null;
     s.row(i+3,[name,type,number(cny),number(vnd),[qty,total].filter(Boolean).join(' · ')]);
   });
+  s.removeTableCells(result.giftRows.length+3,11,5);
 }
 
+const serialize=doc=>new XMLSerializer().serializeToString(doc);
+const relationshipPath=part=>{
+  const slash=part.lastIndexOf('/');
+  return part.slice(0,slash+1)+'_rels/'+part.slice(slash+1)+'.rels';
+};
+function resolvePart(source,target) {
+  const path=target.startsWith('/')?target.slice(1):source.slice(0,source.lastIndexOf('/')+1)+target;
+  const parts=[];
+  for(const piece of path.split('/')){
+    if(piece==='..') parts.pop();
+    else if(piece && piece!=='.')parts.push(piece);
+  }
+  return parts.join('/');
+}
+async function relatedParts(zip,roots) {
+  const found=new Set();
+  const queue=[...roots];
+  while(queue.length){
+    const part=queue.pop();
+    if(!part||found.has(part))continue;
+    found.add(part);
+    const rp=relationshipPath(part);
+    const file=zip.file(rp);
+    if(!file)continue;
+    found.add(rp);
+    const doc=parse(await file.async('string'));
+    for(const rel of Array.from(doc.documentElement.children)){
+      if(rel.getAttribute('TargetMode')==='External')continue;
+      const child=resolvePart(part,rel.getAttribute('Target')??'');
+      if(zip.file(child))queue.push(child);
+    }
+  }
+  return found;
+}
+function mentionsRemovedSheet(value,names){
+  return names.some(name=>value.includes("'"+name.replaceAll("'","''")+"'!")||value.includes(name+'!'));
+}
+async function omitHiddenSheets(zip,workbook,rels,entries,read) {
+  const hidden=entries.filter(x=>!x.visible);
+  const visible=entries.filter(x=>x.visible);
+  if(!visible.length)throw new Error('File mẫu không có sheet hiển thị.');
+  const hiddenNames=hidden.map(x=>x.name);
+  // Remove workbook references, sheet XML and dependencies no remaining sheet uses.
+  const removed=await relatedParts(zip,hidden.map(x=>x.path));
+  const hiddenIds=new Set(hidden.map(x=>x.id));
+  for(const entry of hidden)entry.node.remove();
+  for(const r of Array.from(rels.documentElement.children)){
+    if(hiddenIds.has(r.getAttribute('Id')) || /\/calcChain$/.test(r.getAttribute('Type')??'')){
+      if(/\/calcChain$/.test(r.getAttribute('Type')??''))removed.add(resolvePart('xl/workbook.xml',r.getAttribute('Target')));
+      r.remove();
+    }
+  }
+  for(const name of nodes(workbook,'definedName')){
+    const index=name.hasAttribute('localSheetId')?Number(name.getAttribute('localSheetId')):null;
+    if((index!=null && !entries[index]?.visible)||mentionsRemovedSheet(name.textContent,hiddenNames)) name.remove();
+    else if(index!=null)name.setAttribute('localSheetId',entries.slice(0,index).filter(x=>x.visible).length);
+  }
+  for(const view of nodes(workbook,'workbookView')){
+    for(const key of ['activeTab','firstSheet']){
+      const index=Number(view.getAttribute(key)??0);
+      const retained=entries[index]?.visible?entries.slice(0,index).filter(x=>x.visible).length:0;
+      view.setAttribute(key,retained);
+    }
+  }
+  const calc=first(workbook,'calcPr');
+  if(calc)calc.setAttribute('fullCalcOnLoad','1');
+  zip.file('xl/workbook.xml',serialize(workbook));
+  zip.file('xl/_rels/workbook.xml.rels',serialize(rels));
+  const retained=await relatedParts(zip,['xl/workbook.xml']);
+  for(const part of [...removed]){
+    if(retained.has(part))removed.delete(part);
+    else zip.remove(part);
+  }
+  const types=parse(await read('[Content_Types].xml'));
+  for(const node of Array.from(types.documentElement.children)){
+    if(removed.has((node.getAttribute('PartName')??'').replace(/^\//,'')))node.remove();
+  }
+  zip.file('[Content_Types].xml',serialize(types));
+  // Office extended properties can also enumerate hidden sheet titles.
+  if(hidden.length && zip.file('docProps/app.xml')){
+    const app=parse(await read('docProps/app.xml'));
+    for(const node of Array.from(app.documentElement.children)){
+      if(['HeadingPairs','TitlesOfParts'].includes(node.localName))node.remove();
+    }
+    zip.file('docProps/app.xml',serialize(app));
+  }
+
+  // Shared strings are global: drop strings referenced only by hidden/deleted rows,
+  // then remap the indices used by visible sheets, preserving any rich text.
+  const stringPath='xl/sharedStrings.xml';
+  const strings=zip.file(stringPath)?parse(await read(stringPath)):null;
+  const used=new Set(),sheets=[];
+  let count=0;
+  for(const entry of visible){
+    const doc=parse(await read(entry.path));
+    for(const f of nodes(doc,'f')){
+      if(mentionsRemovedSheet(f.textContent,hiddenNames))throw new Error('Sheet "'+entry.name+'" có công thức liên kết sheet ẩn. Vui lòng bỏ liên kết trước khi xuất.');
+    }
+    const cells=nodes(doc,'c').filter(c=>c.getAttribute('t')==='s').map(c=>first(c,'v')).filter(Boolean);
+    for(const v of cells){used.add(Number(v.textContent));count++;}
+    sheets.push({entry,doc,cells});
+  }
+  if(strings){
+    const si=nodes(strings,'si'), map=new Map();
+    let next=0;
+    si.forEach((node,i)=>{if(used.has(i))map.set(i,next++);else node.remove();});
+    strings.documentElement.setAttribute('count',count);
+    strings.documentElement.setAttribute('uniqueCount',map.size);
+    for(const {entry,doc,cells} of sheets){
+      for(const v of cells){
+        const index=map.get(Number(v.textContent));
+        if(index==null)throw new Error('File mẫu có chuỗi dùng chung không hợp lệ.');
+        v.textContent=String(index);
+      }
+      zip.file(entry.path,serialize(doc));
+    }
+    zip.file(stringPath,serialize(strings));
+  }
+}
 export async function buildExcel(template, data, orderFor) {
   if (!globalThis.JSZip) throw new Error('Chưa tải được bộ xử lý Excel.');
   if (template.byteLength > 20*1024*1024) throw new Error('File mẫu quá lớn (tối đa 20 MB).');
@@ -347,19 +548,23 @@ export async function buildExcel(template, data, orderFor) {
   const workbook=parse(await read('xl/workbook.xml'));
   const rels=parse(await read('xl/_rels/workbook.xml.rels'));
   const paths=new Map([...rels.documentElement.children].map(x=>[x.getAttribute('Id'),x.getAttribute('Target')]));
-  const sheets = new Map(nodes(workbook,'sheet').map(x=>{
-    const target=paths.get(x.getAttributeNS(REL,'id'))??'';
-    return [x.getAttribute('name'), target.startsWith('/')?target.slice(1):'xl/'+target];
-  }));
+  const entries=nodes(workbook,'sheet').map(node=>{
+    const id=node.getAttributeNS(REL,'id');
+    const target=paths.get(id)??'';
+    return {node,id,name:node.getAttribute('name'),path:resolvePart('xl/workbook.xml',target),visible:!['hidden','veryHidden'].includes(node.getAttribute('state'))};
+  });
+  const sheets=new Map(entries.filter(x=>x.visible).map(x=>[x.name,x.path]));
   const strings=zip.file('xl/sharedStrings.xml')?nodes(parse(await read('xl/sharedStrings.xml')),'si').map(x=>nodes(x,'t').map(t=>t.textContent).join('')):[];
   const result=exportData(data,orderFor);
   const updates=[['Shanghai',scheduleSheet],['Chi phí dự kiến',budgetSheet],['Di chuyển',transportSheet],['Khách sạn',hotelSheet],['Ăn uống',foodSheet],['Địa điểm tham quan',sightsSheet],['Bản sao của Quà lưu niệm',giftSheet]];
+  if(!updates.some(([name])=>sheets.has(name)))throw new Error('File mẫu không có sheet chuyến đi đang hiển thị.');
   for(const [name,update] of updates){
     const path=sheets.get(name);
-    if(!path)throw new Error('File mẫu thiếu sheet "'+name+'".');
+    if(!path)continue; // A hidden or omitted sheet is intentionally not exported.
     const sheet=new Worksheet(parse(await read(path)),strings);
     update(sheet,result);
-    zip.file(path,new XMLSerializer().serializeToString(sheet.doc));
+    zip.file(path,serialize(sheet.doc));
   }
+  await omitHiddenSheets(zip,workbook,rels,entries,read);
   return zip.generateAsync({type:'blob',compression:'DEFLATE',mimeType:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
 }
