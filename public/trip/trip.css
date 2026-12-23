@@ -612,7 +612,52 @@ progress.is-over::-moz-progress-bar { background: var(--danger) }
 .booking-footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; border-top: 1px solid var(--line); padding-top: 8px; margin-top: 10px; color: var(--muted); font-size: 12px }
 .booking-footer a { color: var(--blue); font-weight: 650; padding-block: 5px }
 .booking-dates { display: flex; flex-wrap: wrap; gap: 5px 17px; font-size: 13px; font-weight: 650 }
-.itinerary-activities > summary { cursor: pointer; padding: 9px 12px; color: var(--blue); font-size: 13px; font-weight: 650 }
+.itinerary-activities > .day-summary {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 46px 15px 16px;
+  color: var(--ink);
+  font-size: inherit;
+  font-weight: inherit;
+}
+.day-summary-copy { display: grid; gap: 3px; min-width: 0; flex: 1 }
+.day-summary-copy small { color: var(--muted); font-size: var(--text-label); font-weight: var(--weight-medium); letter-spacing: .02em }
+.day-summary-copy strong { font-size: var(--text-section); font-weight: var(--weight-bold); line-height: var(--leading-title); color: var(--blue) }
+.day-summary-route {
+  color: var(--muted);
+  font-size: var(--text-detail);
+  line-height: var(--leading-compact);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.itinerary-activities > .day-summary::after { top: 50%; translate: 0 -50%; right: 16px; font-size: var(--text-24) }
+.itinerary-activities > .day-summary .day-amap-btn {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--blue-soft);
+  color: var(--blue);
+  text-decoration: none;
+}
+.itinerary-activities > .day-summary .day-amap-btn:hover { background: var(--blue); color: var(--on-accent); border-color: var(--blue) }
+.itinerary-activities > .day-summary .day-amap-btn svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
 .itinerary-activity-list { padding: 0 10px 10px }
 .overview-map-body { padding: 0 12px 14px }
 .travel-documents { margin-bottom: 16px }

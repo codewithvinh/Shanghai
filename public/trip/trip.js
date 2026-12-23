@@ -1,4 +1,4 @@
-import { amapActions, amapLinks, amapRouteLink, mapView } from './trip-map.js';
+import { amapActions, amapDayLink, amapLinks, amapRouteLink, mapView } from './trip-map.js';
 
 const workspace = document.querySelector('#workspace');
 const placeCategories = { sight: 'Tham quan', food: 'Ăn uống', hotel: 'Lưu trú', transit: 'Di chuyển' };
@@ -335,24 +335,60 @@ function renderCardRoutes(legs) {
   return wrap.childNodes.length ? wrap : null;
 }
 
+function dayRouteKey(index) {
+  return String(7 + index).padStart(2, '0') + '-01';
+}
+
+function dayOverview(index) {
+  const route = data.routes?.[dayRouteKey(index)] || [];
+  const pinsById = new Map(data.pins.map((pin) => [pin.id, pin]));
+  const routePins = route.map(([id]) => pinsById.get(id)).filter(Boolean);
+  const overviewPins = routePins.length > 3 && routePins[0] === routePins.at(-1)
+    ? routePins.slice(0, -1)
+    : routePins;
+  const { userAgent, maxTouchPoints } = navigator;
+  return { routePins, href: amapDayLink(overviewPins, userAgent, maxTouchPoints) };
+}
+
+function dayCardSummary(plan, index) {
+  const summary = element('summary', null, 'day-summary');
+  const { routePins, href } = dayOverview(index);
+  const labels = routePins.map(shortPinLabel).filter((label, i, all) => i === 0 || label !== all[i - 1]);
+  const copy = element('span', null, 'day-summary-copy');
+  copy.append(
+    element('small', routePins.length + ' điểm dừng'),
+    element('strong', dayThemes[index]),
+    element('span', labels.join(' → '), 'day-summary-route')
+  );
+  summary.append(copy);
+  if (href) {
+    const link = element('a', null, 'day-amap-btn');
+    link.href = href;
+    link.rel = 'noopener noreferrer';
+    link.title = 'Mở toàn tuyến ngày ' + dayRouteKey(index).replace('-', '/') + ' trên Amap';
+    link.setAttribute('aria-label', link.title);
+    link.append(amapNavIcon());
+    summary.append(link);
+  }
+  return summary;
+}
+
 function dailyActivities(plan, index, panel) {
-  const { title, body } = plan.days[index];
+  const { body } = plan.days[index];
   const lines = body.split('\n');
   const headerIndex = lines.findIndex((line) => /^\| Thời gian \|/.test(line));
   if (headerIndex < 0) {
     panel.append(markdown(body));
     return;
   }
-  const context = disclosure('Tóm tắt trong ngày', lines.slice(0, headerIndex).join('\n'));
-  context.querySelector('.rich').prepend(element('p', title));
-  panel.append(context);
+  const dayKey = dayRouteKey(index);
+  const route = data.routes?.[dayKey] || [];
+  const pinsById = new Map(data.pins.map((pin) => [pin.id, pin]));
   const timeline = element('ol', null, 'timeline');
   let cursor = headerIndex + 2;
   const tableLines = [];
   while (lines[cursor]?.startsWith('|')) tableLines.push(lines[cursor++]);
-  const dayKey = String(7 + index).padStart(2, '0') + '-01';
-  const pinsById = new Map(data.pins.map((pin) => [pin.id, pin]));
-  const rowLegs = assignDayRouteLegs(tableLines, data.routes?.[dayKey], pinsById);
+  const rowLegs = assignDayRouteLegs(tableLines, route, pinsById);
   for (const [rowIndex, rawLine] of tableLines.entries()) {
     const [time, activity, place, description, price, unit, quantity, note, reference] = cells(rawLine);
     const item = element('li');
@@ -454,7 +490,7 @@ function schedule(plan) {
       if (plan.days[index]) {
         const activities = element('details', null, 'itinerary-activities');
         const panel = element('div', null, 'itinerary-activity-list');
-        activities.append(element('summary', 'Hoạt động · ' + dayThemes[index]), panel);
+        activities.append(dayCardSummary(plan, index), panel);
         dailyActivities(plan, index, panel);
         day.append(activities);
       }
