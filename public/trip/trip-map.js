@@ -32,10 +32,6 @@ export function amapLinks(pin, userAgent = '', touchPoints = 0) {
       '#Intent;scheme=androidamap;package=com.autonavi.minimap;S.browser_fallback_url=' +
       encodeURIComponent(url.href) + ';end';
   }
-  // Prefer the exact AMap shared POI link when a pin provides one.
-  // This opens the verified place record instead of reverse-geocoding coordinates.
-  if (pin.amap) app = pin.amap;
-
   const apple = new URL(located ? 'https://maps.apple.com/place' : 'https://maps.apple.com/search');
   apple.search = new URLSearchParams(located
     ? { coordinate: mapCoordinates(pin).map((value) => value.toFixed(6)).join(','), name }
