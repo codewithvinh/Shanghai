@@ -146,7 +146,7 @@ select {
   background: transparent var(--select-arrow) no-repeat right center;
 }
 .nav {
-  display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 4px;
+  display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 4px;
   position: fixed; z-index: 1000; inset-inline: 0; bottom: calc(12px + env(safe-area-inset-bottom, 0px));
   width: min(650px, calc(100% - 28px)); margin-inline: auto; padding: 6px;
   border: 1px solid var(--line); border-radius: 20px; background: var(--surface);
@@ -232,6 +232,66 @@ details > .rich { padding: 2px 15px 15px; overflow-wrap: anywhere }
 .timeline .idea-list li { display: list-item; border: 0; padding: 0 }
 .event-place,.event-price { color: var(--ink); font-weight: var(--weight-semibold) }
 .event-reference { font-size: var(--text-detail) }
+.event-note {
+  margin: 10px 0 0;
+  padding: 7px 11px;
+  border-radius: 8px;
+  background: var(--warning-bg);
+  color: var(--warning-ink);
+  font-size: var(--text-detail);
+  line-height: var(--leading-compact);
+}
+.event-routes {
+  display: grid;
+  gap: 6px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.event-route {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: var(--text-detail);
+  line-height: var(--leading-compact);
+}
+.event-route-info {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  color: var(--muted);
+}
+.event-route-mode { flex-shrink: 0; font-size: 14px; line-height: 1 }
+.event-route-path { overflow-wrap: anywhere }
+.event-amap-btn {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--blue-soft);
+  color: var(--blue);
+  text-decoration: none;
+  transition: background .15s ease, color .15s ease, border-color .15s ease;
+}
+.event-amap-btn:hover {
+  background: var(--blue);
+  color: var(--on-accent);
+  border-color: var(--blue);
+}
+.event-amap-btn svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
 .table-wrap { overflow: auto; max-width: 100%; border: 1px solid var(--line); border-radius: 9px }
 table { border-collapse: collapse; width: 100% }
 th,td { padding: 9px 11px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; min-width: 88px }
@@ -554,6 +614,7 @@ progress.is-over::-moz-progress-bar { background: var(--danger) }
 .booking-dates { display: flex; flex-wrap: wrap; gap: 5px 17px; font-size: 13px; font-weight: 650 }
 .itinerary-activities > summary { cursor: pointer; padding: 9px 12px; color: var(--blue); font-size: 13px; font-weight: 650 }
 .itinerary-activity-list { padding: 0 10px 10px }
+.overview-map-body { padding: 0 12px 14px }
 .travel-documents { margin-bottom: 16px }
 .travel-documents label { display: grid; gap: 5px; font-weight: 650 }
 .travel-documents input { max-width: 100%; font-size: 14px }

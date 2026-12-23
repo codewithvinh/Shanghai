@@ -72,10 +72,10 @@ Giờ bay và lưu trú lấy từ phiếu xác nhận. Giá Disneyland và gi�
 
 | Thời gian | Hoạt động |
 | --- | --- |
-| **07:15–08:30** | **Tàu G từ Hồng Kiều đến Hàng Châu Đông.** Hạng 2 khoảng 73 tệ. Chọn chuyến trong khung 07:15–08:00 trên 12306/Trip gần ngày đi; tránh mọi chuyến trước 07:15. `杭州东站` |
+| **07:15–08:30** | **Tàu G từ Hồng Kiều đến Hàng Châu Đông.** Hạng 2 khoảng 73 tệ. Chọn chuyến trong khung 07:15–08:00 trên 12306/Trip gần ngày đi; tránh mọi chuyến trước 07:15. `杭州东站` Lưu ý: Mang hộ chiếu bản gốc để qua cổng kiểm vé và đến ga sớm 45–60 phút. |
 | **08:30** | **Đi Didi về khách sạn gửi vali**, khoảng 20–30 tệ/xe. Tài xế sẽ hỏi 4 số cuối điện thoại gắn với Alipay. 14:00 mới nhận phòng. Five-Star Bay Hotel (Hangzhou West Lake Hubin Yongjin Plaza) · `浙江杭州上城区延安路135号涌金广场5楼` · `+86-17366636580` |
 | **10:00–11:30** | **Bờ đông Hồ Tây: Liễu Lãng Văn Oanh.** Dạo qua Liễu Lãng Văn Oanh và cầu Tân Hoành Hà, đều miễn phí. Trời lạnh 1–8°C nên nhớ mặc ấm. `杭州市西湖区南山路87号柳浪闻莺` |
-| **11:30–12:30** | **Tháp Lôi Phong (雷峰塔).** Đi bộ khoảng 15 phút dọc theo Nam Sơn Lộ từ Liễu Lãng Văn Oanh, lên tháp ngắm hồ và đường Nam Sơn. Vé tham khảo ~40 tệ/người, kiểm tra giá trước khi đi. `杭州市西湖区南山路15号雷峰塔` |
+| **11:30–12:30** | **Tháp Lôi Phong (雷峰塔).** Đi bộ khoảng 15 phút dọc theo Nam Sơn Lộ từ Liễu Lãng Văn Oanh, lên tháp ngắm hồ và đường Nam Sơn. Vé tham khảo ~40 tệ/người, kiểm tra giá trước khi đi. `杭州市西湖区南山路15号雷峰塔` Lưu ý: Nhớ mang theo hộ chiếu bản gốc khi mua vé và lên tháp. |
 | **12:30–13:00** | **Đi Didi sang Đoạn Kiều** khoảng 15 phút, đoạn đi vào nhà hàng 外婆家. Đoạn Kiều nằm gần quán 外婆家, không cần cố đi hết một vòng hồ. `杭州市西湖区北山路断桥残雪` |
 | **13:00** | **Trưa: cơm Hàng Châu.** Ưu tiên **外婆家** ở 北山路10号 (thịt Đông Pha, tôm hấp miến, cơm và nước). Nếu đông quá thì có thể sang **新周记** ở 十五奎巷3号 hoặc **绿茶** ở IN77. `杭州市西湖区北山路10号外婆家` |
 | **14:00–18:30** | **Nhận phòng, Thanh Hà Phường, Qingzhi & Butterful.** Tắm rửa cho tỉnh táo trước. Sang Thanh Hà Phường (河坊街) dạo phố cổ lên đèn (~17:00), ăn vặt (bánh Định Thắng, bánh hoa quế, kẹo hồ lô), ghé **tiệm kem tay Qingzhi (青稚护手霜)** và các **hàng đồ lưu niệm, bánh trà** trên phố. Khoảng 17:00 ghé **Ah Ma Handmade (阿嬷手作, in77 C区 F1)** gọi một ly trà sữa tay chia đôi, rồi 18:00 về khu Hồ Tân IN77 ghé **Butterful & Creamorous (黄油与面包)** mua bánh mì bơ ngay gần chỗ ăn tối. `杭州市上城区河坊街180号清河坊` · `杭州市上城区河坊街青稚护手霜` · `杭州市上城区延安路239号湖滨银泰IN77黄油与面包` |
@@ -96,7 +96,7 @@ Nếu trời mưa, hoặc hai bạn muốn dành buổi chiều ở trong nhà, 
 | Thời gian | Hoạt động |
 | --- | --- |
 | **08:30–09:30** | **Ăn sáng gần khách sạn.** 新丰小吃 có tiểu long bao và sinh tiễn, thêm cà phê Manner. Ngủ bù rồi ăn cũng được. |
-| **09:30–11:30** | **Vườn thực vật Hàng Châu / Hangzhou Botanical Garden.** Didi khoảng 20 phút từ khách sạn, vào cổng Bắc, dạo vườn và chụp ảnh. Vé tham khảo 10 tệ/người. Gần ngày đi, kiểm tra giờ nhận khách cuối. `杭州市西湖区桃源岭1号杭州植物园(北门)` |
+| **09:30–11:30** | **Vườn thực vật Hàng Châu / Hangzhou Botanical Garden.** Didi khoảng 20 phút từ khách sạn, vào cổng Bắc, dạo vườn và chụp ảnh. Vé tham khảo 10 tệ/người. Gần ngày đi, kiểm tra giờ nhận khách cuối. `杭州市西湖区桃源岭1号杭州植物园(北门)` Lưu ý: Mang hộ chiếu khi mua vé tại cổng. |
 | **11:30** | **Trưa ở 齐心老弄堂面馆 (khu Hồ Tân).** Didi khoảng 15 phút. Dự trù 40 tệ/tô, 2 tô cho hai người. |
 | **12:30–17:00** | **Bánh trà Zhiweiguan, quà lưu niệm & đường về Vũ Lâm.** Đi bộ vài phút từ quán mì 齐心 sang **Zhiweiguan tổng điếm (知味观总店, 仁和路83号)** mua bánh trà Long Tỉnh (龙井茶酥), bánh hoa quế, bánh đặc sản làm quà. Khu Hồ Tân / IN77 cạnh đó cũng có nhiều hàng lưu niệm (hoặc ghé lại Butterful nếu hôm 08/01 chưa mua). Khoảng 14:00 ghé **HEYTEA (喜茶, in77 B区, 延安路245号)** và 15:15 **CHAGEE (in77 C3, 延安路)** để thử hai thương hiệu trà sữa, mỗi quán chia đôi một ly. Sau đó chiều thong thả về hướng Vũ Lâm, dọc đường có cửa hàng lụa và trà, ghé nếu gặp. `杭州市上城区仁和路83号知味观` |
 | **19:00** | **Tối ở Vũ Lâm, quán 蟹叁寳**, 武林路129. Gọi một cơm cua và một xửng tiểu long bao để chia nhau. Tạm dự trù 120 tệ cho hai người, chờ xác nhận giá tại quán. Didi khoảng 10–15 phút từ khu Hồ Tân. `杭州市拱墅区武林路129号蟹叁寳` |
@@ -114,7 +114,7 @@ Nếu trời mưa, hoặc hai bạn muốn dành buổi chiều ở trong nhà, 
 | Thời gian | Hoạt động |
 | --- | --- |
 | **08:00–12:00** | **Ăn sáng và trả phòng.** Quán 新丰小吃 gần khách sạn có tiểu long bao và sinh tiễn. Trưa ăn nhẹ ở Qiantangli hoặc một tô mì. Lụa và trà đã mua hôm 09/01 rồi. Trả phòng lúc 12:00, sau đó đi Didi hoặc tàu điện ngầm một ga ra bến 城站. |
-| **13:45** | **Xe khách từ 城站 đến Tây Sách.** Bến **杭州城站汽车客运站** (`杭州市上城区环城东路12号杭州城站汽车客运站`). Vé ghi **乌镇西栅**, khoảng 35–45 tệ, đi mất khoảng 90 phút. Chốt chuyến **13:45**, dự phòng 14:45. Nên mua trực tiếp ở quầy bằng hộ chiếu, vì ứng dụng nhiều khi chỉ nhận CMND Trung Quốc. Hai bạn đến trước 45 phút. Đây là lịch mẫu, gần ngày đi hãy mua vé và kiểm tra lại. Nếu hết chuyến, sang bến ở ga Đông, tầng G (`杭州火车东站东广场G层北侧杭州长运公路汽车站`). Nhớ xuống ở trung tâm đón khách, không phải cổng Nam. `浙江省桐乡市乌镇西栅游客服务中心` |
+| **13:45** | **Xe khách từ 城站 đến Tây Sách.** Bến **杭州城站汽车客运站** (`杭州市上城区环城东路12号杭州城站汽车客运站`). Vé ghi **乌镇西栅**, khoảng 35–45 tệ, đi mất khoảng 90 phút. Chốt chuyến **13:45**, dự phòng 14:45. Nên mua trực tiếp ở quầy bằng hộ chiếu, vì ứng dụng nhiều khi chỉ nhận CMND Trung Quốc. Hai bạn đến trước 45 phút. Đây là lịch mẫu, gần ngày đi hãy mua vé và kiểm tra lại. Nếu hết chuyến, sang bến ở ga Đông, tầng G (`杭州火车东站东广场G层北侧杭州长运公路汽车站`). Nhớ xuống ở trung tâm đón khách, không phải cổng Nam. `浙江省桐乡市乌镇西栅游客服务中心` Lưu ý: Mang hộ chiếu bản gốc để mua vé tại quầy và xuống đúng Trung tâm đón khách Tây Sách. |
 | **15:00–22:00** | **Nhận phòng và dạo Tây Sách về đêm.** Wuzhen Guest House đã đặt, gồm vé vào Tây Sách cho hai người. Có thể đi thuyền lúc hoàng hôn, khoảng 60 tệ. Đền Nguyệt Lão và cây Phu Thê là điểm tùy chọn, khoảng 20 tệ. Tối ăn lẩu bò tê cay hai ngăn, dự trù 153 tệ cho thực đơn mẫu. Sau đó dạo phố ăn vặt, thử bánh Kiều Lý Kiều. Tên và địa chỉ quán lẩu chờ xác nhận. `浙江省桐乡市乌镇石佛南路18号西栅景区` |
 
 **Nếu lỡ xe:** Đi tàu từ Hàng Châu Đông đến Đồng Hương, rồi gọi xe từ ga Đồng Hương vào Tây Sách. `桐乡站`
@@ -152,7 +152,7 @@ Nếu trời mưa, hoặc hai bạn muốn dành buổi chiều ở trong nhà, 
 | Thời gian | Hoạt động |
 | --- | --- |
 | **07:45–09:00** | **Từ khu Dự Viên đến Disneyland.** Mua một ly Luckin gần khách sạn cho tỉnh táo. Nên mua vé tàu điện ngầm khứ hồi luôn cho đỡ phải xếp hàng. `上海市浦东新区申迪西路753号上海迪士尼乐园` |
-| **Theo giờ công viên** | **TRON, Zootopia và ILLUMINATE!** Ưu tiên TRON và Zootopia. Sau đó chọn thêm Soaring hoặc Pirates tùy thời gian chờ. Gần ngày đi hãy tra suất chiếu ILLUMINATE!, giờ tàu cuối của tuyến 11 và tuyến cần đổi trên đường về. Hai bạn có thể mang theo đồ ăn nhẹ không cần hâm nóng hay giữ lạnh và không có mùi nồng. Sau show, chừa khoảng 15–20 phút đi bộ ra ga. Nếu lỡ tàu thì gọi Didi, dự trù 80–150 tệ. |
+| **Theo giờ công viên** | **TRON, Zootopia và ILLUMINATE!** Ưu tiên TRON và Zootopia. Sau đó chọn thêm Soaring hoặc Pirates tùy thời gian chờ. Gần ngày đi hãy tra suất chiếu ILLUMINATE!, giờ tàu cuối của tuyến 11 và tuyến cần đổi trên đường về. Hai bạn có thể mang theo đồ ăn nhẹ không cần hâm nóng hay giữ lạnh và không có mùi nồng. Sau show, chừa khoảng 15–20 phút đi bộ ra ga. Nếu lỡ tàu thì gọi Didi, dự trù 80–150 tệ. Lưu ý: Bắt buộc mang hộ chiếu bản gốc để quét vé vào cổng Disneyland. |
 | **22:00** | **Ăn tối khuya tại Zhuguangyu Hot Pot Hall (朱光玉火锅馆 · 人民广场店).** Quán lẩu Trùng Khánh ở 福州路555-1号 (gần ga People's Square cửa 14/15), mở đến 02:00 sáng, sau 22:00 thường không phải xếp hàng lâu. Dự trù ~240 tệ cho hai người. Ăn xong đi Didi ~5 phút về khách sạn. (Dự phòng: 富小馆 hoặc 7-Eleven). `上海市黄浦区福州路555-1号朱光玉火锅馆` |
 
 ---

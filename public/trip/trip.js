@@ -1,10 +1,9 @@
-import { amapActions, mapView } from './trip-map.js';
+import { amapActions, amapLinks, amapRouteLink, mapView } from './trip-map.js';
 
 const workspace = document.querySelector('#workspace');
 const placeCategories = { sight: 'Tham quan', food: 'Ăn uống', hotel: 'Lưu trú', transit: 'Di chuyển' };
 const tabs = {
   'lich-trinh': 'Lịch trình từng ngày',
-  'ban-do': 'Bản đồ chuyến đi',
   'dia-diem': 'Địa điểm đã lưu',
   'an-uong': 'Ăn gì, ở đâu',
   'chi-phi': 'Ngân sách dự kiến',
@@ -18,7 +17,12 @@ const personEstimate = (markdown) => {
   return match ? Number(match[1].replace(/\./g, '')) : null;
 };
 let data;
-let disposeMap;
+let mapDisposers = [];
+
+function clearMaps() {
+  for (const dispose of mapDisposers) dispose?.();
+  mapDisposers = [];
+}
 
 function readStorage(key, fallback) {
   try { return JSON.parse(localStorage.getItem(key)) ?? fallback; }
@@ -219,6 +223,118 @@ function activityIcon(label) {
   return icon;
 }
 
+const routeExtraKeys = {
+  homeinn_hz: ['ve khach san', 'five-star bay'],
+  xinfeng: ['新丰小吃'],
+  qixin: ['齐心老弄堂面馆'],
+  ahma_in77: ['阿嬷手作', 'ah ma handmade'],
+  heytea_in77: ['喜茶', 'heytea'],
+  chagee_hubin: ['chagee'],
+  qiaoliqiao_tea: ['kieu ly kieu'],
+  nanjing_walk: ['nam kinh lo'],
+  molly_daimaru: ['茉莉奶白', 'molly tea'],
+  chagee_nanjing: ['第一百货'],
+  bund: ['ben thuong hai'],
+  xiesanbao_sh: ['xiesanbao', '蟹叁寳'],
+  lujiazui: ['luc gia chuy'],
+  luckin_bund: ['luckin'],
+  dexing: ['德兴面馆', 'duc hung'],
+  cafe_13demarzo: ['an phuc', '13de marzo'],
+  yuyuan_gate1: ['豫园商城1号门', 'cong 1'],
+  nanxiang: ['南翔馒头店'],
+  ahma_yuyuan: ['阿嬷手作', 'ah ma handmade'],
+  sushi_sh: ['lay hanh ly', 've khach san', 'sushi light'],
+};
+
+function shortPinLabel(pin) {
+  const raw = (pin.vi || pin.name || '').split(/[·(/—]/)[0].trim();
+  return raw ? raw.charAt(0).toLocaleUpperCase('vi') + raw.slice(1) : (pin.name || '');
+}
+
+function pinMatchesActivity(activity, pin) {
+  const low = searchable(activity);
+  if (pin.zh && activity.includes(pin.zh)) return true;
+  if (pin.name) {
+    const base = pin.name.split(/[（(·]/)[0].trim();
+    if (base.length >= 2 && activity.includes(base)) return true;
+  }
+  const viBase = (pin.vi || '').split(/[·(/—]/)[0].trim();
+  if (viBase.length >= 4 && low.includes(searchable(viBase))) return true;
+  for (const key of (routeExtraKeys[pin.id] || [])) {
+    if (activity.includes(key) || low.includes(searchable(key))) return true;
+  }
+  return false;
+}
+
+function assignDayRouteLegs(rows, route, pinsById) {
+  if (!route?.length) return rows.map(() => []);
+  const claimedByZh = new Map();
+  let zhCursor = 0;
+  for (let r = 0; r < rows.length; r++) {
+    for (let k = zhCursor; k < route.length; k++) {
+      const pin = pinsById.get(route[k][0]);
+      if (pin?.zh && rows[r].includes(pin.zh)) {
+        claimedByZh.set(k, r);
+        zhCursor = k + 1;
+      }
+    }
+  }
+  const perRow = rows.map(() => []);
+  let cursor = 0;
+  for (let r = 0; r < rows.length; r++) {
+    for (let k = cursor; k < route.length; k++) {
+      if (claimedByZh.has(k) && claimedByZh.get(k) > r) break;
+      const pin = pinsById.get(route[k][0]);
+      if (!pin) continue;
+      if (claimedByZh.get(k) === r || pinMatchesActivity(rows[r], pin)) {
+        const from = k > 0 ? pinsById.get(route[k - 1][0]) : null;
+        perRow[r].push({ k, from, to: pin, mode: route[k][2] || '' });
+        cursor = k + 1;
+      } else if (perRow[r].length > 0 && k > perRow[r].at(-1).k + 1) {
+        break;
+      }
+    }
+  }
+  return perRow;
+}
+
+function amapNavIcon() {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('aria-hidden', 'true');
+  const path = document.createElementNS(svg.namespaceURI, 'path');
+  path.setAttribute('d', 'M3 11.5 21 3l-8.5 18-2.2-7.3L3 11.5Z');
+  svg.append(path);
+  return svg;
+}
+
+function renderCardRoutes(legs) {
+  if (!legs?.length) return null;
+  const modeIcons = { walk: '🚶', car: '🚕', bus: '🚇', ride: '🚲' };
+  const { userAgent, maxTouchPoints } = navigator;
+  const wrap = element('div', null, 'event-routes');
+  for (const { from, to, mode } of legs) {
+    const href = (from && mode && amapRouteLink(from, to, mode, userAgent, maxTouchPoints))
+      || amapLinks(to, userAgent, maxTouchPoints).app;
+    if (!href) continue;
+    const row = element('div', null, 'event-route');
+    const info = element('span', null, 'event-route-info');
+    const modeEl = element('span', modeIcons[mode] || '📍', 'event-route-mode');
+    modeEl.setAttribute('aria-hidden', 'true');
+    const text = from ? shortPinLabel(from) + ' → ' + shortPinLabel(to) : shortPinLabel(to);
+    info.append(modeEl, element('span', text, 'event-route-path'));
+    const btn = element('a', null, 'event-amap-btn');
+    btn.href = href;
+    btn.rel = 'noopener noreferrer';
+    btn.title = from ? 'Mở chỉ đường Amap: ' + text : 'Mở ' + text + ' trên Amap';
+    btn.setAttribute('aria-label', btn.title);
+    btn.append(amapNavIcon());
+    row.append(info, btn);
+    wrap.append(row);
+  }
+  return wrap.childNodes.length ? wrap : null;
+}
+
 function dailyActivities(plan, index, panel) {
   const { title, body } = plan.days[index];
   const lines = body.split('\n');
@@ -232,8 +348,13 @@ function dailyActivities(plan, index, panel) {
   panel.append(context);
   const timeline = element('ol', null, 'timeline');
   let cursor = headerIndex + 2;
-  while (lines[cursor]?.startsWith('|')) {
-    const [time, activity, place, description, price, unit, quantity, note, reference] = cells(lines[cursor++]);
+  const tableLines = [];
+  while (lines[cursor]?.startsWith('|')) tableLines.push(lines[cursor++]);
+  const dayKey = String(7 + index).padStart(2, '0') + '-01';
+  const pinsById = new Map(data.pins.map((pin) => [pin.id, pin]));
+  const rowLegs = assignDayRouteLegs(tableLines, data.routes?.[dayKey], pinsById);
+  for (const [rowIndex, rawLine] of tableLines.entries()) {
+    const [time, activity, place, description, price, unit, quantity, note, reference] = cells(rawLine);
     const item = element('li');
     const info = element('details', null, 'event');
     const lead = /^\*\*([^*]+)\*\*(?:\s*[—–,.:;-]\s*|\s+)(.+)$/.exec(activity);
@@ -244,11 +365,21 @@ function dailyActivities(plan, index, panel) {
     summary.append(activityIcon(label), heading);
     const detail = element('div', null, 'event-body');
     if (place) detail.append(inline(element('p', null, 'event-place'), place));
-    const ideas = [lead?.[2], description, note].filter(Boolean).flatMap((line) => splitIdeas(line, true));
+    let leadText = lead?.[2] || '';
+    let tip = '';
+    const tipMatch = leadText.match(/\s*\*?Lưu ý:\s*(.+?)\*?\s*$/iu);
+    if (tipMatch) {
+      leadText = leadText.slice(0, tipMatch.index).trim();
+      tip = tipMatch[1].trim();
+    }
+    const ideas = [leadText, description, note].filter(Boolean).flatMap((line) => splitIdeas(line, true));
     if (ideas.length > 1) detail.append(bulletList(ideas));
     else if (ideas.length) detail.append(inline(element('p'), ideas[0]));
     if (price && price !== '0' && /^[\d.]+$/.test(price)) detail.append(element('p', 'Dự kiến ' + price + ' ₫' + (unit ? ' / ' + unit : '') + (quantity && Number(quantity) > 1 ? ' × ' + quantity : ''), 'event-price'));
     if (reference) detail.append(inline(element('p', null, 'event-reference'), 'Tham khảo · ' + reference));
+    if (tip) detail.append(inline(element('p', null, 'event-note'), 'Lưu ý: ' + tip));
+    const routesBlock = renderCardRoutes(rowLegs[rowIndex]);
+    if (routesBlock) detail.append(routesBlock);
     if (detail.childNodes.length) {
       info.append(summary, detail);
       item.append(info);
@@ -333,7 +464,21 @@ function schedule(plan) {
   }
   const sights = element('details', null, 'sights-panel');
   sights.append(element('summary', 'Những điểm đáng ghé'), sightsList(plan.sights));
+  const overviewMap = element('details', null, 'disclosure overview-map');
+  const overviewBody = element('div', null, 'overview-map-body');
+  overviewMap.append(element('summary', 'Bản đồ tổng quan toàn chuyến'), overviewBody);
+  let overviewMounted = false;
+  overviewMap.addEventListener('toggle', () => {
+    if (!overviewMap.open) return;
+    if (!overviewMounted) {
+      overviewMounted = true;
+      const dispose = mapView(overviewBody, data.pins, { element, searchable, categories: placeCategories, routes: data.routes });
+      mapDisposers.push(dispose);
+    }
+  });
   workspace.append(itinerary,
+    overviewMap,
+    disclosure('Di chuyển cho 2 người', plan.transport),
     disclosure('4 trải nghiệm không nên bỏ lỡ', plan.highlights),
     sights);
 }
@@ -965,14 +1110,9 @@ function render() {
     if (link.hash === '#' + tab) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   }
-  disposeMap?.();
-  disposeMap = undefined;
+  clearMaps();
   workspace.replaceChildren(element('h2', tabs[tab]));
   if (tab === 'lich-trinh') schedule(plan);
-  if (tab === 'ban-do') {
-    disposeMap = mapView(workspace, data.pins, { element, searchable, categories: placeCategories, routes: data.routes });
-    workspace.append(disclosure('Di chuyển cho 2 người', plan.transport));
-  }
   if (tab === 'dia-diem') places(plan);
   if (tab === 'an-uong') workspace.append(foodMenuCards());
   if (tab === 'chi-phi') budget(plan);
