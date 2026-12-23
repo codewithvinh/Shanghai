@@ -581,11 +581,44 @@ function places(plan) {
       }, 2200);
     });
     address.append(chinese, copy, feedback);
+    if (pin.didi) {
+      const didi = element('div', null, 'pin-didi');
+      didi.append(element('p', 'Gọi Didi · điểm đến', 'pin-meta'));
+      const copyDidi = (label, value) => {
+        const button = element('button', label, 'address-copy didi-copy');
+        button.type = 'button';
+        button.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(value);
+            button.textContent = 'Đã sao chép ✓';
+          } catch {
+            const field = element('textarea');
+            field.value = value;
+            field.style.position = 'fixed';
+            field.style.opacity = '0';
+            document.body.append(field);
+            field.select();
+            document.execCommand('copy');
+            field.remove();
+            button.textContent = 'Đã sao chép ✓';
+          }
+          setTimeout(() => { button.textContent = label; }, 2200);
+        });
+        return button;
+      };
+      didi.append(
+        copyDidi('🚕 Ưu tiên · Khách sạn', pin.didi.hotel),
+        copyDidi('📍 Dự phòng · Yongjin Plaza', pin.didi.building),
+        copyDidi('💬 Gửi lời nhắn cho tài xế', pin.didi.instruction)
+      );
+      didi.append(element('p', 'Nếu tìm khách sạn không ra đúng điểm đón, chọn Yongjin Plaza và xuống tại lối vào tầng 1.', 'pin-didi-note'));
+      info.append(didi);
+    }
     actions.append(...amapActions(pin));
     info.append(element('p', categories[pin.group] || 'Địa điểm', 'pin-meta'), element('h3', pin.vi), address, actions);
     card.append(info);
     cards.append(card);
-    return { card, group: pin.group, search: searchable([pin.vi, pin.name, pin.zh, categories[pin.group]].join(' ')) };
+    return { card, group: pin.group, search: searchable([pin.vi, pin.name, pin.zh, pin.didi?.hotel, pin.didi?.building, categories[pin.group]].join(' ')) };
   });
   const count = element('p', null, 'result-count');
   count.setAttribute('role', 'status');
