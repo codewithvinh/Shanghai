@@ -4,8 +4,9 @@ var PINS = window.PINS = {
     group: "hotel",
     k: "khách sạn Hàng Châu · 08–10/01 · 2 đêm",
     vi: "Five-Star Bay Hotel (Hangzhou West Lake Hubin Yongjin Plaza)",
-    name: "五星湾酒店(杭州西湖湖滨涌金广场店)",
+    name: "Wuxingwan Hotel (West Lake Hangzhou Hubin Yongjin Plaza Branch)",
     zh: "浙江杭州上城区延安路135号涌金广场5楼",
+    amap: "https://surl.amap.com/8FzIYCSw0Ur",
     tel: "+86-17366636580",
     img: "img/sight-westlake.jpg",
     lat: "30.246850", lng: "120.163650"
