@@ -37,7 +37,7 @@ var PINS = window.PINS = {
   pvg: { group: "transit", k: "Sân bay", vi: "sân bay Phố Đông, nhà ga 2", name: "上海浦东国际机场T2", zh: "上海浦东国际机场T2航站楼", img: "img/transit-pvg.jpg", lat: "31.144343", lng: "121.808273" },
   hongqiao_hub: { group: "transit", k: "Xuống bus đêm", vi: "Trung tâm giao thông Hồng Kiều Đông", name: "虹桥枢纽东交通中心", zh: "上海市闵行区虹桥枢纽东交通中心", img: "img/transit-pvg.jpg", lat: "31.193464", lng: "121.326675" },
   hongqiao_station: { group: "transit", k: "Ga tàu", vi: "Ga Hồng Kiều", name: "上海虹桥站", zh: "上海虹桥站", img: "img/transit-pvg.jpg", lat: "31.193964", lng: "121.320081" },
-  hz_east: { group: "transit", k: "Ga tàu 08/01", vi: "Hàng Châu Đông", name: "杭州东站", zh: "杭州东站", img: "img/sight-westlake.jpg", lat: "30.291167", lng: "120.212494" },
+  hz_east: { group: "transit", k: "G3059 · 08/01 · đến 08:32", vi: "Hàng Châu Đông", name: "杭州东站", zh: "杭州东站", img: "img/sight-westlake.jpg", lat: "30.291167", lng: "120.212494" },
   hz_chengzhan_bus: {
     group: "transit", k: "10/01 lên xe khách", vi: "Bến 城站 (gần KS)",
     name: "杭州城站汽车客运站", zh: "杭州市上城区环城东路12号杭州城站汽车客运站",
