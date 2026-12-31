@@ -1774,3 +1774,90 @@ input, textarea, select { background-color: var(--input-bg); color: var(--ink); 
     height: 13px;
   }
 }
+
+
+/* Day card layout refresh: keep the app's existing SVG icon family. */
+.itinerary .itinerary-activities > .day-summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 30px;
+  grid-template-areas: "header map" "route route";
+  align-items: start;
+  column-gap: 10px;
+  row-gap: 14px;
+  padding: 16px;
+}
+.itinerary .day-summary-header {
+  grid-area: header;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.itinerary .day-summary-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #334c70;
+  border-radius: 9px;
+  color: #93bfff;
+  background: #1b2c47;
+}
+.itinerary .day-summary-icon svg { width: 21px; height: 21px; }
+.itinerary .day-summary-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+.itinerary .day-summary-copy strong {
+  order: 0;
+  font-size: 21px;
+  font-weight: 750;
+  line-height: 1.2;
+}
+.itinerary .day-summary-copy small {
+  order: 1;
+  font-size: 14px;
+  color: #a9b4c7;
+}
+.itinerary .day-summary-route {
+  grid-area: route;
+  display: block;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  color: #a9b4c7;
+  font-size: 15px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.itinerary .itinerary-activities > .day-summary .day-amap-btn {
+  grid-area: map;
+  justify-self: end;
+  align-self: center;
+  margin: 6px 0 0;
+}
+.itinerary .itinerary-activities > .day-summary::after {
+  content: "⌄";
+  inset: auto 14px 12px auto;
+  font-size: 17px;
+  color: #a9b4c7;
+}
+.itinerary .itinerary-activities[open] > .day-summary::after {
+  content: "⌃";
+  color: var(--blue);
+}
+.itinerary .itinerary-activities > .day-summary {
+  padding-bottom: 42px;
+}
+@media (min-width: 600px) {
+  .itinerary .itinerary-activities > .day-summary { padding: 20px 24px 44px; }
+  .itinerary .day-summary-copy strong { font-size: 23px; }
+}
+@media (max-width: 380px) {
+  .itinerary .itinerary-activities > .day-summary { padding: 14px 12px 40px; }
+  .itinerary .day-summary-header { gap: 10px; }
+  .itinerary .day-summary-icon { flex-basis: 40px; width: 40px; height: 40px; }
+}
