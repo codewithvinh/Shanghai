@@ -437,6 +437,8 @@ function communicationIcon(kind) {
   const paths = {
     volume: 'M11 5 6 9H3v6h3l5 4V5Zm4 4a5 5 0 0 1 0 6m3-9a9 9 0 0 1 0 12',
     copy: 'M8 8V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-3M5 8h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2Z',
+    chat: 'M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.4a2.5 2.5 0 0 1-1-2.1v-7Z',
+    close: 'M6 6l12 12M18 6 6 18',
   };
   path.setAttribute('d', paths[kind]);
   path.setAttribute('fill', 'none');
@@ -455,11 +457,17 @@ function openCommunicationDialog(type, destination) {
   const title = element('h3', phrase.title);
   title.id = 'communication-title';
   dialog.setAttribute('aria-labelledby', title.id);
-  const close = element('button', 'Đóng');
+  const close = element('button', null, 'communication-close');
   close.type = 'button';
+  close.setAttribute('aria-label', 'Đóng hộp thoại');
+  close.append(communicationIcon('close'));
   close.addEventListener('click', () => dialog.close());
+  const heading = element('div', null, 'communication-heading');
+  const headingIcon = element('span', null, 'communication-heading-icon');
+  headingIcon.append(communicationIcon('chat'));
+  heading.append(headingIcon, title);
   const header = element('div', null, 'food-menu-header');
-  header.append(title, close);
+  header.append(heading, close);
 
   const body = element('div', null, 'communication-body');
   const chinese = element('section', null, 'communication-phrase');
@@ -540,8 +548,9 @@ function openCommunicationDialog(type, destination) {
 function communicationButton(text, destination) {
   const type = communicationScenario(text);
   if (!type) return null;
-  const button = element('button', '🗣️', 'event-communication-btn');
+  const button = element('button', null, 'event-communication-btn');
   button.type = 'button';
+  button.append(communicationIcon('chat'));
   button.setAttribute('aria-haspopup', 'dialog');
   button.setAttribute('aria-label', 'Mở câu giao tiếp tiếng Trung');
   button.addEventListener('click', () => openCommunicationDialog(type, destination));
