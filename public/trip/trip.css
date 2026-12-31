@@ -757,3 +757,289 @@ progress.is-over::-moz-progress-bar { background: var(--danger) }
 .communication-controls button { min-height: 42px; padding-inline: 13px; border-color: var(--blue) !important; color: var(--on-accent) !important; background: var(--blue) !important; font-weight: 700; }
 .communication-status { min-height: 1.3em; margin: 0; color: var(--muted); font-size: 12px; }
 .communication-status:empty { display: none; }
+
+
+/* Global itinerary timeline: one shared rail, aligned nodes and consistent cards. */
+.itinerary {
+  --rail-offset: 12px;
+  --stage-inset: 36px;
+  position: relative;
+  isolation: isolate;
+  padding-bottom: 10px;
+}
+.itinerary::before {
+  inset: 14px auto 10px var(--rail-offset);
+  z-index: 0;
+  border-inline-start: 2px solid var(--rail);
+  opacity: .95;
+}
+.itinerary-stage {
+  position: relative;
+  min-width: 0;
+  padding-inline-start: var(--stage-inset);
+}
+.itinerary-stage h3,
+.itinerary-date { min-width: 0; overflow-wrap: anywhere }
+.itinerary-stage h3::before,
+.itinerary-date::before {
+  inset-block-start: .7em;
+  inset-inline-start: calc(var(--rail-offset) - var(--stage-inset));
+  z-index: 2;
+  transform: translate(-50%, -50%);
+  border: 2px solid var(--surface);
+  box-shadow: 0 0 0 2px var(--rail);
+}
+.itinerary-stage h3::before { width: 15px; height: 15px }
+.itinerary-date::before { width: 11px; height: 11px }
+.itinerary-stage h3[data-state="completed"]::before,
+.itinerary-date[data-state="completed"]::before {
+  background: var(--success-ink);
+  box-shadow: 0 0 0 2px var(--success-line);
+}
+.itinerary-stage h3[data-state="active"]::before,
+.itinerary-date[data-state="active"]::before {
+  background: var(--blue);
+  box-shadow: 0 0 0 4px var(--blue-soft);
+}
+.itinerary-stage h3[data-state="upcoming"]::before,
+.itinerary-date[data-state="upcoming"]::before {
+  background: var(--marker-muted);
+  box-shadow: 0 0 0 2px var(--rail);
+}
+.itinerary-day { position: relative; min-width: 0 }
+.booking-card {
+  position: relative;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.booking-card::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  inset-block-start: 17px;
+  inset-inline-start: calc(var(--rail-offset) - var(--stage-inset) - 7px);
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--surface);
+  border-radius: 50%;
+  background: var(--marker-muted);
+  box-shadow: 0 0 0 2px var(--rail);
+}
+.booking-card[data-state="completed"]::before {
+  background: var(--success-ink);
+  box-shadow: 0 0 0 2px var(--success-line);
+}
+.booking-card[data-state="active"]::before {
+  background: var(--blue);
+  box-shadow: 0 0 0 4px var(--blue-soft);
+}
+.booking-card[data-state="upcoming"]::before { background: var(--marker-muted) }
+
+.itinerary-activity-list {
+  min-width: 0;
+  padding-inline: 0;
+}
+.itinerary-activity-list .timeline {
+  position: relative;
+  margin-inline-start: calc(var(--rail-offset) - var(--stage-inset));
+  padding: 0;
+  min-width: 0;
+  gap: 12px;
+}
+.itinerary-activity-list .timeline > li {
+  position: relative;
+  min-width: 0;
+  padding-inline-start: 27px;
+}
+.itinerary-activity-list .timeline > li::before {
+  inset: 28px auto auto -7px;
+  z-index: 2;
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--surface);
+  background: var(--marker-muted);
+  box-shadow: 0 0 0 2px var(--rail);
+}
+.itinerary-activity-list .timeline > li::after { display: none }
+.itinerary-activity-list .timeline > li[data-state="completed"]::before {
+  background: var(--success-ink);
+  box-shadow: 0 0 0 2px var(--success-line);
+}
+.itinerary-activity-list .timeline > li[data-state="active"]::before {
+  background: var(--blue);
+  box-shadow: 0 0 0 4px var(--blue-soft);
+}
+.itinerary-activity-list .timeline > li[data-state="upcoming"]::before {
+  background: var(--marker-muted);
+  box-shadow: 0 0 0 2px var(--rail);
+}
+.event,
+.event-plain {
+  min-width: 0;
+  overflow: visible;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  box-shadow: 0 3px 12px #17253a0c;
+}
+.event summary,
+.event-plain {
+  min-height: 62px;
+  min-width: 0;
+  grid-template-columns: 38px minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  padding: 10px 46px 10px 11px;
+}
+.event summary { position: relative }
+.event-heading { min-width: 0; gap: 3px }
+.event-heading time { white-space: nowrap }
+.event-title { min-width: 0; overflow-wrap: anywhere; word-break: normal }
+.event-icon { width: 38px; height: 38px; flex: 0 0 38px }
+.event summary::after {
+  top: 50%;
+  right: 9px;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  transform: translateY(-50%);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--blue-soft);
+  color: var(--blue);
+  font-size: 19px;
+  line-height: 1;
+}
+.event[open] > summary::after {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: var(--on-accent);
+}
+.event-body {
+  min-width: 0;
+  padding: 0 12px 13px;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+.event-body :is(p, li, a, strong, code),
+.booking-card :is(h4, p, span, strong, a) {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+.event-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  margin-top: 10px;
+}
+.event-actions .event-routes {
+  flex: 1 1 190px;
+  min-width: min(100%, 190px);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.event-route { min-width: 0; gap: 8px }
+.event-route-info { min-width: 0; flex: 1 1 auto }
+.event-route-path { min-width: 0; overflow-wrap: anywhere }
+.event-amap-btn,
+.day-amap-btn,
+.event-communication-btn {
+  display: inline-flex;
+  flex: 0 0 38px;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  min-width: 38px;
+  height: 38px;
+  min-height: 38px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  line-height: 1;
+  white-space: nowrap;
+}
+.event-communication-btn {
+  margin: 0;
+  background: var(--blue-soft);
+  color: var(--blue);
+  font-size: 17px;
+}
+.event-amap-btn svg,
+.day-amap-btn svg { width: 17px; height: 17px }
+.booking-footer {
+  min-width: 0;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.booking-footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  white-space: nowrap;
+}
+.itinerary-activities > .day-summary {
+  min-width: 0;
+  flex-wrap: nowrap;
+}
+.itinerary-activities > .day-summary .day-amap-btn {
+  flex: 0 0 38px;
+  width: 38px;
+  min-width: 38px;
+  height: 38px;
+  min-height: 38px;
+}
+.day-summary-copy,
+.day-summary-route { min-width: 0; overflow-wrap: anywhere }
+.itinerary :is(.event-price, .event-reference, .event-note, .booking-address, .booking-benefit) {
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+.itinerary :is(code, .sight-chip, .event-price) { max-width: 100% }
+.itinerary .sight-chip {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+.itinerary .event-price { font-variant-numeric: tabular-nums }
+.itinerary :is(.event, .event-plain, .booking-card, .itinerary-activities) { scroll-margin-bottom: var(--dock-space) }
+
+/* Bottom navigation stays crisp and never covers the last itinerary card. */
+.workspace { padding-bottom: calc(136px + env(safe-area-inset-bottom, 0px)) }
+.nav {
+  border: 1.5px solid color-mix(in srgb, var(--line) 72%, var(--muted));
+  background: color-mix(in srgb, var(--surface) 94%, transparent);
+  box-shadow: 0 8px 28px #101d2e30, 0 1px 0 #ffffff40 inset;
+}
+.nav a { min-width: 0; transition: background .16s ease, color .16s ease }
+.nav a[aria-current] {
+  background: var(--blue);
+  color: var(--on-accent);
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--blue) 24%, transparent);
+}
+.nav a[aria-current] svg { stroke-width: 2 }
+.nav a span { max-width: 100%; overflow: hidden; text-overflow: ellipsis }
+@media (max-width: 680px) {
+  .itinerary { --rail-offset: 10px; --stage-inset: 29px }
+  .itinerary-activity-list .timeline > li { padding-inline-start: 25px }
+  .event summary, .event-plain { grid-template-columns: 36px minmax(0,1fr); gap: 8px; padding-inline-start: 9px; padding-inline-end: 43px }
+  .event-icon { width: 36px; height: 36px; flex-basis: 36px }
+  .event-actions { gap: 7px }
+  .event-actions .event-routes { flex-basis: 100%; min-width: 0 }
+  .workspace { padding-bottom: calc(142px + env(safe-area-inset-bottom, 0px)) }
+}
+@media (max-width: 420px) {
+  .itinerary { --rail-offset: 9px; --stage-inset: 27px }
+  .itinerary-activity-list .timeline > li { padding-inline-start: 24px }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nav a { transition: none }
+}
