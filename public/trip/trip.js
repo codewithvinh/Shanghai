@@ -428,6 +428,26 @@ function communicationCopy(type, destination) {
   return phrases[type];
 }
 
+function communicationIcon(kind) {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('aria-hidden', 'true');
+  svg.setAttribute('focusable', 'false');
+  const path = document.createElementNS(svg.namespaceURI, 'path');
+  const paths = {
+    volume: 'M11 5 6 9H3v6h3l5 4V5Zm4 4a5 5 0 0 1 0 6m3-9a9 9 0 0 1 0 12',
+    copy: 'M8 8V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-3M5 8h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2Z',
+  };
+  path.setAttribute('d', paths[kind]);
+  path.setAttribute('fill', 'none');
+  path.setAttribute('stroke', 'currentColor');
+  path.setAttribute('stroke-width', '1.8');
+  path.setAttribute('stroke-linecap', 'round');
+  path.setAttribute('stroke-linejoin', 'round');
+  svg.append(path);
+  return svg;
+}
+
 function openCommunicationDialog(type, destination) {
   const phrase = communicationCopy(type, destination);
   if (!phrase) return;
@@ -440,18 +460,22 @@ function openCommunicationDialog(type, destination) {
   close.addEventListener('click', () => dialog.close());
   const header = element('div', null, 'food-menu-header');
   header.append(title, close);
+
   const body = element('div', null, 'communication-body');
   const chinese = element('section', null, 'communication-phrase');
-  chinese.append(element('span', 'TIẾNG TRUNG · 中文', 'communication-label'));
-  chinese.append(element('p', phrase.zh, 'communication-chinese'));
+  const chineseHeading = element('div', null, 'communication-phrase-heading');
+  chineseHeading.append(element('span', 'TIẾNG TRUNG · 中文', 'communication-label'));
   const controls = element('div', null, 'communication-controls');
   const status = element('p', '', 'communication-status');
   status.setAttribute('role', 'status');
-  const speak = element('button', '🔊 Nghe tiếng Trung');
+  const speak = element('button', null, 'action-button-compact communication-action');
   speak.type = 'button';
+  speak.append(communicationIcon('volume'), element('span', 'Đọc'));
+  speak.setAttribute('aria-label', 'Đọc tiếng Trung');
   speak.addEventListener('click', () => {
     if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) {
       status.textContent = 'Thiết bị hoặc trình duyệt chưa hỗ trợ đọc tiếng Trung; anh có thể dùng nút sao chép.';
+      speak.classList.remove('is-speaking');
       return;
     }
     window.speechSynthesis.cancel();
@@ -461,20 +485,32 @@ function openCommunicationDialog(type, destination) {
     const voices = window.speechSynthesis.getVoices();
     const chineseVoice = voices.find((voice) => /^zh-CN/i.test(voice.lang)) || voices.find((voice) => /^zh/i.test(voice.lang));
     if (chineseVoice) utterance.voice = chineseVoice;
+    speak.classList.add('is-speaking');
+    status.textContent = 'Đang đọc…';
+    utterance.onend = () => {
+      speak.classList.remove('is-speaking');
+      status.textContent = 'Đã đọc xong.';
+    };
+    utterance.onerror = () => {
+      speak.classList.remove('is-speaking');
+      status.textContent = 'Không phát được giọng đọc trên thiết bị này.';
+    };
     window.speechSynthesis.speak(utterance);
-    status.textContent = 'Đang đọc tiếng Trung…';
-    utterance.onend = () => { status.textContent = 'Đã đọc xong.'; };
-    utterance.onerror = () => { status.textContent = 'Không phát được giọng đọc trên thiết bị này.'; };
   });
-  const copy = element('button', 'Sao chép tiếng Trung');
+
+  const copy = element('button', null, 'action-button-compact communication-action');
   copy.type = 'button';
+  copy.append(communicationIcon('copy'), element('span', 'Sao chép'));
+  copy.setAttribute('aria-label', 'Sao chép tiếng Trung');
   copy.addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(phrase.zh);
+      copy.classList.add('is-copied');
       status.textContent = 'Đã sao chép câu tiếng Trung.';
     } catch {
-      const input = element('textarea');
+      const input = element('textarea', null, 'communication-fallback');
       input.value = phrase.zh;
+      input.setAttribute('aria-label', 'Câu tiếng Trung để sao chép thủ công');
       body.append(input);
       input.focus();
       input.select();
@@ -482,10 +518,13 @@ function openCommunicationDialog(type, destination) {
     }
   });
   controls.append(speak, copy);
+  chineseHeading.append(controls);
+  chinese.append(chineseHeading, element('p', phrase.zh, 'communication-chinese'));
+
   const vietnamese = element('section', null, 'communication-phrase');
   vietnamese.append(element('span', 'TIẾNG VIỆT · Ý NGHĨA', 'communication-label'));
   vietnamese.append(element('p', phrase.vi, 'communication-vietnamese'));
-  body.append(chinese, controls, vietnamese, status);
+  body.append(chinese, vietnamese, status);
   dialog.append(header, body);
   dialog.addEventListener('click', (event) => {
     if (event.target === dialog) dialog.close();
@@ -509,6 +548,29 @@ function communicationButton(text, destination) {
   return button;
 }
 
+function timelineState(dayIndex, timeRange = '') {
+  const now = new Date();
+  const day = new Date(2027, 0, 7 + dayIndex);
+  const dayStart = new Date(day);
+  dayStart.setHours(0, 0, 0, 0);
+  const dayEnd = new Date(day);
+  dayEnd.setHours(23, 59, 59, 999);
+  if (now < dayStart) return 'upcoming';
+  if (now > dayEnd) return 'completed';
+
+  const clocks = [...String(timeRange).matchAll(/(?:^|\\D)(\\d{1,2}):(\\d{2})(?!\\d)/g)]
+    .map((match) => [Number(match[1]), Number(match[2])]);
+  if (!clocks.length) return 'active';
+  const start = new Date(day);
+  start.setHours(...clocks[0], 0, 0);
+  const end = new Date(day);
+  end.setHours(...(clocks.at(-1) || clocks[0]), 59, 999);
+  if (end < start) end.setDate(end.getDate() + 1);
+  if (now < start) return 'upcoming';
+  if (now <= end) return 'active';
+  return 'completed';
+}
+
 function dailyActivities(plan, index, panel) {
   const { body } = plan.days[index];
   const lines = body.split('\n');
@@ -528,6 +590,7 @@ function dailyActivities(plan, index, panel) {
   for (const [rowIndex, rawLine] of tableLines.entries()) {
     const [time, activity, place, description, price, unit, quantity, note, reference] = cells(rawLine);
     const item = element('li');
+    item.dataset.state = timelineState(index, time);
     const info = element('details', null, 'event');
     const lead = /^\*\*([^*]+)\*\*(?:\s*[—–,.:;-]\s*|\s+)(.+)$/.exec(activity);
     const label = lead ? lead[1].replace(/[.,:;]$/, '') : activity;
@@ -551,11 +614,15 @@ function dailyActivities(plan, index, panel) {
     if (reference) detail.append(inline(element('p', null, 'event-reference'), 'Tham khảo · ' + reference));
     if (tip) detail.append(inline(element('p', null, 'event-note'), 'Lưu ý: ' + tip));
     const routesBlock = renderCardRoutes(rowLegs[rowIndex]);
-    if (routesBlock) detail.append(routesBlock);
     const destinationPin = rowLegs[rowIndex]?.at(-1)?.to;
     const destination = destinationPin?.zh || destinationPin?.name || '';
     const communication = communicationButton([activity, place, leadText, description, note].filter(Boolean).join(' '), destination);
-    if (communication) detail.append(communication);
+    if (routesBlock || communication) {
+      const actions = element('div', null, 'event-actions');
+      if (routesBlock) actions.append(routesBlock);
+      if (communication) actions.append(communication);
+      detail.append(actions);
+    }
     if (detail.childNodes.length) {
       info.append(summary, detail);
       item.append(info);
@@ -619,14 +686,21 @@ function schedule(plan) {
   const dates = new Intl.DateTimeFormat('vi-VN', { weekday: 'long', year: 'numeric', month: 'numeric', day: 'numeric', timeZone: 'UTC' });
   for (const stop of stops) {
     const stage = element('section', null, 'itinerary-stage');
-    stage.append(element('h3', stop.title));
+    const stageHeading = element('h3', stop.title);
+    stageHeading.dataset.state = timelineState(stop.days[0]);
+    stage.append(stageHeading);
     for (const [position, index] of stop.days.entries()) {
       const day = element('div', null, 'itinerary-day');
       const date = new Date(Date.UTC(2027, 0, 7 + index));
       const label = element('time', dates.format(date), 'itinerary-date');
       label.dateTime = date.toISOString().slice(0, 10);
+      label.dataset.state = timelineState(index);
       day.append(label);
-      if (position === 0) day.append(bookingCard(stop));
+      if (position === 0) {
+        const booking = bookingCard(stop);
+        booking.dataset.state = timelineState(index);
+        day.append(booking);
+      }
       if (plan.days[index]) {
         const activities = element('details', null, 'itinerary-activities');
         const panel = element('div', null, 'itinerary-activity-list');
