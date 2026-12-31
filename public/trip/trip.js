@@ -205,6 +205,7 @@ function sightsList(content) {
 }
 
 const activityIcons = [
+  [/^(?:phòng chờ|lounge)/iu, 'armchair', 'sight'],
   [/^(?:VJ\d+|nhập cảnh|lấy hành lý.*sân bay)/iu, 'plane', 'air'],
   [/^(?:xe buýt|xe khách)/iu, 'bus', 'bus'],
   [/^(?:(?:đi |chờ )?tàu|từ Nam Kinh Đông)/iu, 'train', 'rail'],
@@ -225,6 +226,7 @@ const lineIconPaths = {
   coffee: 'M5 8h12v8a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V8Zm12 2h2a2 2 0 1 1 0 4h-2M8 3v2m4-2v2',
   tree: 'm12 3 4 5h-2l4 5h-4l3 4H7l3-4H6l4-5H8l4-5Zm0 14v4',
   camera: 'M4 7h3l2-2h6l2 2h3v12H4V7Zm8 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z',
+  armchair: 'M5 11V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4M5 11a2 2 0 0 0-2 2v4h18v-4a2 2 0 0 0-2-2M6 17v3m12-3v3M5 11h14',
   walk: 'M13 5a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM9 21l2-6-3-3 2-5 4 2 3 4 3 1M10 8 7 12l-3 2m8 1 4 2 1 4',
   bike: 'M5 17a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm14 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM5 14l4-7h4l3 7H9l3-5m1-2h3',
   pin: 'M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Zm-5 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z',
@@ -350,7 +352,7 @@ function renderCardRoutes(legs, communication = null) {
   }).filter(Boolean);
   if (!validLegs.length && !communication) return null;
 
-  const modeIcons = { walk: 'walk', car: 'car', bus: 'train', ride: 'bike' };
+  const modeIcons = { walk: 'walk', car: 'car', bus: 'bus', ride: 'bike' };
   const wrap = element('div', null, 'event-routes');
   const rows = validLegs.length ? validLegs : [{ communicationOnly: true }];
   for (const [index, leg] of rows.entries()) {
