@@ -1712,8 +1712,8 @@ input, textarea, select { background-color: var(--input-bg); color: var(--ink); 
   box-shadow: none;
 }
 .itinerary .itinerary-activities > .day-summary .day-amap-btn svg {
-  width: 16px;
-  height: 16px;
+  width: 14px;
+  height: 14px;
 }
 .itinerary .itinerary-activity-list {
   padding: 12px 10px 10px;
@@ -1769,4 +1769,8 @@ input, textarea, select { background-color: var(--input-bg); color: var(--ink); 
   .itinerary .event-icon-inline { flex-basis: 15px; width: 15px; height: 15px; }
   .itinerary .event-icon-inline svg,
   .itinerary .event-route-mode svg { flex-basis: 14px; width: 14px; height: 14px; }
+  .itinerary .itinerary-activities > .day-summary .day-amap-btn svg {
+    width: 13px;
+    height: 13px;
+  }
 }
