@@ -736,3 +736,24 @@ progress.is-over::-moz-progress-bar { background: var(--danger) }
 .excel-dialog-body input { width: 100%; max-width: 100%; padding: 8px; border: 1px solid var(--rail); border-radius: 10px; background: var(--input-bg); font-size: var(--text-detail); }
 .excel-dialog-body button:not(:disabled) { color: var(--on-accent); background: var(--blue); border-color: var(--blue); }
 .excel-status { font-size: var(--text-detail); color: var(--muted); overflow-wrap: anywhere; }
+
+/* Contextual Chinese communication cards and voice playback. */
+.event-communication-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 38px; margin-top: 10px; padding: 7px 12px;
+  border: 1px solid var(--line); border-radius: 11px;
+  background: var(--blue-soft); color: var(--blue); font: inherit;
+  font-size: 13px; font-weight: 700; cursor: pointer;
+}
+.event-communication-btn:hover { border-color: var(--blue); }
+.communication-dialog { width: min(620px, calc(100% - 20px)); }
+.communication-body { display: grid; gap: 12px; padding: 8px 16px 18px; overflow-y: auto; }
+.communication-phrase { padding: 13px; border: 1px solid var(--line); border-radius: 13px; background: var(--paper); }
+.communication-label { display: block; margin-bottom: 7px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .06em; }
+.communication-chinese,.communication-vietnamese { margin: 0; line-height: 1.75; overflow-wrap: anywhere; }
+.communication-chinese { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; font-size: 18px; font-weight: 650; }
+.communication-vietnamese { font-size: 15px; }
+.communication-controls { display: flex; flex-wrap: wrap; gap: 8px; }
+.communication-controls button { min-height: 42px; padding-inline: 13px; border-color: var(--blue) !important; color: var(--on-accent) !important; background: var(--blue) !important; font-weight: 700; }
+.communication-status { min-height: 1.3em; margin: 0; color: var(--muted); font-size: 12px; }
+.communication-status:empty { display: none; }
