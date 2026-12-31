@@ -374,6 +374,141 @@ function dayCardSummary(plan, index) {
   return summary;
 }
 
+
+function communicationScenario(text) {
+  const value = text.toLowerCase();
+  if (/(didi|滴滴|taxi|出租车|打车|叫车|司机)/i.test(value)) return 'ride';
+  if (/(khách sạn|nhận phòng|trả phòng|酒店|入住|退房)/i.test(value)) return 'hotel';
+  if (/(vé tàu|vé xe|tàu cao tốc|xe khách|火车票|车票|客运站|候车)/i.test(value)) return 'transport-ticket';
+  if (/(mua vé|vé vào|vé tham quan|vé người lớn|ticket|门票|购票|售票)/i.test(value)) return 'admission';
+  if (/(ăn sáng|ăn trưa|ăn tối|ăn ở|nhà hàng|quán |mì |lẩu|cơm cua|trà sữa|餐厅|点餐|菜单|用餐)/i.test(value)) return 'food';
+  if (/(mua quà|mua sắm|mua |cửa hàng|tiệm |shop|购物|买东西|护手霜|茶叶|纪念品)/i.test(value)) return 'shopping';
+  if (/(ga |bến |sân bay|đổi tuyến|lên tàu|xuống tàu|火车站|汽车站|机场|站台|换乘)/i.test(value)) return 'station';
+  return null;
+}
+
+function communicationCopy(type, destination) {
+  const phrases = {
+    ride: {
+      title: 'Gọi xe Didi / trao đổi với tài xế',
+      zh: '师傅您好，麻烦您送我们到' + (destination || '这个目的地') + '，请尽量停在方便上下车的入口附近，我们一共两位乘客，谢谢！',
+      vi: 'Chào anh tài xế, phiền anh chở chúng tôi đến ' + (destination || 'địa điểm này') + ' và vui lòng dừng ở khu vực lối vào thuận tiện lên xuống xe; chúng tôi có hai hành khách, cảm ơn anh!',
+    },
+    hotel: {
+      title: 'Nhận phòng / trao đổi với khách sạn',
+      zh: '您好，我们已经预订了今天入住的房间，一共两位客人，请问现在可以办理入住吗？如果需要的话，我们可以出示护照和预订确认信息，谢谢！',
+      vi: 'Xin chào, chúng tôi đã đặt phòng nhận hôm nay cho hai khách; xin hỏi hiện tại chúng tôi có thể làm thủ tục nhận phòng chưa? Nếu cần, chúng tôi có thể xuất trình hộ chiếu và xác nhận đặt phòng, cảm ơn!',
+    },
+    'transport-ticket': {
+      title: 'Mua vé tàu / xe khách',
+      zh: '您好，我们两位想购买前往' + (destination || '目的地') + '的车票，请问今天还有合适的班次吗，票价是多少，应该在哪里候车？谢谢！',
+      vi: 'Xin chào, hai chúng tôi muốn mua vé đi ' + (destination || 'điểm đến') + '; xin hỏi hôm nay còn chuyến phù hợp không, giá vé bao nhiêu và chúng tôi cần chờ xe ở đâu? Cảm ơn!',
+    },
+    admission: {
+      title: 'Mua vé tham quan',
+      zh: '您好，我们两位想购买今天的成人门票，请问可以在现场购票吗，两张票一共多少钱，是否需要出示护照？谢谢！',
+      vi: 'Xin chào, hai chúng tôi muốn mua vé người lớn tham quan hôm nay; xin hỏi có thể mua vé trực tiếp tại đây không, tổng giá hai vé là bao nhiêu và có cần xuất trình hộ chiếu không? Cảm ơn!',
+    },
+    food: {
+      title: 'Vào quán / gọi món',
+      zh: '您好，我们两位想在这里用餐，请问现在还有两个人的座位吗，可以给我们看一下菜单并推荐几道店里的招牌菜吗？谢谢！',
+      vi: 'Xin chào, hai chúng tôi muốn dùng bữa tại đây; xin hỏi hiện còn bàn cho hai người không, anh/chị có thể cho chúng tôi xem thực đơn và gợi ý vài món đặc trưng của quán được không? Cảm ơn!',
+    },
+    shopping: {
+      title: 'Mua sắm / hỏi giá',
+      zh: '您好，请问这个商品多少钱？如果我们买两件或多件，价格可以优惠一些吗？方便的话，也请您介绍一下规格和区别，谢谢！',
+      vi: 'Xin chào, món hàng này giá bao nhiêu? Nếu chúng tôi mua hai món hoặc nhiều hơn thì cửa hàng có thể giảm giá một chút không? Nếu tiện, vui lòng giới thiệu thêm quy cách và điểm khác nhau giữa các loại, cảm ơn!',
+    },
+    station: {
+      title: 'Hỏi đường trong nhà ga / sân bay',
+      zh: '您好，我们要去' + (destination || '乘车地点') + '，请问应该从哪个入口进去、在哪里检票或候车？麻烦您指一下方向，谢谢！',
+      vi: 'Xin chào, chúng tôi cần đến ' + (destination || 'khu vực lên phương tiện') + '; xin hỏi nên vào từ cổng nào và kiểm vé hoặc chờ xe ở đâu? Phiền anh/chị chỉ giúp đường đi, cảm ơn!',
+    },
+  };
+  return phrases[type];
+}
+
+function openCommunicationDialog(type, destination) {
+  const phrase = communicationCopy(type, destination);
+  if (!phrase) return;
+  const dialog = element('dialog', null, 'food-menu-dialog communication-dialog');
+  const title = element('h3', phrase.title);
+  title.id = 'communication-title';
+  dialog.setAttribute('aria-labelledby', title.id);
+  const close = element('button', 'Đóng');
+  close.type = 'button';
+  close.addEventListener('click', () => dialog.close());
+  const header = element('div', null, 'food-menu-header');
+  header.append(title, close);
+  const body = element('div', null, 'communication-body');
+  const chinese = element('section', null, 'communication-phrase');
+  chinese.append(element('span', 'TIẾNG TRUNG · 中文', 'communication-label'));
+  chinese.append(element('p', phrase.zh, 'communication-chinese'));
+  const controls = element('div', null, 'communication-controls');
+  const status = element('p', '', 'communication-status');
+  status.setAttribute('role', 'status');
+  const speak = element('button', '🔊 Nghe tiếng Trung');
+  speak.type = 'button';
+  speak.addEventListener('click', () => {
+    if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) {
+      status.textContent = 'Thiết bị hoặc trình duyệt chưa hỗ trợ đọc tiếng Trung; anh có thể dùng nút sao chép.';
+      return;
+    }
+    window.speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(phrase.zh);
+    utterance.lang = 'zh-CN';
+    utterance.rate = 0.88;
+    const voices = window.speechSynthesis.getVoices();
+    const chineseVoice = voices.find((voice) => /^zh-CN/i.test(voice.lang)) || voices.find((voice) => /^zh/i.test(voice.lang));
+    if (chineseVoice) utterance.voice = chineseVoice;
+    window.speechSynthesis.speak(utterance);
+    status.textContent = 'Đang đọc tiếng Trung…';
+    utterance.onend = () => { status.textContent = 'Đã đọc xong.'; };
+    utterance.onerror = () => { status.textContent = 'Không phát được giọng đọc trên thiết bị này.'; };
+  });
+  const copy = element('button', 'Sao chép tiếng Trung');
+  copy.type = 'button';
+  copy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(phrase.zh);
+      status.textContent = 'Đã sao chép câu tiếng Trung.';
+    } catch {
+      const input = element('textarea');
+      input.value = phrase.zh;
+      body.append(input);
+      input.focus();
+      input.select();
+      status.textContent = 'Hãy sao chép câu tiếng Trung đang được chọn.';
+    }
+  });
+  controls.append(speak, copy);
+  const vietnamese = element('section', null, 'communication-phrase');
+  vietnamese.append(element('span', 'TIẾNG VIỆT · Ý NGHĨA', 'communication-label'));
+  vietnamese.append(element('p', phrase.vi, 'communication-vietnamese'));
+  body.append(chinese, controls, vietnamese, status);
+  dialog.append(header, body);
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => {
+    window.speechSynthesis?.cancel();
+    dialog.remove();
+  }, { once: true });
+  document.body.append(dialog);
+  dialog.showModal();
+}
+
+function communicationButton(text, destination) {
+  const type = communicationScenario(text);
+  if (!type) return null;
+  const button = element('button', '🗣️ Giao tiếp', 'event-communication-btn');
+  button.type = 'button';
+  button.setAttribute('aria-haspopup', 'dialog');
+  button.setAttribute('aria-label', 'Mở câu giao tiếp tiếng Trung');
+  button.addEventListener('click', () => openCommunicationDialog(type, destination));
+  return button;
+}
+
 function dailyActivities(plan, index, panel) {
   const { body } = plan.days[index];
   const lines = body.split('\n');
@@ -417,6 +552,10 @@ function dailyActivities(plan, index, panel) {
     if (tip) detail.append(inline(element('p', null, 'event-note'), 'Lưu ý: ' + tip));
     const routesBlock = renderCardRoutes(rowLegs[rowIndex]);
     if (routesBlock) detail.append(routesBlock);
+    const destinationPin = rowLegs[rowIndex]?.at(-1)?.to;
+    const destination = destinationPin?.zh || destinationPin?.name || '';
+    const communication = communicationButton([activity, place, leadText, description, note].filter(Boolean).join(' '), destination);
+    if (communication) detail.append(communication);
     if (detail.childNodes.length) {
       info.append(summary, detail);
       item.append(info);
