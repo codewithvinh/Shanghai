@@ -1861,3 +1861,18 @@ input, textarea, select { background-color: var(--input-bg); color: var(--ink); 
   .itinerary .day-summary-header { gap: 10px; }
   .itinerary .day-summary-icon { flex-basis: 40px; width: 40px; height: 40px; }
 }
+
+/* Keep the existing Amap action, but move it out of the top-right header. */
+.itinerary .itinerary-activities > .day-summary { position: relative; }
+.itinerary .itinerary-activities > .day-summary .day-amap-btn {
+  position: absolute;
+  inset: auto 48px 7px auto;
+  margin: 0;
+}
+.itinerary .itinerary-activities > .day-summary::after {
+  content: "⌄";
+  inset: auto 15px 10px auto;
+}
+.itinerary .itinerary-activities[open] > .day-summary::after {
+  content: "⌃";
+}
