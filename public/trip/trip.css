@@ -2070,3 +2070,16 @@ input, textarea, select { background-color: var(--input-bg); color: var(--ink); 
   .itinerary .day-summary-map-link .day-summary-icon { flex-basis: 40px; width: 40px; height: 40px; }
   .itinerary .itinerary-activities > .day-summary::after { top: 15px; right: 12px; }
 }
+
+
+/* Keep the Amap navigation arrow bright even when global SVG/path styles apply. */
+.itinerary .day-summary-map-link .day-summary-icon svg,
+.itinerary .day-summary-map-link .day-summary-icon svg path {
+  color: #c5e0ff !important;
+  fill: #c5e0ff !important;
+}
+.itinerary .day-summary-map-link:hover .day-summary-icon svg,
+.itinerary .day-summary-map-link:hover .day-summary-icon svg path {
+  color: #e3f1ff !important;
+  fill: #e3f1ff !important;
+}
