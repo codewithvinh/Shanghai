@@ -1689,3 +1689,84 @@ input, textarea, select { background-color: var(--input-bg); color: var(--ink); 
   .itinerary .event-meta { gap: 6px; }
   .itinerary .event-icon-inline { flex-basis: 18px; width: 18px; height: 18px; }
 }
+
+
+/* Final timeline polish: compact route affordance, outline icons, and breathing room. */
+.itinerary .itinerary-activities > .day-summary {
+  gap: 8px;
+  padding-inline-end: 42px;
+}
+.itinerary .itinerary-activities > .day-summary .day-amap-btn {
+  align-self: flex-start;
+  flex: 0 0 30px;
+  width: 30px;
+  min-width: 30px;
+  height: 30px;
+  min-height: 30px;
+  margin: 2px 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--blue);
+  box-shadow: none;
+}
+.itinerary .itinerary-activities > .day-summary .day-amap-btn svg {
+  width: 16px;
+  height: 16px;
+}
+.itinerary .itinerary-activity-list {
+  padding: 12px 10px 10px;
+}
+.itinerary .itinerary-activity-list > .timeline {
+  margin-block: 0 14px;
+  gap: 12px;
+}
+.itinerary .event-icon-inline {
+  display: inline-flex;
+  flex: 0 0 16px;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0;
+  line-height: 1;
+}
+.itinerary .event-icon-inline svg,
+.itinerary .event-route-mode svg {
+  display: block;
+  flex: 0 0 15px;
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.itinerary .event-icon-inline[data-category="air"],
+.itinerary .event-icon-inline[data-category="rail"] { color: var(--blue); }
+.itinerary .event-icon-inline[data-category="food"],
+.itinerary .event-icon-inline[data-category="tea"] { color: var(--warning-ink); }
+.itinerary .event-route-mode {
+  display: inline-flex;
+  flex: 0 0 15px;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+  color: var(--muted);
+  font-size: 0;
+  line-height: 1;
+}
+@media (max-width: 420px) {
+  .itinerary .itinerary-activities > .day-summary { padding-inline-end: 40px; }
+  .itinerary .itinerary-activity-list { padding: 12px 8px 8px; }
+  .itinerary .event-icon-inline { flex-basis: 15px; width: 15px; height: 15px; }
+  .itinerary .event-icon-inline svg,
+  .itinerary .event-route-mode svg { flex-basis: 14px; width: 14px; height: 14px; }
+}
