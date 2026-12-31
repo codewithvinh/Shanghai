@@ -1876,3 +1876,81 @@ input, textarea, select { background-color: var(--input-bg); color: var(--ink); 
 .itinerary .itinerary-activities[open] > .day-summary::after {
   content: "⌃";
 }
+
+
+/* Header fix: no duplicate decorative icon; map and disclosure stay on the top row. */
+.itinerary .itinerary-activities > .day-summary {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
+  padding: 16px;
+  position: relative;
+}
+.itinerary .day-summary-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+  padding-right: 28px;
+}
+.itinerary .day-summary-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  min-width: 0;
+  margin: 0;
+}
+.itinerary .day-summary-copy strong,
+.itinerary .day-summary-copy small { margin: 0; text-align: left; }
+.itinerary .itinerary-activities > .day-summary .day-amap-btn {
+  position: absolute;
+  top: 14px;
+  right: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  min-height: 30px;
+  margin: 0;
+  padding: 0;
+}
+.itinerary .itinerary-activities > .day-summary::after {
+  content: "⌄";
+  position: absolute;
+  top: 17px;
+  right: 16px;
+  inset: 17px 16px auto auto;
+  font-size: 17px;
+  line-height: 1;
+  color: #a9b4c7;
+}
+.itinerary .itinerary-activities[open] > .day-summary::after {
+  content: "⌃";
+  color: var(--blue);
+}
+.itinerary .day-summary-route {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+@media (min-width: 600px) {
+  .itinerary .itinerary-activities > .day-summary { padding: 20px 24px; }
+  .itinerary .itinerary-activities > .day-summary .day-amap-btn { top: 18px; right: 58px; }
+  .itinerary .itinerary-activities > .day-summary::after { top: 21px; right: 24px; }
+}
+@media (max-width: 380px) {
+  .itinerary .itinerary-activities > .day-summary { padding: 14px 12px; }
+  .itinerary .itinerary-activities > .day-summary .day-amap-btn { top: 12px; right: 42px; }
+  .itinerary .itinerary-activities > .day-summary::after { top: 15px; right: 12px; }
+}
