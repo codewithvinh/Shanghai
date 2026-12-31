@@ -410,16 +410,19 @@ function dayCardSummary(plan, index) {
     element('strong', dayThemes[index]),
     element('small', routePins.length + ' điểm dừng')
   );
-  header.append(copy);
   if (href) {
-    const link = element('a', null, 'day-amap-btn');
+    const link = element('a', null, 'day-summary-map-link');
     link.href = href;
     link.rel = 'noopener noreferrer';
     link.title = 'Mở toàn tuyến ngày ' + dayRouteKey(index).replace('-', '/') + ' trên Amap';
     link.setAttribute('aria-label', link.title);
-    link.append(amapNavIcon());
+    link.addEventListener('click', (event) => event.stopPropagation());
+    const icon = element('span', null, 'day-summary-icon');
+    icon.append(amapNavIcon());
+    link.append(icon);
     header.append(link);
   }
+  header.append(copy);
   summary.append(header, element('span', labels.join(' → '), 'day-summary-route'));
   return summary;
 }
