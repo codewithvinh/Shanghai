@@ -1175,3 +1175,246 @@ progress.is-over::-moz-progress-bar { background: var(--danger) }
 @media (prefers-reduced-motion: reduce) {
   .nav a { transition: none }
 }
+
+
+/* iPhone-first dark visual system — aligned with the Shanghai Trip reference. */
+:root {
+  color-scheme: dark;
+  --ink: #f2f5fb;
+  --muted: #a6b2c5;
+  --paper: #090e18;
+  --surface: #151d2b;
+  --line: #293447;
+  --blue: #78aaff;
+  --blue-soft: #1b2d49;
+  --on-accent: #071326;
+  --rail: #435b7c;
+  --marker-muted: #71839c;
+  --success-ink: #82d6ad;
+  --success-bg: #142f2a;
+  --success-line: #285346;
+  --warning-ink: #f2bd86;
+  --warning-bg: #352719;
+  --danger: #ff9b92;
+  --purple-bg: #2b2540;
+  --map-canvas: #111b29;
+  --dock-bg: rgb(15 22 34 / 92%);
+  --input-bg: #0e1623;
+  --shadow: 0 16px 38px rgb(0 0 0 / 24%);
+  --radius-card: 18px;
+  --radius-modal: 27px;
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m3 6 5 5 5-5' fill='none' stroke='%23a6b2c5' stroke-width='1.5'/%3E%3C/svg%3E");
+  background: var(--paper);
+}
+html, body { background: var(--paper); color: var(--ink); }
+body { min-height: 100%; }
+.masthead {
+  position: sticky; top: 0; z-index: 900;
+  border-bottom: 1px solid rgb(125 151 187 / 12%);
+  background: rgb(9 14 24 / 88%);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+.topbar { min-height: 66px; }
+.brand { gap: 10px; color: var(--ink); font-size: 19px; letter-spacing: -.03em; }
+.brand img { width: 38px; height: 38px; padding: 4px; background: #1b2d49; border: 1px solid #304564; }
+.tools button {
+  min-height: 38px; border-radius: 12px; background: #172235;
+  border-color: #2a3a52; color: var(--ink);
+}
+#install, #export-excel:not(:disabled) {
+  background: #244b83; color: #f7faff; border-color: #3868a9;
+}
+.trip-ticket {
+  margin-block-start: 18px; border: 1px solid #2a4567;
+  border-radius: 24px;
+  background: radial-gradient(ellipse at 90% 0%, #254a70 0%, transparent 48%),
+              linear-gradient(145deg, #172a43, #101b2c 75%);
+  box-shadow: 0 18px 42px rgb(0 0 0 / 20%);
+}
+.ticket-heading { padding: 20px 20px 0; }
+.ticket-heading h1 { font-size: clamp(25px, 6vw, 32px); }
+.ticket-heading p, .ticket-dates div span, .ticket-costs span { color: #a9bdd8; }
+.ticket-dates { padding: 18px 20px; }
+.ticket-dates time { color: #f5f8ff; }
+.ticket-year { color: #9fc4ff; }
+.ticket-costs { border-color: #ffffff20; }
+.ticket-costs > div { padding: 13px 20px 17px; }
+.ticket-costs strong { color: #a9caff; }
+.nav {
+  width: min(650px, calc(100% - 24px));
+  bottom: calc(8px + env(safe-area-inset-bottom, 0px));
+  padding: 7px; gap: 5px;
+  border: 1px solid #34445c;
+  border-radius: 22px;
+  background: rgb(16 24 38 / 92%);
+  box-shadow: 0 14px 40px rgb(0 0 0 / 42%), inset 0 1px 0 rgb(255 255 255 / 5%);
+  -webkit-backdrop-filter: blur(22px);
+  backdrop-filter: blur(22px);
+}
+.nav a { min-height: 56px; color: #98a8bf; border-radius: 15px; }
+.nav a[aria-current] {
+  color: #fff; background: linear-gradient(135deg, #3475d0, #2455a0);
+  box-shadow: 0 5px 16px rgb(35 93 173 / 32%);
+}
+.workspace { padding-top: 25px; }
+.workspace > h2 { font-size: clamp(23px, 5vw, 29px); }
+.panel, details, .pin, .booking-card, .itinerary-activities, .event, .event-plain {
+  background: var(--surface); border-color: var(--line); box-shadow: var(--shadow);
+}
+.panel, .booking-card, .itinerary-activities { border-radius: var(--radius-card); }
+.day-banner { border: 1px solid #314866; border-radius: 19px; }
+.days button, .filters button { background: #151f2e; border-color: #2a394f; color: var(--ink); }
+.days button[aria-pressed=true], .filters button[aria-pressed=true] {
+  background: #244d83; border-color: #477fc4; color: #fff;
+}
+.event, .event-plain { border-radius: 17px; }
+.event summary, .event-plain { background: transparent; }
+.event-icon { background: #1d3453; }
+.event-communication-btn, .event-amap-btn, .day-amap-btn {
+  background: #1b2d49; border-color: #304969; color: #8ebaff;
+}
+.booking-footer a { border-color: #33445d; background: #172235; }
+.sight-chip { background: #1b2d49; color: #9fc4ff; }
+.table-wrap, .sights-list { border-color: var(--line); background: var(--surface); }
+th { background: #1b2d49; color: #d9e7ff; }
+td, th { border-color: var(--line); }
+input, textarea, select { background-color: var(--input-bg); color: var(--ink); }
+.trip-map { background: var(--map-canvas); }
+.trip-map .leaflet-tile-pane { filter: invert(.9) hue-rotate(180deg) saturate(.75); }
+
+/* Communication dialog: a compact, layered iPhone sheet. */
+.communication-dialog {
+  width: min(620px, calc(100% - 24px));
+  max-width: 620px;
+  max-height: min(82dvh, 720px);
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #35445d;
+  border-radius: var(--radius-modal);
+  color: var(--ink);
+  background: linear-gradient(145deg, #202a3c 0%, #171f2e 58%, #151d2b 100%);
+  box-shadow: 0 28px 90px rgb(0 0 0 / 58%), inset 0 1px 0 rgb(255 255 255 / 4%);
+}
+.communication-dialog::backdrop {
+  background: rgb(3 7 14 / 76%);
+  -webkit-backdrop-filter: blur(9px);
+  backdrop-filter: blur(9px);
+}
+.communication-dialog[open] { display: flex; flex-direction: column; }
+.communication-dialog .food-menu-header {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 14px; padding: 24px 24px 18px;
+}
+.communication-heading {
+  display: flex; align-items: center; gap: 13px; min-width: 0;
+}
+.communication-heading h3 {
+  margin: 0; font-size: clamp(18px, 4.4vw, 22px);
+  font-weight: 700; line-height: 1.25; letter-spacing: -.025em;
+}
+.communication-heading-icon {
+  display: grid; place-items: center; flex: 0 0 44px;
+  width: 44px; height: 44px; border-radius: 14px;
+  color: #8dbaff; background: #1c3b65;
+}
+.communication-heading-icon svg { width: 25px; height: 25px; }
+.communication-close {
+  display: grid !important; place-items: center;
+  flex: 0 0 40px; width: 40px; height: 40px;
+  padding: 0 !important; border: 0 !important;
+  border-radius: 12px !important; color: #a9b6c9 !important;
+  background: transparent !important;
+}
+.communication-close svg { width: 23px; height: 23px; }
+.communication-body {
+  display: grid; gap: 14px; min-height: 0;
+  padding: 0 20px 20px; overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.communication-phrase {
+  padding: 17px 18px 19px;
+  border: 1px solid #2c394e; border-radius: 21px;
+  background: linear-gradient(145deg, #171f2d, #141b28);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 2%);
+}
+.communication-phrase-heading {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; margin-bottom: 12px; min-width: 0;
+}
+.communication-label {
+  display: flex; align-items: center; gap: 10px;
+  color: #a8b5ca; font-size: 12px; font-weight: 750;
+  letter-spacing: .045em; white-space: nowrap;
+}
+.communication-label::before {
+  content: ""; width: 4px; height: 28px; flex: 0 0 4px;
+  border-radius: 99px; background: #5797ff;
+}
+.communication-chinese {
+  color: #f4f6fc; font-size: clamp(21px, 5.2vw, 27px);
+  font-weight: 600; line-height: 1.55; letter-spacing: .01em;
+}
+.communication-vietnamese {
+  color: #f0f3f9; font-size: clamp(17px, 4vw, 20px);
+  font-weight: 450; line-height: 1.55;
+}
+.communication-controls { gap: 8px; }
+.action-button-compact {
+  height: 42px; min-height: 42px; padding: 0 13px;
+  border-radius: 14px; border-color: #34445d;
+  color: #e7edf8; background: #202a3b;
+  font-size: 13px; font-weight: 600;
+}
+.action-button-compact svg { width: 19px; height: 19px; }
+.action-button-compact:hover { background: #2a3b55; border-color: #4d6d98; }
+.communication-action.is-speaking { color: #a9caff; background: #1e3a60; border-color: #4e82c4; }
+.communication-action.is-copied { color: #a6e5c4; background: #17382f; border-color: #39765e; }
+.communication-status {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 12px 4px 0;
+  border-top: 1px solid #2b394d; color: #9eabc0;
+  font-size: 13px; text-align: center;
+}
+.communication-status:empty { display: none; }
+.communication-fallback { background: #0d1521; color: var(--ink); border-color: #3a4b64; }
+@media (max-width: 480px) {
+  .frame { width: min(100% - 28px, 1152px); }
+  .topbar { min-height: 60px; }
+  .brand { font-size: 17px; }
+  .brand img { width: 34px; height: 34px; }
+  .tools { gap: 6px; }
+  .tools button { min-height: 35px; padding: 7px 10px; font-size: 12px; }
+  .ticket-heading { padding: 17px 16px 0; }
+  .ticket-dates { padding: 15px 16px; }
+  .ticket-costs > div { padding: 11px 16px 14px; }
+  .nav { width: calc(100% - 16px); padding: 6px; gap: 3px; }
+  .nav a { min-height: 53px; gap: 3px; font-size: 10px; }
+  .nav svg { width: 21px; height: 21px; }
+  .communication-dialog {
+    width: calc(100% - 24px);
+    max-height: min(78dvh, 680px);
+    border-radius: 25px;
+  }
+  .communication-dialog .food-menu-header { padding: 18px 17px 15px; }
+  .communication-heading-icon { width: 40px; height: 40px; flex-basis: 40px; }
+  .communication-heading h3 { font-size: 18px; }
+  .communication-body { padding: 0 12px 14px; gap: 11px; }
+  .communication-phrase { padding: 13px 12px 15px; border-radius: 17px; }
+  .communication-phrase-heading { gap: 6px; margin-bottom: 10px; }
+  .communication-label { font-size: 10px; gap: 7px; }
+  .communication-controls { gap: 5px; }
+  .action-button-compact { height: 38px; min-height: 38px; padding-inline: 9px; font-size: 12px; }
+  .action-button-compact svg { width: 17px; height: 17px; }
+  .communication-chinese { font-size: 21px; }
+  .communication-vietnamese { font-size: 17px; }
+}
+@media (max-width: 360px) {
+  .communication-dialog .food-menu-header { padding-inline: 13px; }
+  .communication-body { padding-inline: 10px; }
+  .communication-label { letter-spacing: .02em; }
+  .action-button-compact { padding-inline: 7px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
