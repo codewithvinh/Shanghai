@@ -498,7 +498,7 @@ function openCommunicationDialog(type, destination) {
     window.speechSynthesis.speak(utterance);
   });
 
-  const copy = element('button', null, 'communication-action');
+  const copy = element('button', null, 'action-button-compact communication-action');
   copy.type = 'button';
   copy.append(communicationIcon('copy'), element('span', 'Sao chép'));
   copy.setAttribute('aria-label', 'Sao chép tiếng Trung');
