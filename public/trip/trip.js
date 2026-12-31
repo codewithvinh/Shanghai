@@ -404,13 +404,16 @@ function dayCardSummary(plan, index) {
   const summary = element('summary', null, 'day-summary');
   const { routePins, href } = dayOverview(index);
   const labels = routePins.map(shortPinLabel).filter((label, i, all) => i === 0 || label !== all[i - 1]);
+  const header = element('span', null, 'day-summary-header');
+  const icon = activityIcon(index === 0 ? 'VJ6010' : dayThemes[index]);
+  icon.classList.add('day-summary-icon');
   const copy = element('span', null, 'day-summary-copy');
   copy.append(
-    element('small', routePins.length + ' điểm dừng'),
     element('strong', dayThemes[index]),
-    element('span', labels.join(' → '), 'day-summary-route')
+    element('small', routePins.length + ' điểm dừng')
   );
-  summary.append(copy);
+  header.append(icon, copy);
+  summary.append(header, element('span', labels.join(' → '), 'day-summary-route'));
   if (href) {
     const link = element('a', null, 'day-amap-btn');
     link.href = href;
