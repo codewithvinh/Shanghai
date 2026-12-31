@@ -468,7 +468,7 @@ function openCommunicationDialog(type, destination) {
   const controls = element('div', null, 'communication-controls');
   const status = element('p', '', 'communication-status');
   status.setAttribute('role', 'status');
-  const speak = element('button', null, 'communication-action');
+  const speak = element('button', null, 'action-button-compact communication-action');
   speak.type = 'button';
   speak.append(communicationIcon('volume'), element('span', 'Đọc'));
   speak.setAttribute('aria-label', 'Đọc tiếng Trung');
