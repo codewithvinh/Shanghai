@@ -620,8 +620,12 @@ function dailyActivities(plan, index, panel) {
     const label = lead ? lead[1].replace(/[.,:;]$/, '') : activity;
     const summary = element('summary');
     const heading = element('span', null, 'event-heading');
-    heading.append(inline(element('time'), time), inline(element('span', null, 'event-title'), label));
-    summary.append(activityIcon(label), heading);
+    const meta = element('span', null, 'event-meta');
+    const icon = activityIcon(label);
+    icon.classList.add('event-icon-inline');
+    meta.append(icon, inline(element('time'), time));
+    heading.append(meta, inline(element('span', null, 'event-title'), label));
+    summary.append(heading);
     const detail = element('div', null, 'event-body');
     if (place) detail.append(inline(element('p', null, 'event-place'), place));
     let leadText = lead?.[2] || '';
@@ -647,7 +651,7 @@ function dailyActivities(plan, index, panel) {
       item.append(info);
     } else {
       const plain = element('div', null, 'event-plain');
-      plain.append(...summary.childNodes);
+      plain.append(heading);
       item.append(plain);
     }
     timeline.append(item);
