@@ -405,15 +405,12 @@ function dayCardSummary(plan, index) {
   const { routePins, href } = dayOverview(index);
   const labels = routePins.map(shortPinLabel).filter((label, i, all) => i === 0 || label !== all[i - 1]);
   const header = element('span', null, 'day-summary-header');
-  const icon = activityIcon(index === 0 ? 'VJ6010' : dayThemes[index]);
-  icon.classList.add('day-summary-icon');
   const copy = element('span', null, 'day-summary-copy');
   copy.append(
     element('strong', dayThemes[index]),
     element('small', routePins.length + ' điểm dừng')
   );
-  header.append(icon, copy);
-  summary.append(header, element('span', labels.join(' → '), 'day-summary-route'));
+  header.append(copy);
   if (href) {
     const link = element('a', null, 'day-amap-btn');
     link.href = href;
@@ -421,8 +418,9 @@ function dayCardSummary(plan, index) {
     link.title = 'Mở toàn tuyến ngày ' + dayRouteKey(index).replace('-', '/') + ' trên Amap';
     link.setAttribute('aria-label', link.title);
     link.append(amapNavIcon());
-    summary.append(link);
+    header.append(link);
   }
+  summary.append(header, element('span', labels.join(' → '), 'day-summary-route'));
   return summary;
 }
 
