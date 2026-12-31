@@ -205,22 +205,54 @@ function sightsList(content) {
 }
 
 const activityIcons = [
-  [/^(?:VJ\d+|nhập cảnh|lấy hành lý.*sân bay)/iu, '✈️', 'air'],
-  [/^(?:xe buýt|xe khách)/iu, '🚌', 'bus'],
-  [/^(?:(?:đi |chờ )?tàu|từ Nam Kinh Đông)/iu, '🚆', 'rail'],
-  [/^(?:(?:đi )?Didi|taxi)/iu, '🚕', 'taxi'],
-  [/^(?:nhận phòng|trả phòng)/iu, '🏨', 'stay'],
-  [/^(?:ăn|sáng ăn|trưa|tối|(?:小杨生煎))/iu, '🍜', 'food'],
-  [/^lụa và trà/iu, '🍵', 'tea'],
-  [/^(?:TRON|Disneyland)/iu, '🎡', 'park'],
+  [/^(?:VJ\d+|nhập cảnh|lấy hành lý.*sân bay)/iu, 'plane', 'air'],
+  [/^(?:xe buýt|xe khách)/iu, 'bus', 'bus'],
+  [/^(?:(?:đi |chờ )?tàu|từ Nam Kinh Đông)/iu, 'train', 'rail'],
+  [/^(?:(?:đi )?Didi|taxi)/iu, 'car', 'taxi'],
+  [/^(?:nhận phòng|trả phòng)/iu, 'bed', 'stay'],
+  [/^(?:ăn|sáng ăn|trưa|tối|(?:小杨生煎))/iu, 'utensils', 'food'],
+  [/^lụa và trà/iu, 'coffee', 'tea'],
+  [/^(?:TRON|Disneyland)/iu, 'tree', 'park'],
 ];
+
+const lineIconPaths = {
+  plane: 'M3 11.5 21 3l-8.5 18-2.2-7.3L3 11.5Z',
+  bus: 'M6 17h12a2 2 0 0 0 2-2V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v8a2 2 0 0 0 2 2Zm-2-6h16M7 17v3m10-3v3M7 7h.01M17 7h.01',
+  train: 'M7 3h10a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Zm-3 9h16M8 18l-2 3m10-3 2 3M8 7h.01M16 7h.01',
+  car: 'M5 16h14l1-5-2-5H6l-2 5 1 5Zm0 0v2m14-2v2M7 11h10M7 14h.01M17 14h.01',
+  bed: 'M3 18v-8m0 4h18v4M3 14V9a2 2 0 0 1 2-2h4a3 3 0 0 1 3 3v3m0 0v-2a3 3 0 0 1 3-3h4a2 2 0 0 1 2 2v3',
+  utensils: 'M7 3v7m-3-7v4a3 3 0 0 0 6 0V3M7 10v11m10-18v18m0-18a4 4 0 0 0-4 4v4h4',
+  coffee: 'M5 8h12v8a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V8Zm12 2h2a2 2 0 1 1 0 4h-2M8 3v2m4-2v2',
+  tree: 'm12 3 4 5h-2l4 5h-4l3 4H7l3-4H6l4-5H8l4-5Zm0 14v4',
+  camera: 'M4 7h3l2-2h6l2 2h3v12H4V7Zm8 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z',
+  walk: 'M13 5a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM9 21l2-6-3-3 2-5 4 2 3 4 3 1M10 8 7 12l-3 2m8 1 4 2 1 4',
+  bike: 'M5 17a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm14 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM5 14l4-7h4l3 7H9l3-5m1-2h3',
+  pin: 'M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Zm-5 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z',
+};
+
+function lineIcon(name, className = '') {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('fill', 'none');
+  svg.setAttribute('stroke', 'currentColor');
+  svg.setAttribute('stroke-width', '1.7');
+  svg.setAttribute('stroke-linecap', 'round');
+  svg.setAttribute('stroke-linejoin', 'round');
+  svg.setAttribute('aria-hidden', 'true');
+  if (className) svg.setAttribute('class', className);
+  const path = document.createElementNS(svg.namespaceURI, 'path');
+  path.setAttribute('d', lineIconPaths[name] || lineIconPaths.pin);
+  svg.append(path);
+  return svg;
+}
 
 function activityIcon(label) {
   const title = label.replace(/^\*\*/, '');
-  const [, symbol, color] = activityIcons.find(([pattern]) => pattern.test(title)) || [null, '📷', 'sight'];
-  const icon = element('span', symbol, 'event-icon');
+  const [, name, color] = activityIcons.find(([pattern]) => pattern.test(title)) || [null, 'camera', 'sight'];
+  const icon = element('span', null, 'event-icon');
   icon.dataset.category = color;
   icon.setAttribute('aria-hidden', 'true');
+  icon.append(lineIcon(name));
   return icon;
 }
 
@@ -318,7 +350,7 @@ function renderCardRoutes(legs, communication = null) {
   }).filter(Boolean);
   if (!validLegs.length && !communication) return null;
 
-  const modeIcons = { walk: '🚶', car: '🚕', bus: '🚇', ride: '🚲' };
+  const modeIcons = { walk: 'walk', car: 'car', bus: 'train', ride: 'bike' };
   const wrap = element('div', null, 'event-routes');
   const rows = validLegs.length ? validLegs : [{ communicationOnly: true }];
   for (const [index, leg] of rows.entries()) {
@@ -326,8 +358,8 @@ function renderCardRoutes(legs, communication = null) {
     if (!leg.communicationOnly) {
       const { from, to, mode, href } = leg;
       const info = element('span', null, 'event-route-info');
-      const modeEl = element('span', modeIcons[mode] || '📍', 'event-route-mode');
-      modeEl.setAttribute('aria-hidden', 'true');
+      const modeEl = element('span', null, 'event-route-mode');
+      modeEl.append(lineIcon(modeIcons[mode] || 'pin'));
       const text = from ? shortPinLabel(from) + ' → ' + shortPinLabel(to) : shortPinLabel(to);
       info.append(modeEl, element('span', text, 'event-route-path'));
       row.append(info);
