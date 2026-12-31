@@ -309,31 +309,46 @@ function amapNavIcon() {
   return svg;
 }
 
-function renderCardRoutes(legs) {
-  if (!legs?.length) return null;
+function renderCardRoutes(legs, communication = null) {
+  const validLegs = (legs || []).map((leg) => {
+    const { from, to, mode } = leg;
+    const href = (from && mode && amapRouteLink(from, to, mode, navigator.userAgent, navigator.maxTouchPoints))
+      || amapLinks(to, navigator.userAgent, navigator.maxTouchPoints).app;
+    return href ? { from, to, mode, href } : null;
+  }).filter(Boolean);
+  if (!validLegs.length && !communication) return null;
+
   const modeIcons = { walk: '🚶', car: '🚕', bus: '🚇', ride: '🚲' };
-  const { userAgent, maxTouchPoints } = navigator;
   const wrap = element('div', null, 'event-routes');
-  for (const { from, to, mode } of legs) {
-    const href = (from && mode && amapRouteLink(from, to, mode, userAgent, maxTouchPoints))
-      || amapLinks(to, userAgent, maxTouchPoints).app;
-    if (!href) continue;
+  const rows = validLegs.length ? validLegs : [{ communicationOnly: true }];
+  for (const [index, leg] of rows.entries()) {
     const row = element('div', null, 'event-route');
-    const info = element('span', null, 'event-route-info');
-    const modeEl = element('span', modeIcons[mode] || '📍', 'event-route-mode');
-    modeEl.setAttribute('aria-hidden', 'true');
-    const text = from ? shortPinLabel(from) + ' → ' + shortPinLabel(to) : shortPinLabel(to);
-    info.append(modeEl, element('span', text, 'event-route-path'));
-    const btn = element('a', null, 'event-amap-btn');
-    btn.href = href;
-    btn.rel = 'noopener noreferrer';
-    btn.title = from ? 'Mở chỉ đường Amap: ' + text : 'Mở ' + text + ' trên Amap';
-    btn.setAttribute('aria-label', btn.title);
-    btn.append(amapNavIcon());
-    row.append(info, btn);
+    if (!leg.communicationOnly) {
+      const { from, to, mode, href } = leg;
+      const info = element('span', null, 'event-route-info');
+      const modeEl = element('span', modeIcons[mode] || '📍', 'event-route-mode');
+      modeEl.setAttribute('aria-hidden', 'true');
+      const text = from ? shortPinLabel(from) + ' → ' + shortPinLabel(to) : shortPinLabel(to);
+      info.append(modeEl, element('span', text, 'event-route-path'));
+      row.append(info);
+      const controls = element('span', null, 'event-route-actions');
+      if (index === 0 && communication) controls.append(communication);
+      const btn = element('a', null, 'event-amap-btn');
+      btn.href = href;
+      btn.rel = 'noopener noreferrer';
+      btn.title = from ? 'Mở chỉ đường Amap: ' + text : 'Mở ' + text + ' trên Amap';
+      btn.setAttribute('aria-label', btn.title);
+      btn.append(amapNavIcon());
+      controls.append(btn);
+      row.append(controls);
+    } else {
+      const controls = element('span', null, 'event-route-actions');
+      controls.append(communication);
+      row.append(controls);
+    }
     wrap.append(row);
   }
-  return wrap.childNodes.length ? wrap : null;
+  return wrap;
 }
 
 function dayRouteKey(index) {
@@ -622,16 +637,11 @@ function dailyActivities(plan, index, panel) {
     if (price && price !== '0' && /^[\d.]+$/.test(price)) detail.append(element('p', 'Dự kiến ' + price + ' ₫' + (unit ? ' / ' + unit : '') + (quantity && Number(quantity) > 1 ? ' × ' + quantity : ''), 'event-price'));
     if (reference) detail.append(inline(element('p', null, 'event-reference'), 'Tham khảo · ' + reference));
     if (tip) detail.append(inline(element('p', null, 'event-note'), 'Lưu ý: ' + tip));
-    const routesBlock = renderCardRoutes(rowLegs[rowIndex]);
     const destinationPin = rowLegs[rowIndex]?.at(-1)?.to;
     const destination = destinationPin?.zh || destinationPin?.name || '';
     const communication = communicationButton([activity, place, leadText, description, note].filter(Boolean).join(' '), destination);
-    if (routesBlock || communication) {
-      const actions = element('div', null, 'event-actions');
-      if (routesBlock) actions.append(routesBlock);
-      if (communication) actions.append(communication);
-      detail.append(actions);
-    }
+    const routesBlock = renderCardRoutes(rowLegs[rowIndex], communication);
+    if (routesBlock) detail.append(routesBlock);
     if (detail.childNodes.length) {
       info.append(summary, detail);
       item.append(info);
