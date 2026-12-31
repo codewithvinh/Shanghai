@@ -428,6 +428,26 @@ function communicationCopy(type, destination) {
   return phrases[type];
 }
 
+function communicationIcon(kind) {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('aria-hidden', 'true');
+  svg.setAttribute('focusable', 'false');
+  const path = document.createElementNS(svg.namespaceURI, 'path');
+  const paths = {
+    volume: 'M11 5 6 9H3v6h3l5 4V5Zm4 4a5 5 0 0 1 0 6m3-9a9 9 0 0 1 0 12',
+    copy: 'M8 8V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-3M5 8h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2Z',
+  };
+  path.setAttribute('d', paths[kind]);
+  path.setAttribute('fill', 'none');
+  path.setAttribute('stroke', 'currentColor');
+  path.setAttribute('stroke-width', '1.8');
+  path.setAttribute('stroke-linecap', 'round');
+  path.setAttribute('stroke-linejoin', 'round');
+  svg.append(path);
+  return svg;
+}
+
 function openCommunicationDialog(type, destination) {
   const phrase = communicationCopy(type, destination);
   if (!phrase) return;
@@ -440,18 +460,22 @@ function openCommunicationDialog(type, destination) {
   close.addEventListener('click', () => dialog.close());
   const header = element('div', null, 'food-menu-header');
   header.append(title, close);
+
   const body = element('div', null, 'communication-body');
   const chinese = element('section', null, 'communication-phrase');
-  chinese.append(element('span', 'TIẾNG TRUNG · 中文', 'communication-label'));
-  chinese.append(element('p', phrase.zh, 'communication-chinese'));
+  const chineseHeading = element('div', null, 'communication-phrase-heading');
+  chineseHeading.append(element('span', 'TIẾNG TRUNG · 中文', 'communication-label'));
   const controls = element('div', null, 'communication-controls');
   const status = element('p', '', 'communication-status');
   status.setAttribute('role', 'status');
-  const speak = element('button', '🔊 Nghe tiếng Trung');
+  const speak = element('button', null, 'communication-action');
   speak.type = 'button';
+  speak.append(communicationIcon('volume'), element('span', 'Đọc'));
+  speak.setAttribute('aria-label', 'Đọc tiếng Trung');
   speak.addEventListener('click', () => {
     if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) {
       status.textContent = 'Thiết bị hoặc trình duyệt chưa hỗ trợ đọc tiếng Trung; anh có thể dùng nút sao chép.';
+      speak.classList.remove('is-speaking');
       return;
     }
     window.speechSynthesis.cancel();
@@ -461,20 +485,32 @@ function openCommunicationDialog(type, destination) {
     const voices = window.speechSynthesis.getVoices();
     const chineseVoice = voices.find((voice) => /^zh-CN/i.test(voice.lang)) || voices.find((voice) => /^zh/i.test(voice.lang));
     if (chineseVoice) utterance.voice = chineseVoice;
+    speak.classList.add('is-speaking');
+    status.textContent = 'Đang đọc…';
+    utterance.onend = () => {
+      speak.classList.remove('is-speaking');
+      status.textContent = 'Đã đọc xong.';
+    };
+    utterance.onerror = () => {
+      speak.classList.remove('is-speaking');
+      status.textContent = 'Không phát được giọng đọc trên thiết bị này.';
+    };
     window.speechSynthesis.speak(utterance);
-    status.textContent = 'Đang đọc tiếng Trung…';
-    utterance.onend = () => { status.textContent = 'Đã đọc xong.'; };
-    utterance.onerror = () => { status.textContent = 'Không phát được giọng đọc trên thiết bị này.'; };
   });
-  const copy = element('button', 'Sao chép tiếng Trung');
+
+  const copy = element('button', null, 'communication-action');
   copy.type = 'button';
+  copy.append(communicationIcon('copy'), element('span', 'Sao chép'));
+  copy.setAttribute('aria-label', 'Sao chép tiếng Trung');
   copy.addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(phrase.zh);
+      copy.classList.add('is-copied');
       status.textContent = 'Đã sao chép câu tiếng Trung.';
     } catch {
-      const input = element('textarea');
+      const input = element('textarea', null, 'communication-fallback');
       input.value = phrase.zh;
+      input.setAttribute('aria-label', 'Câu tiếng Trung để sao chép thủ công');
       body.append(input);
       input.focus();
       input.select();
@@ -482,10 +518,13 @@ function openCommunicationDialog(type, destination) {
     }
   });
   controls.append(speak, copy);
+  chineseHeading.append(controls);
+  chinese.append(chineseHeading, element('p', phrase.zh, 'communication-chinese'));
+
   const vietnamese = element('section', null, 'communication-phrase');
   vietnamese.append(element('span', 'TIẾNG VIỆT · Ý NGHĨA', 'communication-label'));
   vietnamese.append(element('p', phrase.vi, 'communication-vietnamese'));
-  body.append(chinese, controls, vietnamese, status);
+  body.append(chinese, vietnamese, status);
   dialog.append(header, body);
   dialog.addEventListener('click', (event) => {
     if (event.target === dialog) dialog.close();
