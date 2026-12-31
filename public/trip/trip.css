@@ -900,8 +900,8 @@ progress.is-over::-moz-progress-bar { background: var(--danger) }
   right: 9px;
   display: grid;
   place-items: center;
-  width: 30px;
-  height: 30px;
+  width: 38px;
+  height: 38px;
   padding: 0;
   transform: translateY(-50%);
   border: 1px solid var(--line);
@@ -986,9 +986,26 @@ progress.is-over::-moz-progress-bar { background: var(--danger) }
   border-radius: 10px;
   white-space: nowrap;
 }
-.itinerary-activities > .day-summary {
+ .itinerary-activities > .day-summary {
   min-width: 0;
   flex-wrap: nowrap;
+  padding-inline-end: 56px;
+}
+.itinerary-activities > .day-summary::after {
+  top: 50%;
+  right: 8px;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  transform: translateY(-50%);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--blue-soft);
+  color: var(--blue);
+  font-size: 20px;
+  line-height: 1;
 }
 .itinerary-activities > .day-summary .day-amap-btn {
   flex: 0 0 38px;
