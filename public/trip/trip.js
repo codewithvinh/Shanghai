@@ -509,6 +509,29 @@ function communicationButton(text, destination) {
   return button;
 }
 
+function timelineState(dayIndex, timeRange = '') {
+  const now = new Date();
+  const day = new Date(2027, 0, 7 + dayIndex);
+  const dayStart = new Date(day);
+  dayStart.setHours(0, 0, 0, 0);
+  const dayEnd = new Date(day);
+  dayEnd.setHours(23, 59, 59, 999);
+  if (now < dayStart) return 'upcoming';
+  if (now > dayEnd) return 'completed';
+
+  const clocks = [...String(timeRange).matchAll(/(?:^|\\D)(\\d{1,2}):(\\d{2})(?!\\d)/g)]
+    .map((match) => [Number(match[1]), Number(match[2])]);
+  if (!clocks.length) return 'active';
+  const start = new Date(day);
+  start.setHours(...clocks[0], 0, 0);
+  const end = new Date(day);
+  end.setHours(...(clocks.at(-1) || clocks[0]), 59, 999);
+  if (end < start) end.setDate(end.getDate() + 1);
+  if (now < start) return 'upcoming';
+  if (now <= end) return 'active';
+  return 'completed';
+}
+
 function dailyActivities(plan, index, panel) {
   const { body } = plan.days[index];
   const lines = body.split('\n');
@@ -528,6 +551,7 @@ function dailyActivities(plan, index, panel) {
   for (const [rowIndex, rawLine] of tableLines.entries()) {
     const [time, activity, place, description, price, unit, quantity, note, reference] = cells(rawLine);
     const item = element('li');
+    item.dataset.state = timelineState(index, time);
     const info = element('details', null, 'event');
     const lead = /^\*\*([^*]+)\*\*(?:\s*[—–,.:;-]\s*|\s+)(.+)$/.exec(activity);
     const label = lead ? lead[1].replace(/[.,:;]$/, '') : activity;
@@ -551,11 +575,15 @@ function dailyActivities(plan, index, panel) {
     if (reference) detail.append(inline(element('p', null, 'event-reference'), 'Tham khảo · ' + reference));
     if (tip) detail.append(inline(element('p', null, 'event-note'), 'Lưu ý: ' + tip));
     const routesBlock = renderCardRoutes(rowLegs[rowIndex]);
-    if (routesBlock) detail.append(routesBlock);
     const destinationPin = rowLegs[rowIndex]?.at(-1)?.to;
     const destination = destinationPin?.zh || destinationPin?.name || '';
     const communication = communicationButton([activity, place, leadText, description, note].filter(Boolean).join(' '), destination);
-    if (communication) detail.append(communication);
+    if (routesBlock || communication) {
+      const actions = element('div', null, 'event-actions');
+      if (routesBlock) actions.append(routesBlock);
+      if (communication) actions.append(communication);
+      detail.append(actions);
+    }
     if (detail.childNodes.length) {
       info.append(summary, detail);
       item.append(info);
@@ -619,14 +647,21 @@ function schedule(plan) {
   const dates = new Intl.DateTimeFormat('vi-VN', { weekday: 'long', year: 'numeric', month: 'numeric', day: 'numeric', timeZone: 'UTC' });
   for (const stop of stops) {
     const stage = element('section', null, 'itinerary-stage');
-    stage.append(element('h3', stop.title));
+    const stageHeading = element('h3', stop.title);
+    stageHeading.dataset.state = timelineState(stop.days[0]);
+    stage.append(stageHeading);
     for (const [position, index] of stop.days.entries()) {
       const day = element('div', null, 'itinerary-day');
       const date = new Date(Date.UTC(2027, 0, 7 + index));
       const label = element('time', dates.format(date), 'itinerary-date');
       label.dateTime = date.toISOString().slice(0, 10);
+      label.dataset.state = timelineState(index);
       day.append(label);
-      if (position === 0) day.append(bookingCard(stop));
+      if (position === 0) {
+        const booking = bookingCard(stop);
+        booking.dataset.state = timelineState(index);
+        day.append(booking);
+      }
       if (plan.days[index]) {
         const activities = element('details', null, 'itinerary-activities');
         const panel = element('div', null, 'itinerary-activity-list');
