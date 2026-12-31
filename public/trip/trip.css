@@ -1429,3 +1429,123 @@ input, textarea, select { background-color: var(--input-bg); color: var(--ink); 
 @media (max-width: 420px) {
   .communication-dialog .food-menu-header .communication-heading h3 { font-size: 18px; }
 }
+
+
+/* Shared compact timeline header + route/action alignment. */
+.itinerary .event > summary {
+  grid-template-columns: 36px minmax(0, 1fr);
+  gap: 9px;
+  padding-inline-end: 10px;
+  cursor: pointer;
+}
+.itinerary .event > summary::after {
+  content: none;
+  display: none;
+}
+.itinerary .event-heading {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: baseline;
+  gap: 7px;
+  min-width: 0;
+}
+.itinerary .event-heading time { flex: 0 0 auto; }
+.itinerary .event-title {
+  min-width: 0;
+  overflow: visible;
+  text-overflow: clip;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.itinerary .event-plain {
+  grid-template-columns: 36px minmax(0, 1fr);
+  padding-inline-end: 10px;
+}
+.itinerary .event-routes {
+  display: grid;
+  gap: 7px;
+  width: 100%;
+  min-width: 0;
+  margin-top: 10px;
+  padding-top: 9px;
+  border-top: 1px solid var(--line);
+}
+.itinerary .event-route {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+}
+.itinerary .event-route-info {
+  display: flex;
+  flex: 1 1 0%;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+}
+.itinerary .event-route-mode {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  line-height: 1.2;
+}
+.itinerary .event-route-path {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  line-height: 1.4;
+}
+.itinerary .event-route-actions {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 6px;
+  min-width: max-content;
+  white-space: nowrap;
+}
+.itinerary .event-amap-btn,
+.itinerary .event-communication-btn {
+  display: inline-flex;
+  flex: 0 0 34px;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  min-width: 34px;
+  height: 34px;
+  min-height: 34px;
+  margin: 0;
+  padding: 0;
+  border-radius: 9px;
+}
+.itinerary .event-amap-btn svg,
+.itinerary .event-communication-btn svg {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+}
+@media (max-width: 420px) {
+  .itinerary .event > summary,
+  .itinerary .event-plain {
+    grid-template-columns: 34px minmax(0, 1fr);
+    gap: 8px;
+    padding-inline: 9px;
+  }
+  .itinerary .event-icon { width: 34px; height: 34px; flex-basis: 34px; }
+  .itinerary .event-heading { gap: 5px; }
+  .itinerary .event-route { gap: 6px; }
+  .itinerary .event-route-actions { gap: 5px; }
+  .itinerary .event-amap-btn,
+  .itinerary .event-communication-btn {
+    flex-basis: 32px;
+    width: 32px;
+    min-width: 32px;
+    height: 32px;
+    min-height: 32px;
+    border-radius: 8px;
+  }
+}
+@media (max-width: 350px) {
+  .itinerary .event-heading { grid-template-columns: 1fr; gap: 2px; }
+  .itinerary .event-route-actions { gap: 4px; }
+}
