@@ -747,16 +747,131 @@ progress.is-over::-moz-progress-bar { background: var(--danger) }
 }
 .event-communication-btn:hover { border-color: var(--blue); }
 .communication-dialog { width: min(620px, calc(100% - 20px)); }
-.communication-body { display: grid; gap: 12px; padding: 8px 16px 18px; overflow-y: auto; }
-.communication-phrase { padding: 13px; border: 1px solid var(--line); border-radius: 13px; background: var(--paper); }
-.communication-label { display: block; margin-bottom: 7px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .06em; }
-.communication-chinese,.communication-vietnamese { margin: 0; line-height: 1.75; overflow-wrap: anywhere; }
-.communication-chinese { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; font-size: 18px; font-weight: 650; }
+.communication-dialog .food-menu-header {
+  align-items: center;
+  padding: 13px 16px 9px;
+}
+.communication-dialog .food-menu-header h3 { flex: 1 1 auto; min-width: 0; text-align: center; }
+.communication-dialog .food-menu-header > button { flex: 0 0 auto; }
+.communication-body {
+  display: grid;
+  gap: 10px;
+  padding: 7px 16px 13px;
+  overflow-y: auto;
+}
+.communication-phrase {
+  min-width: 0;
+  padding: 12px 13px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: color-mix(in srgb, var(--surface) 78%, var(--paper));
+}
+.communication-phrase-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: 10px;
+  min-width: 0;
+  margin-bottom: 7px;
+}
+.communication-label {
+  display: block;
+  min-width: 0;
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: .06em;
+}
+.communication-chinese,.communication-vietnamese {
+  margin: 0;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+.communication-chinese {
+  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 18px;
+  font-weight: 650;
+}
 .communication-vietnamese { font-size: 15px; }
-.communication-controls { display: flex; flex-wrap: wrap; gap: 8px; }
-.communication-controls button { min-height: 42px; padding-inline: 13px; border-color: var(--blue) !important; color: var(--on-accent) !important; background: var(--blue) !important; font-weight: 700; }
-.communication-status { min-height: 1.3em; margin: 0; color: var(--muted); font-size: 12px; }
+:root {
+  --compact-action-height: 2rem;
+  --compact-action-radius: .625rem;
+  --compact-action-padding: .75rem;
+  --compact-action-gap: .375rem;
+}
+.action-button-compact {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: var(--compact-action-gap);
+  height: var(--compact-action-height);
+  min-height: var(--compact-action-height);
+  padding: 0 var(--compact-action-padding);
+  border: 1px solid var(--line);
+  border-radius: var(--compact-action-radius);
+  background: color-mix(in srgb, var(--surface) 86%, var(--blue) 14%);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  transition: background .15s ease, border-color .15s ease, color .15s ease;
+}
+.action-button-compact svg { width: 15px; height: 15px; flex: 0 0 15px; }
+.action-button-compact:hover { border-color: var(--rail); background: var(--blue-soft); }
+.action-button-compact:focus-visible { outline-offset: 2px; }
+.communication-controls {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: nowrap;
+  gap: 6px;
+}
+.communication-controls .communication-action { min-width: 0; }
+.communication-action.is-speaking {
+  border-color: var(--blue);
+  background: var(--blue-soft);
+  color: var(--blue);
+}
+.communication-action.is-copied {
+  border-color: var(--success-line);
+  background: var(--success-bg);
+  color: var(--success-ink);
+}
+.communication-status {
+  min-height: 1.1em;
+  margin: 0;
+  padding: 0 2px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.35;
+}
 .communication-status:empty { display: none; }
+.communication-fallback {
+  width: 100%;
+  min-height: 54px;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--input-bg);
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+}
+@media (max-width: 420px) {
+  .communication-dialog .food-menu-header { padding-inline: 12px; }
+  .communication-dialog .food-menu-header h3 { font-size: 16px; }
+  .communication-body { padding-inline: 12px; }
+  .communication-phrase { padding: 10px; }
+  .communication-phrase-heading { gap: 6px; }
+  .communication-controls { gap: 5px; }
+  .action-button-compact { padding-inline: 9px; }
+}
 
 
 /* Global itinerary timeline: one shared rail, aligned nodes and consistent cards. */
