@@ -1418,3 +1418,14 @@ input, textarea, select { background-color: var(--input-bg); color: var(--ink); 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+/* Specificity fixes for the compact communication heading and trigger icon. */
+.communication-dialog .food-menu-header .communication-heading h3 {
+  flex: 0 1 auto;
+  text-align: left;
+  font-size: clamp(18px, 4.4vw, 22px);
+}
+.event-communication-btn svg { width: 18px; height: 18px; flex: 0 0 18px; }
+@media (max-width: 420px) {
+  .communication-dialog .food-menu-header .communication-heading h3 { font-size: 18px; }
+}
