@@ -501,7 +501,7 @@ function openCommunicationDialog(type, destination) {
 function communicationButton(text, destination) {
   const type = communicationScenario(text);
   if (!type) return null;
-  const button = element('button', '🗣️ Giao tiếp', 'event-communication-btn');
+  const button = element('button', '🗣️', 'event-communication-btn');
   button.type = 'button';
   button.setAttribute('aria-haspopup', 'dialog');
   button.setAttribute('aria-label', 'Mở câu giao tiếp tiếng Trung');
