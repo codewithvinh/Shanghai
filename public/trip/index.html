@@ -3,9 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f8f5ee">
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101722">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#090e18">
   <meta name="description" content="Sổ tay du lịch tháng 1/2027 qua Hàng Châu, Ô Trấn và Thượng Hải.">
   <title>Giang Nam · Sổ tay chuyến đi</title>
   <link rel="manifest" href="manifest.webmanifest">
@@ -18,6 +17,7 @@
   <script src="trip.js" type="module"></script>
 </head>
 <body>
+  <a class="skip-link" href="#workspace">Bỏ qua đến nội dung</a>
   <header class="masthead">
     <div class="frame topbar"><a class="brand" href="./"><img src="icons/giang-nam.svg" alt="" width="37" height="37"> Giang Nam</a><div class="tools"><span id="offline" role="status"></span><button id="export-excel" type="button" disabled>Xuất Excel</button><button id="install" hidden>Cài ứng dụng</button></div></div>
   </header>
@@ -56,7 +56,7 @@
         <span>Chuẩn bị</span>
       </a>
     </nav>
-    <section class="workspace" id="workspace" aria-live="off"><p id="loading" role="status">Đang tải sổ tay…</p></section>
+    <section class="workspace" id="workspace" tabindex="-1" aria-live="polite"><p id="loading" role="status">Đang tải sổ tay…</p></section>
     <noscript><p>Bật JavaScript để mở sổ tay chuyến đi.</p></noscript>
   </main>
 </body>

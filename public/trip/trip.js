@@ -35,6 +35,28 @@ function saveStorage(key, value) {
   catch { /* The current session remains usable when storage is disabled. */ }
 }
 
+async function copyText(value) {
+  try {
+    if (!navigator.clipboard?.writeText) throw new Error('clipboard unavailable');
+    await Promise.race([
+      navigator.clipboard.writeText(value),
+      new Promise((_, reject) => setTimeout(() => reject(new Error('clipboard timeout')), 700)),
+    ]);
+    return true;
+  } catch {
+    const field = element('textarea');
+    field.value = value;
+    field.setAttribute('readonly', '');
+    field.style.position = 'fixed';
+    field.style.opacity = '0';
+    document.body.append(field);
+    field.select();
+    const copied = document.execCommand('copy');
+    field.remove();
+    return copied;
+  }
+}
+
 function element(tag, content, className) {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -230,6 +252,8 @@ const lineIconPaths = {
   walk: 'M13 5a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM9 21l2-6-3-3 2-5 4 2 3 4 3 1M10 8 7 12l-3 2m8 1 4 2 1 4',
   bike: 'M5 17a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm14 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM5 14l4-7h4l3 7H9l3-5m1-2h3',
   pin: 'M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Zm-5 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z',
+  chat: 'M5 6h14a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H9l-4 3v-3H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z',
+  check: 'M5 12.5 9.5 17 19 7.5',
 };
 
 function lineIcon(name, className = '') {
@@ -858,32 +882,27 @@ function places(plan) {
     if (pin.didi) {
       const didi = element('div', null, 'pin-didi');
       didi.append(element('p', 'Gọi Didi · điểm đến', 'pin-meta'));
-      const copyDidi = (label, value) => {
-        const button = element('button', label, 'address-copy didi-copy');
+      const copyDidi = (iconName, label, value) => {
+        const button = element('button', null, 'address-copy didi-copy');
         button.type = 'button';
+        const caption = element('span', label);
+        const paint = (copied) => {
+          button.replaceChildren(lineIcon(copied ? 'check' : iconName), copied ? element('span', 'Đã sao chép') : caption);
+        };
+        paint(false);
+        button.setAttribute('aria-label', 'Sao chép ' + label);
         button.addEventListener('click', async () => {
-          try {
-            await navigator.clipboard.writeText(value);
-            button.textContent = 'Đã sao chép ✓';
-          } catch {
-            const field = element('textarea');
-            field.value = value;
-            field.style.position = 'fixed';
-            field.style.opacity = '0';
-            document.body.append(field);
-            field.select();
-            document.execCommand('copy');
-            field.remove();
-            button.textContent = 'Đã sao chép ✓';
-          }
-          setTimeout(() => { button.textContent = label; }, 2200);
+          const copied = await copyText(value);
+          if (!copied) return;
+          paint(true);
+          setTimeout(() => paint(false), 2200);
         });
         return button;
       };
       didi.append(
-        copyDidi('🚕 Ưu tiên · Khách sạn', pin.didi.hotel),
-        copyDidi('📍 Dự phòng · Yongjin Plaza', pin.didi.building),
-        copyDidi('💬 Gửi lời nhắn cho tài xế', pin.didi.instruction)
+        copyDidi('bed', 'Ưu tiên · Khách sạn', pin.didi.hotel),
+        copyDidi('pin', 'Dự phòng · Yongjin Plaza', pin.didi.building),
+        copyDidi('chat', 'Gửi lời nhắn cho tài xế', pin.didi.instruction)
       );
       didi.append(element('p', 'Nếu tìm khách sạn không ra đúng điểm đón, chọn Yongjin Plaza và xuống tại lối vào tầng 1.', 'pin-didi-note'));
       info.append(didi);
@@ -1462,6 +1481,11 @@ function scrollToWorkspace() {
 }
 
 window.addEventListener('hashchange', () => {
+  if (location.hash === '#workspace') {
+    workspace.focus({ preventScroll: true });
+    scrollToWorkspace();
+    return;
+  }
   render();
   if (data) scrollToWorkspace();
 });
