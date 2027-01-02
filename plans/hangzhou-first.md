@@ -67,17 +67,20 @@ Giờ bay và lưu trú lấy từ phiếu xác nhận. Giá Disneyland và gi�
 **Hàng Châu · Hồ Tây, Thanh Hà Phường**
 
 - Đi tàu G3059 đã đặt, khởi hành 07:32 và đến Hàng Châu Đông 08:32. Đến khách sạn gửi vali, 14:00 nhận phòng.
-- Sáng–trưa dạo bờ đông Hồ Tây, chiều ghé Thanh Hà Phường.
+- Sáng đi tuyến Tây Hồ từ cổng Nam Liễu Lãng Văn Oanh qua Trường Kiều, Hoa Cảng Quan Ngư, đoạn Đê Dương Công, Khúc Viện Phong Hà và đường Bắc Sơn; chiều ghé Thanh Hà Phường. Không mua vé Tháp Lôi Phong nếu chỉ cần góc chụp bên ngoài.
 - Ăn sáng tại Wumingshi Noodle (无名氏面馆) nếu còn thời gian, tối ăn ở Xin Bai Lu (新白鹿餐厅) rồi về nghỉ.
 
 | Thời gian | Hoạt động |
 | --- | --- |
 | **07:32–08:32** | **Tàu cao tốc G3059 · đã thanh toán trên 12306.** Shanghai Hongqiao (上海虹桥) → Hangzhou East (杭州东), hạng 2, toa 05: anh Vinh ghế 09D, Hà Trang ghế 11D. Mỗi vé 78 CNY, tổng 156 CNY / 613.860₫ cho hai người; mã đơn `E737080058`. Mang hộ chiếu bản gốc để xác minh danh tính và qua cổng soát vé. `杭州东站` |
 | **08:30** | **Đi Didi về khách sạn gửi vali**, khoảng 20–30 tệ/xe. Tài xế sẽ hỏi 4 số cuối điện thoại gắn với Alipay. 14:00 mới nhận phòng. Wuxingwan Hotel (West Lake Hangzhou Hubin Yongjin Plaza Branch) · `浙江杭州上城区延安路135号涌金广场5楼` · `+86-17366636580` |
-| **10:00–11:30** | **Bờ đông Hồ Tây: Liễu Lãng Văn Oanh.** Dạo qua Liễu Lãng Văn Oanh và cầu Tân Hoành Hà, đều miễn phí. Trời lạnh 1–8°C nên nhớ mặc ấm. `杭州市西湖区南山路87号柳浪闻莺` |
-| **11:30–12:30** | **Tháp Lôi Phong (雷峰塔).** Đi bộ khoảng 15 phút dọc theo Nam Sơn Lộ từ Liễu Lãng Văn Oanh, lên tháp ngắm hồ và đường Nam Sơn. Vé tham khảo ~40 tệ/người, kiểm tra giá trước khi đi. `杭州市西湖区南山路15号雷峰塔` Lưu ý: Nhớ mang theo hộ chiếu bản gốc khi mua vé và lên tháp. |
-| **12:30–13:00** | **Đi Didi sang Đoạn Kiều** khoảng 15 phút, đoạn đi vào nhà hàng 外婆家. Đoạn Kiều nằm gần quán 外婆家, không cần cố đi hết một vòng hồ. `杭州市西湖区北山路断桥残雪` |
-| **13:00** | **Trưa: cơm Hàng Châu.** Ưu tiên **外婆家** ở 北山路10号 (thịt Đông Pha, tôm hấp miến, cơm và nước). Nếu đông quá thì có thể sang **新周记** ở 十五奎巷3号 hoặc **绿茶** ở IN77. `杭州市西湖区北山路10号外婆家` |
+| **10:00–10:25** | **Bắt đầu tại cổng Nam Liễu Lãng Văn Oanh (柳浪闻莺南门).** Định vị đúng cổng Nam thay vì tìm chung chung “Tây Hồ”; dạo bờ hồ và cầu Tân Hoành Hà. Khu vực miễn phí. `柳浪闻莺南门` |
+| **10:25–10:45** | **Công viên Trường Kiều (长桥公园) – ngắm Tháp Lôi Phong từ bên ngoài.** Điểm chụp ven hồ, không cần mua vé lên tháp nếu chỉ muốn ngắm cảnh và chụp ảnh. Ưu tiên góc gần 夕影亭. `长桥公园` |
+| **10:45–11:20** | **Hoa Cảng Quan Ngư (花港观鱼).** Tiếp tục về phía Tây Nam hồ, tham quan vườn và hồ cá; miễn phí. `花港观鱼` |
+| **11:20–12:00** | **Đê Dương Công (杨公堤).** Đi theo đoạn ven hồ, chọn đoạn đẹp để dạo và chụp ảnh; không cần cố đi hết toàn tuyến. Nếu mệt hoặc thiếu thời gian, gọi Didi/xe buýt sang điểm tiếp theo. `杨公堤` |
+| **12:00–12:30** | **Khúc Viện Phong Hà (曲院风荷).** Tham quan khu vườn ven hồ, sau đó sang đường Bắc Sơn. `曲院风荷` |
+| **12:30–13:00** | **Đường Bắc Sơn (北山街).** Nghỉ chân, ngắm cảnh hồ từ bờ Bắc; không cần đi bộ vòng lại Đoạn Kiều nếu đã mệt. `北山街` |
+| **13:00** | **Trưa: cơm Hàng Châu.** Ưu tiên **外婆家** ở 北山路10号 (thịt Đông Pha, tôm hấp miến, cơm và nước), gần khu Đoạn Kiều/Bắc Sơn. Nếu đông quá thì có thể sang **新周记** ở 十五奎巷3号 hoặc **绿茶** ở IN77. `杭州市西湖区北山路10号外婆家` |
 | **14:00–18:30** | **Nhận phòng, Thanh Hà Phường, Qingzhi & Butterful.** Tắm rửa cho tỉnh táo trước. Sang Thanh Hà Phường (河坊街) dạo phố cổ lên đèn (~17:00), ăn vặt (bánh Định Thắng, bánh hoa quế, kẹo hồ lô), ghé **tiệm kem tay Qingzhi (青稚护手霜)** và các **hàng đồ lưu niệm, bánh trà** trên phố. Khoảng 17:00 ghé **Ah Ma Handmade (阿嬷手作, in77 C区 F1)** gọi một ly trà sữa tay chia đôi, rồi 18:00 về khu Hồ Tân IN77 ghé **Butterful & Creamorous (黄油与面包)** mua bánh mì bơ ngay gần chỗ ăn tối. `杭州市上城区河坊街180号清河坊` · `杭州市上城区河坊街青稚护手霜` · `杭州市上城区延安路239号湖滨银泰IN77黄油与面包` |
 | **19:00** | **Tối ăn ở Xin Bai Lu (新白鹿餐厅 IN77).** Ngay khu Hồ Tân cạnh Butterful, dự trù 150 tệ cho hai người, xem món dự định gọi trong tab Ăn uống. `杭州市上城区延安路258号湖滨银泰in77新白鹿餐厅` |
 
