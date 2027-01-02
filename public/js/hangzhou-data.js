@@ -68,6 +68,31 @@ var PINS = window.PINS = {
     img: "img/sight-westlake.jpg", lat: "30.231400", lng: "120.149000",
     dishes: ["Vé tham khảo ~40 tệ/người, kiểm tra giá khi đến"]
   },
+  changqiao_park: {
+    group: "sight", k: "08/01 sáng · góc ngắm Tháp Lôi Phong miễn phí",
+    vi: "Công viên Trường Kiều", name: "长桥公园", zh: "杭州市西湖区南山路长桥公园",
+    img: "img/sight-westlake.jpg", lat: "30.232400", lng: "120.153500"
+  },
+  huagang_guanyu: {
+    group: "sight", k: "08/01 sáng · vườn ven hồ miễn phí",
+    vi: "Hoa Cảng Quan Ngư", name: "花港观鱼", zh: "杭州市西湖区杨公堤花港观鱼",
+    img: "img/sight-westlake.jpg", lat: "30.231700", lng: "120.142300"
+  },
+  yanggong_causeway: {
+    group: "sight", k: "08/01 sáng · chọn đoạn đẹp để dạo",
+    vi: "Đê Dương Công", name: "杨公堤", zh: "杭州市西湖区杨公堤",
+    img: "img/sight-westlake.jpg", lat: "30.245000", lng: "120.137500"
+  },
+  quyuan_fenghe: {
+    group: "sight", k: "08/01 sáng · vườn ven hồ",
+    vi: "Khúc Viện Phong Hà", name: "曲院风荷", zh: "杭州市西湖区北山街89号曲院风荷",
+    img: "img/sight-westlake.jpg", lat: "30.258000", lng: "120.139500"
+  },
+  beishan_street: {
+    group: "sight", k: "08/01 trưa · nghỉ chân ngắm hồ",
+    vi: "Đường Bắc Sơn", name: "北山街", zh: "杭州市西湖区北山街",
+    img: "img/sight-westlake.jpg", lat: "30.258300", lng: "120.150500"
+  },
   duanqiao: { group: "sight", k: "08/01 sáng", vi: "Đoạn Kiều", name: "断桥", zh: "杭州市西湖区北山路断桥残雪", img: "img/sight-westlake.jpg", lat: "30.258151", lng: "120.151347" },
   botanical_garden: {
     group: "sight", k: "09/01 chiều", vi: "Vườn thực vật Hàng Châu · Cổng Bắc",
