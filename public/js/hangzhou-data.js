@@ -62,6 +62,12 @@ var PINS = window.PINS = {
     img: "img/sight-westlake.jpg", lat: "30.240389", lng: "120.156326",
     amap: "https://www.amap.com/?p=B023B0247C,30.240389,120.156326,%E6%9D%AD%E5%B7%9E%E8%A5%BF%E6%B9%96%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA-%E6%9F%B3%E6%B5%AA%E9%97%BB%E8%8E%BA,%E5%8D%97%E5%B1%B1%E8%B7%AF87%E5%8F%B7"
   },
+  liulang_south_gate: {
+    group: "sight", k: "08/01 sáng · điểm bắt đầu tuyến Tây Hồ",
+    vi: "Cổng Nam Liễu Lãng Văn Oanh", name: "柳浪闻莺南门",
+    zh: "杭州市西湖区柳浪闻莺南门",
+    img: "img/sight-westlake.jpg", lat: "30.239900", lng: "120.156200"
+  },
   leifeng: {
     group: "sight", k: "08/01 sáng · Tháp Lôi Phong", vi: "Tháp Lôi Phong · 雷峰塔",
     name: "雷峰塔", zh: "杭州市西湖区南山路15号雷峰塔",
