@@ -22,3 +22,10 @@
 
 - Sáng Vũ Khang; chiều Dự Viên phố chợ (không tour đêm vườn).
 - Rời khách sạn khoảng **20:30 ngày 13/01** cho **VJ6011** bay **02:20** ngày 14/01.
+
+## 08/01 · Tuyến Tây Hồ đã điều chỉnh
+
+- Bắt đầu tại **柳浪闻莺南门** (cổng Nam Liễu Lãng Văn Oanh), không tìm chung chung “Tây Hồ”.
+- Tuyến: **长桥公园** (ngắm Tháp Lôi Phong miễn phí) → **花港观鱼** → chọn đoạn **杨公堤** → **曲院风荷** → **北山街** → ăn trưa khu Bắc Sơn/Đoạn Kiều.
+- Không mua vé lên Tháp Lôi Phong nếu mục tiêu chỉ là ngắm/chụp từ bên ngoài. Đê Dương Công không cần đi hết; nếu mệt thì rút ngắn hoặc dùng Didi/xe buýt.
+- Chiều nhận phòng, nghỉ ngơi rồi mới đi Thanh Hà Phường và IN77.
