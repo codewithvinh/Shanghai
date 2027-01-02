@@ -110,7 +110,8 @@ const pins = Object.entries(context.window.PINS).map(([id, { img, ...details }])
   return pin;
 });
 const itinerary = plan(first);
-// West Lake route uses named entrance and viewpoint pins to avoid generic POI routing.\nconst data = {
+// West Lake route uses named entrance and viewpoint pins to avoid generic POI routing.
+const data = {
   plan: itinerary,
   pins,
   routes: {
